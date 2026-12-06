@@ -1,11 +1,11 @@
 -- phpMyAdmin SQL Dump
--- version 5.2.3
+-- version 5.2.1
 -- https://www.phpmyadmin.net/
 --
--- Máy chủ: 127.0.0.1
--- Thời gian đã tạo: Th12 03, 2026 lúc 06:37 PM
--- Phiên bản máy phục vụ: 10.11.19-MariaDB
--- Phiên bản PHP: 8.3.37
+-- Host: 127.0.0.1
+-- Generation Time: Nov 30, 2026 at 04:59 PM
+-- Server version: 10.4.32-MariaDB
+-- PHP Version: 8.2.12
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -18,13 +18,13 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Cơ sở dữ liệu: `laptopstore`
+-- Database: `laptopstore`
 --
 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_authors`
+-- Table structure for table `nv4_authors`
 --
 
 CREATE TABLE `nv4_authors` (
@@ -50,16 +50,16 @@ CREATE TABLE `nv4_authors` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_authors`
+-- Dumping data for table `nv4_authors`
 --
 
 INSERT INTO `nv4_authors` (`admin_id`, `editor`, `lev`, `files_level`, `position`, `main_module`, `admin_theme`, `addtime`, `edittime`, `is_suspend`, `susp_reason`, `pre_check_num`, `pre_last_login`, `pre_last_ip`, `pre_last_agent`, `check_num`, `last_login`, `last_ip`, `last_agent`) VALUES
-(1, 'ckeditor5-classic', 1, 'adobe,archives,audio,documents,flash,images,real,video|1|1|1', 'Administrator', 'siteinfo', '', 0, 0, 0, '', '', 0, '', '', '7a3c57577aedea1e26e186a5328ca50b', 1796319175, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36');
+(1, 'ckeditor5-classic', 1, 'adobe,archives,audio,documents,flash,images,real,video|1|1|1', 'Administrator', 'siteinfo', '', 0, 0, 0, '', '', 0, '', '', 'e5b4a4cdb51538157507c6e65d3b9b10', 1796054339, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0');
 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_authors_api_credential`
+-- Table structure for table `nv4_authors_api_credential`
 --
 
 CREATE TABLE `nv4_authors_api_credential` (
@@ -78,7 +78,7 @@ CREATE TABLE `nv4_authors_api_credential` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_authors_api_role`
+-- Table structure for table `nv4_authors_api_role`
 --
 
 CREATE TABLE `nv4_authors_api_role` (
@@ -93,7 +93,7 @@ CREATE TABLE `nv4_authors_api_role` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_authors_config`
+-- Table structure for table `nv4_authors_config`
 --
 
 CREATE TABLE `nv4_authors_config` (
@@ -108,7 +108,7 @@ CREATE TABLE `nv4_authors_config` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_authors_module`
+-- Table structure for table `nv4_authors_module`
 --
 
 CREATE TABLE `nv4_authors_module` (
@@ -123,7 +123,7 @@ CREATE TABLE `nv4_authors_module` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_authors_module`
+-- Dumping data for table `nv4_authors_module`
 --
 
 INSERT INTO `nv4_authors_module` (`mid`, `module`, `lang_key`, `weight`, `act_1`, `act_2`, `act_3`, `checksum`) VALUES
@@ -143,7 +143,7 @@ INSERT INTO `nv4_authors_module` (`mid`, `module`, `lang_key`, `weight`, `act_1`
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_authors_oauth`
+-- Table structure for table `nv4_authors_oauth`
 --
 
 CREATE TABLE `nv4_authors_oauth` (
@@ -159,7 +159,7 @@ CREATE TABLE `nv4_authors_oauth` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_banners_click`
+-- Table structure for table `nv4_banners_click`
 --
 
 CREATE TABLE `nv4_banners_click` (
@@ -177,7 +177,7 @@ CREATE TABLE `nv4_banners_click` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_banners_click`
+-- Dumping data for table `nv4_banners_click`
 --
 
 INSERT INTO `nv4_banners_click` (`id`, `bid`, `click_time`, `click_day`, `click_ip`, `click_country`, `click_browse_key`, `click_browse_name`, `click_os_key`, `click_os_name`, `click_ref`) VALUES
@@ -186,7 +186,7 @@ INSERT INTO `nv4_banners_click` (`id`, `bid`, `click_time`, `click_day`, `click_
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_banners_plans`
+-- Table structure for table `nv4_banners_plans`
 --
 
 CREATE TABLE `nv4_banners_plans` (
@@ -205,7 +205,7 @@ CREATE TABLE `nv4_banners_plans` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_banners_plans`
+-- Dumping data for table `nv4_banners_plans`
 --
 
 INSERT INTO `nv4_banners_plans` (`id`, `blang`, `title`, `description`, `form`, `width`, `height`, `act`, `require_image`, `uploadtype`, `uploadgroup`, `exp_time`) VALUES
@@ -216,7 +216,7 @@ INSERT INTO `nv4_banners_plans` (`id`, `blang`, `title`, `description`, `form`, 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_banners_rows`
+-- Table structure for table `nv4_banners_rows`
 --
 
 CREATE TABLE `nv4_banners_rows` (
@@ -243,7 +243,7 @@ CREATE TABLE `nv4_banners_rows` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_banners_rows`
+-- Dumping data for table `nv4_banners_rows`
 --
 
 INSERT INTO `nv4_banners_rows` (`id`, `title`, `pid`, `clid`, `file_name`, `file_ext`, `file_mime`, `width`, `height`, `file_alt`, `imageforswf`, `click_url`, `target`, `bannerhtml`, `add_time`, `publ_time`, `exp_time`, `hits_total`, `act`, `weight`) VALUES
@@ -253,7 +253,7 @@ INSERT INTO `nv4_banners_rows` (`id`, `title`, `pid`, `clid`, `file_name`, `file
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_config`
+-- Table structure for table `nv4_config`
 --
 
 CREATE TABLE `nv4_config` (
@@ -264,7 +264,7 @@ CREATE TABLE `nv4_config` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_config`
+-- Dumping data for table `nv4_config`
 --
 
 INSERT INTO `nv4_config` (`lang`, `module`, `config_name`, `config_value`) VALUES
@@ -380,7 +380,7 @@ INSERT INTO `nv4_config` (`lang`, `module`, `config_name`, `config_value`) VALUE
 ('sys', 'global', 'gzip_method', '1'),
 ('sys', 'global', 'authors_detail_main', '0'),
 ('sys', 'global', 'spadmin_add_admin', '1'),
-('sys', 'global', 'timestamp', '1796319287'),
+('sys', 'global', 'timestamp', '1796041919'),
 ('sys', 'global', 'version', '4.6.01'),
 ('sys', 'global', 'cookie_httponly', '1'),
 ('sys', 'global', 'admin_check_pass_time', '1800'),
@@ -650,7 +650,7 @@ INSERT INTO `nv4_config` (`lang`, `module`, `config_name`, `config_value`) VALUE
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_cookies`
+-- Table structure for table `nv4_cookies`
 --
 
 CREATE TABLE `nv4_cookies` (
@@ -663,7 +663,7 @@ CREATE TABLE `nv4_cookies` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_cookies`
+-- Dumping data for table `nv4_cookies`
 --
 
 INSERT INTO `nv4_cookies` (`name`, `value`, `domain`, `path`, `expires`, `secure`) VALUES
@@ -674,7 +674,7 @@ INSERT INTO `nv4_cookies` (`name`, `value`, `domain`, `path`, `expires`, `secure
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_counter`
+-- Table structure for table `nv4_counter`
 --
 
 CREATE TABLE `nv4_counter` (
@@ -686,14 +686,14 @@ CREATE TABLE `nv4_counter` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_counter`
+-- Dumping data for table `nv4_counter`
 --
 
 INSERT INTO `nv4_counter` (`c_type`, `c_val`, `last_update`, `c_count`, `vi_count`) VALUES
 ('c_time', 'start', 0, 0, 0),
-('c_time', 'last', 0, 1796041922, 0),
-('total', 'hits', 1796041922, 36, 36),
-('year', '2026', 1796041922, 36, 36),
+('c_time', 'last', 0, 1796053965, 0),
+('total', 'hits', 1796053965, 37, 37),
+('year', '2026', 1796053965, 37, 37),
 ('year', '2027', 0, 0, 0),
 ('year', '2028', 0, 0, 0),
 ('year', '2029', 0, 0, 0),
@@ -712,7 +712,7 @@ INSERT INTO `nv4_counter` (`c_type`, `c_val`, `last_update`, `c_count`, `vi_coun
 ('month', 'Aug', 0, 0, 0),
 ('month', 'Sep', 0, 0, 0),
 ('month', 'Oct', 0, 0, 0),
-('month', 'Nov', 1796041922, 36, 36),
+('month', 'Nov', 1796053965, 37, 37),
 ('month', 'Dec', 0, 0, 0),
 ('day', '01', 0, 0, 0),
 ('day', '02', 0, 0, 0),
@@ -743,10 +743,10 @@ INSERT INTO `nv4_counter` (`c_type`, `c_val`, `last_update`, `c_count`, `vi_coun
 ('day', '27', 0, 0, 0),
 ('day', '28', 0, 0, 0),
 ('day', '29', 1795969824, 8, 8),
-('day', '30', 1796041922, 14, 14),
+('day', '30', 1796053965, 15, 15),
 ('day', '31', 0, 0, 0),
 ('dayofweek', 'Sunday', 1795969824, 8, 8),
-('dayofweek', 'Monday', 1796041922, 14, 14),
+('dayofweek', 'Monday', 1796053965, 15, 15),
 ('dayofweek', 'Tuesday', 1795539552, 4, 4),
 ('dayofweek', 'Wednesday', 1795541875, 6, 6),
 ('dayofweek', 'Thursday', 1795059772, 4, 4),
@@ -774,7 +774,7 @@ INSERT INTO `nv4_counter` (`c_type`, `c_val`, `last_update`, `c_count`, `vi_coun
 ('hour', '19', 1796041922, 1, 1),
 ('hour', '20', 0, 0, 0),
 ('hour', '21', 1795531100, 0, 0),
-('hour', '22', 1795017428, 0, 0),
+('hour', '22', 1796053965, 1, 1),
 ('hour', '23', 1795969824, 0, 0),
 ('bot', 'googlebot', 0, 0, 0),
 ('bot', 'msnbot', 0, 0, 0),
@@ -785,7 +785,7 @@ INSERT INTO `nv4_counter` (`c_type`, `c_val`, `last_update`, `c_count`, `vi_coun
 ('browser', 'operamini', 0, 0, 0),
 ('browser', 'webtv', 0, 0, 0),
 ('browser', 'explorer', 0, 0, 0),
-('browser', 'edge', 1795969632, 7, 7),
+('browser', 'edge', 1796053965, 8, 8),
 ('browser', 'pocket', 0, 0, 0),
 ('browser', 'konqueror', 0, 0, 0),
 ('browser', 'icab', 0, 0, 0),
@@ -823,7 +823,7 @@ INSERT INTO `nv4_counter` (`c_type`, `c_val`, `last_update`, `c_count`, `vi_coun
 ('browser', 'Unknown', 0, 0, 0),
 ('os', 'unknown', 0, 0, 0),
 ('os', 'win', 0, 0, 0),
-('os', 'win10', 1796041922, 36, 36),
+('os', 'win10', 1796053965, 37, 37),
 ('os', 'win8', 0, 0, 0),
 ('os', 'win7', 0, 0, 0),
 ('os', 'win2003', 0, 0, 0),
@@ -1075,13 +1075,13 @@ INSERT INTO `nv4_counter` (`c_type`, `c_val`, `last_update`, `c_count`, `vi_coun
 ('country', 'ZA', 0, 0, 0),
 ('country', 'ZM', 0, 0, 0),
 ('country', 'ZW', 0, 0, 0),
-('country', 'ZZ', 1796041922, 36, 36),
+('country', 'ZZ', 1796053965, 37, 37),
 ('country', 'unkown', 0, 0, 0);
 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_cronjobs`
+-- Table structure for table `nv4_cronjobs`
 --
 
 CREATE TABLE `nv4_cronjobs` (
@@ -1101,7 +1101,7 @@ CREATE TABLE `nv4_cronjobs` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_cronjobs`
+-- Dumping data for table `nv4_cronjobs`
 --
 
 INSERT INTO `nv4_cronjobs` (`id`, `start_time`, `inter_val`, `inter_val_type`, `run_file`, `run_func`, `params`, `del`, `is_sys`, `act`, `last_time`, `last_result`, `vi_cron_name`) VALUES
@@ -1118,7 +1118,7 @@ INSERT INTO `nv4_cronjobs` (`id`, `start_time`, `inter_val`, `inter_val_type`, `
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_extension_files`
+-- Table structure for table `nv4_extension_files`
 --
 
 CREATE TABLE `nv4_extension_files` (
@@ -1131,7 +1131,7 @@ CREATE TABLE `nv4_extension_files` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_extension_files`
+-- Dumping data for table `nv4_extension_files`
 --
 
 INSERT INTO `nv4_extension_files` (`idfile`, `type`, `title`, `path`, `lastmodified`, `duplicate`) VALUES
@@ -1423,7 +1423,7 @@ INSERT INTO `nv4_extension_files` (`idfile`, `type`, `title`, `path`, `lastmodif
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_ips`
+-- Table structure for table `nv4_ips`
 --
 
 CREATE TABLE `nv4_ips` (
@@ -1438,7 +1438,7 @@ CREATE TABLE `nv4_ips` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_ips`
+-- Dumping data for table `nv4_ips`
 --
 
 INSERT INTO `nv4_ips` (`id`, `type`, `ip`, `mask`, `area`, `begintime`, `endtime`, `notice`) VALUES
@@ -1447,7 +1447,7 @@ INSERT INTO `nv4_ips` (`id`, `type`, `ip`, `mask`, `area`, `begintime`, `endtime
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_language`
+-- Table structure for table `nv4_language`
 --
 
 CREATE TABLE `nv4_language` (
@@ -1460,7 +1460,7 @@ CREATE TABLE `nv4_language` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_language_file`
+-- Table structure for table `nv4_language_file`
 --
 
 CREATE TABLE `nv4_language_file` (
@@ -1473,7 +1473,7 @@ CREATE TABLE `nv4_language_file` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_logs`
+-- Table structure for table `nv4_logs`
 --
 
 CREATE TABLE `nv4_logs` (
@@ -1488,7 +1488,7 @@ CREATE TABLE `nv4_logs` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_logs`
+-- Dumping data for table `nv4_logs`
 --
 
 INSERT INTO `nv4_logs` (`id`, `lang`, `module_name`, `name_key`, `note_action`, `link_acess`, `userid`, `log_time`) VALUES
@@ -1636,17 +1636,14 @@ INSERT INTO `nv4_logs` (`id`, `lang`, `module_name`, `name_key`, `note_action`, 
 (142, 'vi', 'menu', 'Add row menu', 'Row menu id: 382 of Menu id: 2', '', 1, 1796041898),
 (143, 'vi', 'menu', 'Edit row menu', 'Row menu id: 382', '', 1, 1796041912),
 (144, 'vi', 'webtools', 'Dọn dẹp hệ thống', 'clearcache', '', 1, 1796041919),
-(145, 'vi', 'users', '[admin] Đăng nhập theo kiểu thông thường', ' Client IP:::1', '', 0, 1796319156),
-(146, 'vi', 'login', '[admin] Đăng nhập', ' Client IP:::1', '', 0, 1796319175),
-(147, 'vi', 'webtools', 'Dọn dẹp hệ thống', 'clearcache', '', 1, 1796319269),
-(148, 'vi', 'webtools', 'Dọn dẹp hệ thống', 'clearcache', '', 1, 1796319287),
-(149, 'vi', 'modules', 'Thiết lập module mới baohanh', '', '', 1, 1796319325),
-(150, 'vi', 'modules', 'Sửa module &ldquo;baohanh&rdquo;', '', '', 1, 1796319329);
+(145, 'vi', 'login', '[admin] Đăng nhập', ' Client IP:::1', '', 0, 1796053987),
+(146, 'vi', 'login', '[admin] Thoát khỏi tài khoản Quản trị', ' Client IP:::1', '', 1, 1796054325),
+(147, 'vi', 'login', '[admin] Đăng nhập', ' Client IP:::1', '', 0, 1796054339);
 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_notification`
+-- Table structure for table `nv4_notification`
 --
 
 CREATE TABLE `nv4_notification` (
@@ -1668,7 +1665,7 @@ CREATE TABLE `nv4_notification` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_plugin`
+-- Table structure for table `nv4_plugin`
 --
 
 CREATE TABLE `nv4_plugin` (
@@ -1679,7 +1676,7 @@ CREATE TABLE `nv4_plugin` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_plugin`
+-- Dumping data for table `nv4_plugin`
 --
 
 INSERT INTO `nv4_plugin` (`pid`, `plugin_file`, `plugin_area`, `weight`) VALUES
@@ -1689,7 +1686,7 @@ INSERT INTO `nv4_plugin` (`pid`, `plugin_file`, `plugin_area`, `weight`) VALUES
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_sessions`
+-- Table structure for table `nv4_sessions`
 --
 
 CREATE TABLE `nv4_sessions` (
@@ -1700,7 +1697,7 @@ CREATE TABLE `nv4_sessions` (
 ) ENGINE=MEMORY DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_sessions`
+-- Dumping data for table `nv4_sessions`
 --
 
 INSERT INTO `nv4_sessions` (`session_id`, `userid`, `username`, `onl_time`) VALUES
@@ -1725,13 +1722,14 @@ INSERT INTO `nv4_sessions` (`session_id`, `userid`, `username`, `onl_time`) VALU
 ('dhvtcvnll36i0m00c8re8qhfro', 1, 'admin', 1796032558),
 ('ecp0oqmu8kin54n2rg5kh3s39s', 0, 'guest', 1796033230),
 ('apn507kabkk91fkqr93075if1s', 1, 'admin', 1796041956),
-('54og0252hneh10dome1inqvsfo', 1, 'admin', 1796319160),
-('l6sb3vnf6krte9t5lomgc4do7g', 1, 'admin', 1796319385);
+('gmcf3ut5ep989ui28pphrd940c', 0, 'guest', 1796053975),
+('cgo7mfg6lp0d1ojafauh0nffib', 1, 'admin', 1796054317),
+('qes8o4tvfhl097v9iuf7ihv5sq', 0, 'guest', 1796054329);
 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_setup_extensions`
+-- Table structure for table `nv4_setup_extensions`
 --
 
 CREATE TABLE `nv4_setup_extensions` (
@@ -1749,7 +1747,7 @@ CREATE TABLE `nv4_setup_extensions` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_setup_extensions`
+-- Dumping data for table `nv4_setup_extensions`
 --
 
 INSERT INTO `nv4_setup_extensions` (`id`, `type`, `title`, `is_sys`, `is_virtual`, `basename`, `table_prefix`, `version`, `addtime`, `author`, `note`) VALUES
@@ -1772,13 +1770,12 @@ INSERT INTO `nv4_setup_extensions` (`id`, `type`, `title`, `is_sys`, `is_virtual
 (307, 'theme', 'default', 0, 0, 'default', 'default', '4.6.01 1786698000', 1795017340, 'VINADES <contact@vinades.vn>', ''),
 (311, 'theme', 'mobile_default', 0, 0, 'mobile_default', 'mobile_default', '4.6.01 1786698000', 1795017340, 'VINADES <contact@vinades.vn>', ''),
 (0, 'module', 'tragop', 0, 1, 'tragop', 'tragop', '4.6.01 1795017600', 1795020885, 'Admin Laptop', 'Module tính toán trả góp và nhận hồ sơ mua laptop'),
-(0, 'module', 'tuvan', 0, 0, 'tuvan', 'tuvan', '1.0.0 1795996800', 1796032824, 'Nhom bai tap lon - Phan mem ma nguon mo', 'Tu van mua laptop: phan tich cau khach nhap, de xuat may phu hop theo muc dich va ngan sach'),
-(0, 'module', 'baohanh', 0, 0, 'baohanh', 'baohanh', '1.2.0 1796230800', 1796319321, 'LaptopStore', 'Tra cứu hồ sơ và tiếp nhận yêu cầu bảo hành');
+(0, 'module', 'tuvan', 0, 0, 'tuvan', 'tuvan', '1.0.0 1795996800', 1796032824, 'Nhom bai tap lon - Phan mem ma nguon mo', 'Tu van mua laptop: phan tich cau khach nhap, de xuat may phu hop theo muc dich va ngan sach');
 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_setup_language`
+-- Table structure for table `nv4_setup_language`
 --
 
 CREATE TABLE `nv4_setup_language` (
@@ -1788,7 +1785,7 @@ CREATE TABLE `nv4_setup_language` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_setup_language`
+-- Dumping data for table `nv4_setup_language`
 --
 
 INSERT INTO `nv4_setup_language` (`lang`, `setup`, `weight`) VALUES
@@ -1797,7 +1794,7 @@ INSERT INTO `nv4_setup_language` (`lang`, `setup`, `weight`) VALUES
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_block`
+-- Table structure for table `nv4_shops_block`
 --
 
 CREATE TABLE `nv4_shops_block` (
@@ -1807,7 +1804,7 @@ CREATE TABLE `nv4_shops_block` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_shops_block`
+-- Dumping data for table `nv4_shops_block`
 --
 
 INSERT INTO `nv4_shops_block` (`bid`, `id`, `weight`) VALUES
@@ -1822,7 +1819,7 @@ INSERT INTO `nv4_shops_block` (`bid`, `id`, `weight`) VALUES
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_block_cat`
+-- Table structure for table `nv4_shops_block_cat`
 --
 
 CREATE TABLE `nv4_shops_block_cat` (
@@ -1842,7 +1839,7 @@ CREATE TABLE `nv4_shops_block_cat` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_shops_block_cat`
+-- Dumping data for table `nv4_shops_block_cat`
 --
 
 INSERT INTO `nv4_shops_block_cat` (`bid`, `adddefault`, `image`, `weight`, `add_time`, `edit_time`, `vi_title`, `vi_alias`, `vi_description`, `vi_bodytext`, `vi_keywords`, `vi_tag_title`, `vi_tag_description`) VALUES
@@ -1852,7 +1849,7 @@ INSERT INTO `nv4_shops_block_cat` (`bid`, `adddefault`, `image`, `weight`, `add_
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_carrier`
+-- Table structure for table `nv4_shops_carrier`
 --
 
 CREATE TABLE `nv4_shops_carrier` (
@@ -1869,7 +1866,7 @@ CREATE TABLE `nv4_shops_carrier` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_carrier_config`
+-- Table structure for table `nv4_shops_carrier_config`
 --
 
 CREATE TABLE `nv4_shops_carrier_config` (
@@ -1883,7 +1880,7 @@ CREATE TABLE `nv4_shops_carrier_config` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_carrier_config_items`
+-- Table structure for table `nv4_shops_carrier_config_items`
 --
 
 CREATE TABLE `nv4_shops_carrier_config_items` (
@@ -1898,7 +1895,7 @@ CREATE TABLE `nv4_shops_carrier_config_items` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_carrier_config_location`
+-- Table structure for table `nv4_shops_carrier_config_location`
 --
 
 CREATE TABLE `nv4_shops_carrier_config_location` (
@@ -1910,7 +1907,7 @@ CREATE TABLE `nv4_shops_carrier_config_location` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_carrier_config_weight`
+-- Table structure for table `nv4_shops_carrier_config_weight`
 --
 
 CREATE TABLE `nv4_shops_carrier_config_weight` (
@@ -1924,7 +1921,7 @@ CREATE TABLE `nv4_shops_carrier_config_weight` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_catalogs`
+-- Table structure for table `nv4_shops_catalogs`
 --
 
 CREATE TABLE `nv4_shops_catalogs` (
@@ -1961,7 +1958,7 @@ CREATE TABLE `nv4_shops_catalogs` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_shops_catalogs`
+-- Dumping data for table `nv4_shops_catalogs`
 --
 
 INSERT INTO `nv4_shops_catalogs` (`catid`, `parentid`, `image`, `weight`, `sort`, `lev`, `viewcat`, `numsubcat`, `subcatid`, `inhome`, `numlinks`, `newday`, `typeprice`, `form`, `group_price`, `viewdescriptionhtml`, `admins`, `add_time`, `edit_time`, `groups_view`, `cat_allow_point`, `cat_number_point`, `cat_number_product`, `vi_title`, `vi_title_custom`, `vi_alias`, `vi_description`, `vi_descriptionhtml`, `vi_keywords`, `vi_tag_description`) VALUES
@@ -1973,7 +1970,7 @@ INSERT INTO `nv4_shops_catalogs` (`catid`, `parentid`, `image`, `weight`, `sort`
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_coupons`
+-- Table structure for table `nv4_shops_coupons`
 --
 
 CREATE TABLE `nv4_shops_coupons` (
@@ -1994,7 +1991,7 @@ CREATE TABLE `nv4_shops_coupons` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_coupons_history`
+-- Table structure for table `nv4_shops_coupons_history`
 --
 
 CREATE TABLE `nv4_shops_coupons_history` (
@@ -2008,7 +2005,7 @@ CREATE TABLE `nv4_shops_coupons_history` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_coupons_product`
+-- Table structure for table `nv4_shops_coupons_product`
 --
 
 CREATE TABLE `nv4_shops_coupons_product` (
@@ -2019,7 +2016,7 @@ CREATE TABLE `nv4_shops_coupons_product` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_discounts`
+-- Table structure for table `nv4_shops_discounts`
 --
 
 CREATE TABLE `nv4_shops_discounts` (
@@ -2037,7 +2034,7 @@ CREATE TABLE `nv4_shops_discounts` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_field`
+-- Table structure for table `nv4_shops_field`
 --
 
 CREATE TABLE `nv4_shops_field` (
@@ -2062,7 +2059,7 @@ CREATE TABLE `nv4_shops_field` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_field_value_vi`
+-- Table structure for table `nv4_shops_field_value_vi`
 --
 
 CREATE TABLE `nv4_shops_field_value_vi` (
@@ -2075,7 +2072,7 @@ CREATE TABLE `nv4_shops_field_value_vi` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_files`
+-- Table structure for table `nv4_shops_files`
 --
 
 CREATE TABLE `nv4_shops_files` (
@@ -2093,7 +2090,7 @@ CREATE TABLE `nv4_shops_files` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_files_rows`
+-- Table structure for table `nv4_shops_files_rows`
 --
 
 CREATE TABLE `nv4_shops_files_rows` (
@@ -2105,7 +2102,7 @@ CREATE TABLE `nv4_shops_files_rows` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_group`
+-- Table structure for table `nv4_shops_group`
 --
 
 CREATE TABLE `nv4_shops_group` (
@@ -2132,7 +2129,7 @@ CREATE TABLE `nv4_shops_group` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_shops_group`
+-- Dumping data for table `nv4_shops_group`
 --
 
 INSERT INTO `nv4_shops_group` (`groupid`, `parentid`, `image`, `weight`, `sort`, `lev`, `viewgroup`, `numsubgroup`, `subgroupid`, `inhome`, `indetail`, `add_time`, `edit_time`, `numpro`, `in_order`, `is_require`, `vi_title`, `vi_alias`, `vi_description`, `vi_keywords`) VALUES
@@ -2196,7 +2193,7 @@ INSERT INTO `nv4_shops_group` (`groupid`, `parentid`, `image`, `weight`, `sort`,
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_group_cateid`
+-- Table structure for table `nv4_shops_group_cateid`
 --
 
 CREATE TABLE `nv4_shops_group_cateid` (
@@ -2205,7 +2202,7 @@ CREATE TABLE `nv4_shops_group_cateid` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_shops_group_cateid`
+-- Dumping data for table `nv4_shops_group_cateid`
 --
 
 INSERT INTO `nv4_shops_group_cateid` (`groupid`, `cateid`) VALUES
@@ -2233,7 +2230,7 @@ INSERT INTO `nv4_shops_group_cateid` (`groupid`, `cateid`) VALUES
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_group_items`
+-- Table structure for table `nv4_shops_group_items`
 --
 
 CREATE TABLE `nv4_shops_group_items` (
@@ -2242,7 +2239,7 @@ CREATE TABLE `nv4_shops_group_items` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_shops_group_items`
+-- Dumping data for table `nv4_shops_group_items`
 --
 
 INSERT INTO `nv4_shops_group_items` (`pro_id`, `group_id`) VALUES
@@ -2257,7 +2254,7 @@ INSERT INTO `nv4_shops_group_items` (`pro_id`, `group_id`) VALUES
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_group_quantity`
+-- Table structure for table `nv4_shops_group_quantity`
 --
 
 CREATE TABLE `nv4_shops_group_quantity` (
@@ -2267,7 +2264,7 @@ CREATE TABLE `nv4_shops_group_quantity` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_shops_group_quantity`
+-- Dumping data for table `nv4_shops_group_quantity`
 --
 
 INSERT INTO `nv4_shops_group_quantity` (`pro_id`, `listgroup`, `quantity`) VALUES
@@ -2276,7 +2273,7 @@ INSERT INTO `nv4_shops_group_quantity` (`pro_id`, `listgroup`, `quantity`) VALUE
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_location`
+-- Table structure for table `nv4_shops_location`
 --
 
 CREATE TABLE `nv4_shops_location` (
@@ -2293,7 +2290,7 @@ CREATE TABLE `nv4_shops_location` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_money_vi`
+-- Table structure for table `nv4_shops_money_vi`
 --
 
 CREATE TABLE `nv4_shops_money_vi` (
@@ -2307,7 +2304,7 @@ CREATE TABLE `nv4_shops_money_vi` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_shops_money_vi`
+-- Dumping data for table `nv4_shops_money_vi`
 --
 
 INSERT INTO `nv4_shops_money_vi` (`id`, `code`, `currency`, `symbol`, `exchange`, `round`, `number_format`) VALUES
@@ -2317,7 +2314,7 @@ INSERT INTO `nv4_shops_money_vi` (`id`, `code`, `currency`, `symbol`, `exchange`
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_orders`
+-- Table structure for table `nv4_shops_orders`
 --
 
 CREATE TABLE `nv4_shops_orders` (
@@ -2347,7 +2344,7 @@ CREATE TABLE `nv4_shops_orders` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_orders_id`
+-- Table structure for table `nv4_shops_orders_id`
 --
 
 CREATE TABLE `nv4_shops_orders_id` (
@@ -2363,7 +2360,7 @@ CREATE TABLE `nv4_shops_orders_id` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_orders_id_group`
+-- Table structure for table `nv4_shops_orders_id_group`
 --
 
 CREATE TABLE `nv4_shops_orders_id_group` (
@@ -2374,7 +2371,7 @@ CREATE TABLE `nv4_shops_orders_id_group` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_orders_shipping`
+-- Table structure for table `nv4_shops_orders_shipping`
 --
 
 CREATE TABLE `nv4_shops_orders_shipping` (
@@ -2397,7 +2394,7 @@ CREATE TABLE `nv4_shops_orders_shipping` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_point`
+-- Table structure for table `nv4_shops_point`
 --
 
 CREATE TABLE `nv4_shops_point` (
@@ -2408,7 +2405,7 @@ CREATE TABLE `nv4_shops_point` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_point_history`
+-- Table structure for table `nv4_shops_point_history`
 --
 
 CREATE TABLE `nv4_shops_point_history` (
@@ -2422,7 +2419,7 @@ CREATE TABLE `nv4_shops_point_history` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_point_queue`
+-- Table structure for table `nv4_shops_point_queue`
 --
 
 CREATE TABLE `nv4_shops_point_queue` (
@@ -2434,7 +2431,7 @@ CREATE TABLE `nv4_shops_point_queue` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_review`
+-- Table structure for table `nv4_shops_review`
 --
 
 CREATE TABLE `nv4_shops_review` (
@@ -2452,7 +2449,7 @@ CREATE TABLE `nv4_shops_review` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_rows`
+-- Table structure for table `nv4_shops_rows`
 --
 
 CREATE TABLE `nv4_shops_rows` (
@@ -2506,7 +2503,7 @@ CREATE TABLE `nv4_shops_rows` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_shops_rows`
+-- Dumping data for table `nv4_shops_rows`
 --
 
 INSERT INTO `nv4_shops_rows` (`id`, `listcatid`, `user_id`, `addtime`, `edittime`, `status`, `publtime`, `exptime`, `archive`, `product_code`, `product_number`, `product_price`, `price_config`, `saleprice`, `money_unit`, `product_unit`, `product_weight`, `weight_unit`, `discount_id`, `homeimgfile`, `homeimgthumb`, `homeimgalt`, `otherimage`, `imgposition`, `copyright`, `gift_from`, `gift_to`, `inhome`, `allowed_comm`, `allowed_rating`, `ratingdetail`, `allowed_send`, `allowed_print`, `allowed_save`, `hitstotal`, `hitscm`, `hitslm`, `num_sell`, `showprice`, `vi_title`, `vi_alias`, `vi_hometext`, `vi_bodytext`, `vi_gift_content`, `vi_address`, `vi_tag_title`, `vi_tag_description`) VALUES
@@ -2543,7 +2540,7 @@ INSERT INTO `nv4_shops_rows` (`id`, `listcatid`, `user_id`, `addtime`, `edittime
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_shops`
+-- Table structure for table `nv4_shops_shops`
 --
 
 CREATE TABLE `nv4_shops_shops` (
@@ -2559,7 +2556,7 @@ CREATE TABLE `nv4_shops_shops` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_shops_carrier`
+-- Table structure for table `nv4_shops_shops_carrier`
 --
 
 CREATE TABLE `nv4_shops_shops_carrier` (
@@ -2571,7 +2568,7 @@ CREATE TABLE `nv4_shops_shops_carrier` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_tabs`
+-- Table structure for table `nv4_shops_tabs`
 --
 
 CREATE TABLE `nv4_shops_tabs` (
@@ -2584,7 +2581,7 @@ CREATE TABLE `nv4_shops_tabs` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_shops_tabs`
+-- Dumping data for table `nv4_shops_tabs`
 --
 
 INSERT INTO `nv4_shops_tabs` (`id`, `icon`, `content`, `weight`, `active`, `vi_title`) VALUES
@@ -2595,7 +2592,7 @@ INSERT INTO `nv4_shops_tabs` (`id`, `icon`, `content`, `weight`, `active`, `vi_t
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_tags_id_vi`
+-- Table structure for table `nv4_shops_tags_id_vi`
 --
 
 CREATE TABLE `nv4_shops_tags_id_vi` (
@@ -2605,7 +2602,7 @@ CREATE TABLE `nv4_shops_tags_id_vi` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_shops_tags_id_vi`
+-- Dumping data for table `nv4_shops_tags_id_vi`
 --
 
 INSERT INTO `nv4_shops_tags_id_vi` (`id`, `tid`, `keyword`) VALUES
@@ -2620,7 +2617,7 @@ INSERT INTO `nv4_shops_tags_id_vi` (`id`, `tid`, `keyword`) VALUES
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_tags_vi`
+-- Table structure for table `nv4_shops_tags_vi`
 --
 
 CREATE TABLE `nv4_shops_tags_vi` (
@@ -2634,7 +2631,7 @@ CREATE TABLE `nv4_shops_tags_vi` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_shops_tags_vi`
+-- Dumping data for table `nv4_shops_tags_vi`
 --
 
 INSERT INTO `nv4_shops_tags_vi` (`tid`, `numpro`, `alias`, `image`, `description`, `bodytext`, `keywords`) VALUES
@@ -2649,7 +2646,7 @@ INSERT INTO `nv4_shops_tags_vi` (`tid`, `numpro`, `alias`, `image`, `description
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_template`
+-- Table structure for table `nv4_shops_template`
 --
 
 CREATE TABLE `nv4_shops_template` (
@@ -2663,7 +2660,7 @@ CREATE TABLE `nv4_shops_template` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_transaction`
+-- Table structure for table `nv4_shops_transaction`
 --
 
 CREATE TABLE `nv4_shops_transaction` (
@@ -2682,7 +2679,7 @@ CREATE TABLE `nv4_shops_transaction` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_units`
+-- Table structure for table `nv4_shops_units`
 --
 
 CREATE TABLE `nv4_shops_units` (
@@ -2692,7 +2689,7 @@ CREATE TABLE `nv4_shops_units` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_shops_units`
+-- Dumping data for table `nv4_shops_units`
 --
 
 INSERT INTO `nv4_shops_units` (`id`, `vi_title`, `vi_note`) VALUES
@@ -2702,7 +2699,7 @@ INSERT INTO `nv4_shops_units` (`id`, `vi_title`, `vi_note`) VALUES
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_warehouse`
+-- Table structure for table `nv4_shops_warehouse`
 --
 
 CREATE TABLE `nv4_shops_warehouse` (
@@ -2714,7 +2711,7 @@ CREATE TABLE `nv4_shops_warehouse` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_shops_warehouse`
+-- Dumping data for table `nv4_shops_warehouse`
 --
 
 INSERT INTO `nv4_shops_warehouse` (`wid`, `title`, `note`, `user_id`, `addtime`) VALUES
@@ -2733,7 +2730,7 @@ INSERT INTO `nv4_shops_warehouse` (`wid`, `title`, `note`, `user_id`, `addtime`)
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_warehouse_logs`
+-- Table structure for table `nv4_shops_warehouse_logs`
 --
 
 CREATE TABLE `nv4_shops_warehouse_logs` (
@@ -2746,7 +2743,7 @@ CREATE TABLE `nv4_shops_warehouse_logs` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_shops_warehouse_logs`
+-- Dumping data for table `nv4_shops_warehouse_logs`
 --
 
 INSERT INTO `nv4_shops_warehouse_logs` (`logid`, `wid`, `pro_id`, `quantity`, `price`, `money_unit`) VALUES
@@ -2765,7 +2762,7 @@ INSERT INTO `nv4_shops_warehouse_logs` (`logid`, `wid`, `pro_id`, `quantity`, `p
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_warehouse_logs_group`
+-- Table structure for table `nv4_shops_warehouse_logs_group`
 --
 
 CREATE TABLE `nv4_shops_warehouse_logs_group` (
@@ -2778,7 +2775,7 @@ CREATE TABLE `nv4_shops_warehouse_logs_group` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_shops_warehouse_logs_group`
+-- Dumping data for table `nv4_shops_warehouse_logs_group`
 --
 
 INSERT INTO `nv4_shops_warehouse_logs_group` (`id`, `logid`, `listgroup`, `quantity`, `price`, `money_unit`) VALUES
@@ -2789,7 +2786,7 @@ INSERT INTO `nv4_shops_warehouse_logs_group` (`id`, `logid`, `listgroup`, `quant
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_weight_vi`
+-- Table structure for table `nv4_shops_weight_vi`
 --
 
 CREATE TABLE `nv4_shops_weight_vi` (
@@ -2801,7 +2798,7 @@ CREATE TABLE `nv4_shops_weight_vi` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_shops_weight_vi`
+-- Dumping data for table `nv4_shops_weight_vi`
 --
 
 INSERT INTO `nv4_shops_weight_vi` (`id`, `code`, `title`, `exchange`, `round`) VALUES
@@ -2811,7 +2808,7 @@ INSERT INTO `nv4_shops_weight_vi` (`id`, `code`, `title`, `exchange`, `round`) V
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_shops_wishlist`
+-- Table structure for table `nv4_shops_wishlist`
 --
 
 CREATE TABLE `nv4_shops_wishlist` (
@@ -2823,7 +2820,7 @@ CREATE TABLE `nv4_shops_wishlist` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_tuvan_specs`
+-- Table structure for table `nv4_tuvan_specs`
 --
 
 CREATE TABLE `nv4_tuvan_specs` (
@@ -2844,7 +2841,7 @@ CREATE TABLE `nv4_tuvan_specs` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_tuvan_specs`
+-- Dumping data for table `nv4_tuvan_specs`
 --
 
 INSERT INTO `nv4_tuvan_specs` (`product_id`, `brand`, `cpu_name`, `cpu_score`, `ram_gb`, `ssd_gb`, `gpu_name`, `gpu_score`, `has_dgpu`, `screen_inch`, `screen_note`, `weight_kg`, `battery_hours`, `tags`) VALUES
@@ -2881,7 +2878,7 @@ INSERT INTO `nv4_tuvan_specs` (`product_id`, `brand`, `cpu_name`, `cpu_score`, `
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_upload_dir`
+-- Table structure for table `nv4_upload_dir`
 --
 
 CREATE TABLE `nv4_upload_dir` (
@@ -2896,7 +2893,7 @@ CREATE TABLE `nv4_upload_dir` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_upload_dir`
+-- Dumping data for table `nv4_upload_dir`
 --
 
 INSERT INTO `nv4_upload_dir` (`did`, `dirname`, `time`, `total_size`, `thumb_type`, `thumb_width`, `thumb_height`, `thumb_quality`) VALUES
@@ -2926,7 +2923,7 @@ INSERT INTO `nv4_upload_dir` (`did`, `dirname`, `time`, `total_size`, `thumb_typ
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_upload_file`
+-- Table structure for table `nv4_upload_file`
 --
 
 CREATE TABLE `nv4_upload_file` (
@@ -2946,7 +2943,7 @@ CREATE TABLE `nv4_upload_file` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_upload_file`
+-- Dumping data for table `nv4_upload_file`
 --
 
 INSERT INTO `nv4_upload_file` (`name`, `ext`, `type`, `filesize`, `src`, `srcwidth`, `srcheight`, `sizes`, `userid`, `mtime`, `did`, `title`, `alt`) VALUES
@@ -2980,7 +2977,7 @@ INSERT INTO `nv4_upload_file` (`name`, `ext`, `type`, `filesize`, `src`, `srcwid
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_users`
+-- Table structure for table `nv4_users`
 --
 
 CREATE TABLE `nv4_users` (
@@ -3020,17 +3017,17 @@ CREATE TABLE `nv4_users` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_users`
+-- Dumping data for table `nv4_users`
 --
 
 INSERT INTO `nv4_users` (`userid`, `group_id`, `username`, `md5username`, `password`, `email`, `first_name`, `last_name`, `gender`, `photo`, `birthday`, `sig`, `regdate`, `question`, `answer`, `passlostkey`, `view_mail`, `remember`, `in_groups`, `active`, `active2step`, `secretkey`, `checknum`, `last_login`, `last_ip`, `last_agent`, `last_openid`, `last_update`, `idsite`, `safemode`, `safekey`, `email_verification_time`, `active_obj`) VALUES
-(1, 1, 'admin', '21232f297a57a5a743894a0e4a801fc3', '{CRYPT}$2y$10$DIXZeCpMisZVlomFyuAiwOC4Y04Rk8h4wP/1ZkFQg/VR4eRxAKPPe', 'anhemqk2018@gmail.com', 'admin', '', '', '', 0, '', 1795017406, 'Ai là GOAT ?', 'Ronaldo', '', 0, 1, '1,4', 1, 0, '', '0a30d0dfd7fa91368b15df3c4a7f1b05', 1796319156, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36', '', 0, 0, 0, '', -3, 'SYSTEM'),
+(1, 1, 'admin', '21232f297a57a5a743894a0e4a801fc3', '{CRYPT}$2y$10$DIXZeCpMisZVlomFyuAiwOC4Y04Rk8h4wP/1ZkFQg/VR4eRxAKPPe', 'anhemqk2018@gmail.com', 'admin', '', '', '', 0, '', 1795017406, 'Ai là GOAT ?', 'Ronaldo', '', 0, 1, '1,4', 1, 0, '', '6bc51c4f04f5a7e73719f1a7e694056c', 1796032517, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36', '', 0, 0, 0, '', -3, 'SYSTEM'),
 (2, 4, 'Hocvo', '3c16e3c715290e07e644119e76f7ca1a', '{CRYPT}$2y$10$FntmWjRAIzTwcBcKV1iHF.TeESE77q7N0qj4FctsltXN9n.Yp6s2G', 'votahoc@gmail.com', 'Học', 'Võ Tá', 'M', '', 1119891600, '', 1796032338, 'Nhà có mấy con chó?', '2 con', '', 0, 0, '', 1, 0, '', '', 0, '', '', '', 0, 0, 0, '', -2, '1');
 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_users_backupcodes`
+-- Table structure for table `nv4_users_backupcodes`
 --
 
 CREATE TABLE `nv4_users_backupcodes` (
@@ -3044,7 +3041,7 @@ CREATE TABLE `nv4_users_backupcodes` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_users_config`
+-- Table structure for table `nv4_users_config`
 --
 
 CREATE TABLE `nv4_users_config` (
@@ -3054,7 +3051,7 @@ CREATE TABLE `nv4_users_config` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_users_config`
+-- Dumping data for table `nv4_users_config`
 --
 
 INSERT INTO `nv4_users_config` (`config`, `content`, `edit_time`) VALUES
@@ -3076,7 +3073,7 @@ INSERT INTO `nv4_users_config` (`config`, `content`, `edit_time`) VALUES
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_users_edit`
+-- Table structure for table `nv4_users_edit`
 --
 
 CREATE TABLE `nv4_users_edit` (
@@ -3089,7 +3086,7 @@ CREATE TABLE `nv4_users_edit` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_users_field`
+-- Table structure for table `nv4_users_field`
 --
 
 CREATE TABLE `nv4_users_field` (
@@ -3115,7 +3112,7 @@ CREATE TABLE `nv4_users_field` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_users_field`
+-- Dumping data for table `nv4_users_field`
 --
 
 INSERT INTO `nv4_users_field` (`fid`, `field`, `weight`, `field_type`, `field_choices`, `sql_choices`, `match_type`, `match_regex`, `func_callback`, `min_length`, `max_length`, `required`, `show_register`, `user_editable`, `show_profile`, `class`, `language`, `default_value`, `is_system`) VALUES
@@ -3130,7 +3127,7 @@ INSERT INTO `nv4_users_field` (`fid`, `field`, `weight`, `field_type`, `field_ch
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_users_groups`
+-- Table structure for table `nv4_users_groups`
 --
 
 CREATE TABLE `nv4_users_groups` (
@@ -3154,7 +3151,7 @@ CREATE TABLE `nv4_users_groups` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_users_groups`
+-- Dumping data for table `nv4_users_groups`
 --
 
 INSERT INTO `nv4_users_groups` (`group_id`, `alias`, `email`, `group_type`, `group_color`, `group_avatar`, `require_2step_admin`, `require_2step_site`, `is_default`, `add_time`, `exp_time`, `weight`, `act`, `idsite`, `numbers`, `siteus`, `config`) VALUES
@@ -3172,7 +3169,7 @@ INSERT INTO `nv4_users_groups` (`group_id`, `alias`, `email`, `group_type`, `gro
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_users_groups_detail`
+-- Table structure for table `nv4_users_groups_detail`
 --
 
 CREATE TABLE `nv4_users_groups_detail` (
@@ -3184,7 +3181,7 @@ CREATE TABLE `nv4_users_groups_detail` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_users_groups_detail`
+-- Dumping data for table `nv4_users_groups_detail`
 --
 
 INSERT INTO `nv4_users_groups_detail` (`group_id`, `lang`, `title`, `description`, `content`) VALUES
@@ -3202,7 +3199,7 @@ INSERT INTO `nv4_users_groups_detail` (`group_id`, `lang`, `title`, `description
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_users_groups_users`
+-- Table structure for table `nv4_users_groups_users`
 --
 
 CREATE TABLE `nv4_users_groups_users` (
@@ -3216,7 +3213,7 @@ CREATE TABLE `nv4_users_groups_users` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_users_groups_users`
+-- Dumping data for table `nv4_users_groups_users`
 --
 
 INSERT INTO `nv4_users_groups_users` (`group_id`, `userid`, `is_leader`, `approved`, `data`, `time_requested`, `time_approved`) VALUES
@@ -3225,7 +3222,7 @@ INSERT INTO `nv4_users_groups_users` (`group_id`, `userid`, `is_leader`, `approv
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_users_info`
+-- Table structure for table `nv4_users_info`
 --
 
 CREATE TABLE `nv4_users_info` (
@@ -3233,7 +3230,7 @@ CREATE TABLE `nv4_users_info` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_users_info`
+-- Dumping data for table `nv4_users_info`
 --
 
 INSERT INTO `nv4_users_info` (`userid`) VALUES
@@ -3243,7 +3240,7 @@ INSERT INTO `nv4_users_info` (`userid`) VALUES
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_users_openid`
+-- Table structure for table `nv4_users_openid`
 --
 
 CREATE TABLE `nv4_users_openid` (
@@ -3257,7 +3254,7 @@ CREATE TABLE `nv4_users_openid` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_users_question`
+-- Table structure for table `nv4_users_question`
 --
 
 CREATE TABLE `nv4_users_question` (
@@ -3270,7 +3267,7 @@ CREATE TABLE `nv4_users_question` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_users_question`
+-- Dumping data for table `nv4_users_question`
 --
 
 INSERT INTO `nv4_users_question` (`qid`, `title`, `lang`, `weight`, `add_time`, `edit_time`) VALUES
@@ -3285,7 +3282,7 @@ INSERT INTO `nv4_users_question` (`qid`, `title`, `lang`, `weight`, `add_time`, 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_users_reg`
+-- Table structure for table `nv4_users_reg`
 --
 
 CREATE TABLE `nv4_users_reg` (
@@ -3311,7 +3308,7 @@ CREATE TABLE `nv4_users_reg` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_about`
+-- Table structure for table `nv4_vi_about`
 --
 
 CREATE TABLE `nv4_vi_about` (
@@ -3337,7 +3334,7 @@ CREATE TABLE `nv4_vi_about` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_about`
+-- Dumping data for table `nv4_vi_about`
 --
 
 INSERT INTO `nv4_vi_about` (`id`, `title`, `alias`, `image`, `imagealt`, `imageposition`, `description`, `bodytext`, `keywords`, `socialbutton`, `activecomm`, `layout_func`, `weight`, `admin_id`, `add_time`, `edit_time`, `status`, `hitstotal`, `hot_post`) VALUES
@@ -3351,7 +3348,7 @@ INSERT INTO `nv4_vi_about` (`id`, `title`, `alias`, `image`, `imagealt`, `imagep
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_about_config`
+-- Table structure for table `nv4_vi_about_config`
 --
 
 CREATE TABLE `nv4_vi_about_config` (
@@ -3360,7 +3357,7 @@ CREATE TABLE `nv4_vi_about_config` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_about_config`
+-- Dumping data for table `nv4_vi_about_config`
 --
 
 INSERT INTO `nv4_vi_about_config` (`config_name`, `config_value`) VALUES
@@ -3376,92 +3373,7 @@ INSERT INTO `nv4_vi_about_config` (`config_name`, `config_value`) VALUES
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_baohanh_history`
---
-
-CREATE TABLE `nv4_vi_baohanh_history` (
-  `id` int(11) UNSIGNED NOT NULL,
-  `warranty_id` int(11) UNSIGNED NOT NULL,
-  `service_date` date NOT NULL,
-  `service_center` varchar(255) NOT NULL DEFAULT '',
-  `issue` text NOT NULL,
-  `resolution` text NOT NULL,
-  `cost` bigint(20) UNSIGNED NOT NULL DEFAULT 0,
-  `created_at` int(11) UNSIGNED NOT NULL DEFAULT 0
-) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
--- --------------------------------------------------------
-
---
--- Cấu trúc bảng cho bảng `nv4_vi_baohanh_requests`
---
-
-CREATE TABLE `nv4_vi_baohanh_requests` (
-  `id` int(11) UNSIGNED NOT NULL,
-  `customer_name` varchar(120) NOT NULL,
-  `phone` varchar(20) NOT NULL,
-  `email` varchar(120) NOT NULL DEFAULT '',
-  `product_name` varchar(255) NOT NULL,
-  `serial_number` varchar(80) NOT NULL,
-  `purchase_date` date DEFAULT NULL,
-  `issue` text NOT NULL,
-  `status` tinyint(1) UNSIGNED NOT NULL DEFAULT 0,
-  `admin_note` text NOT NULL,
-  `created_at` int(11) UNSIGNED NOT NULL DEFAULT 0,
-  `updated_at` int(11) UNSIGNED NOT NULL DEFAULT 0
-) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
--- --------------------------------------------------------
-
---
--- Cấu trúc bảng cho bảng `nv4_vi_baohanh_request_meta`
---
-
-CREATE TABLE `nv4_vi_baohanh_request_meta` (
-  `request_id` int(11) UNSIGNED NOT NULL,
-  `preferred_location` varchar(255) NOT NULL DEFAULT '',
-  `branch_name` varchar(255) NOT NULL DEFAULT '',
-  `branch_address` varchar(500) NOT NULL DEFAULT '',
-  `estimate_cost` bigint(20) UNSIGNED NOT NULL DEFAULT 0,
-  `updated_at` int(11) UNSIGNED NOT NULL DEFAULT 0
-) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
--- --------------------------------------------------------
-
---
--- Cấu trúc bảng cho bảng `nv4_vi_baohanh_warranties`
---
-
-CREATE TABLE `nv4_vi_baohanh_warranties` (
-  `id` int(11) UNSIGNED NOT NULL,
-  `machine_code` varchar(80) NOT NULL,
-  `brand` varchar(80) NOT NULL DEFAULT '',
-  `model` varchar(255) NOT NULL,
-  `details` text NOT NULL,
-  `image_url` varchar(500) NOT NULL DEFAULT '',
-  `customer_name` varchar(120) NOT NULL DEFAULT '',
-  `phone` varchar(20) NOT NULL DEFAULT '',
-  `purchase_date` date NOT NULL,
-  `warranty_months` smallint(5) UNSIGNED NOT NULL DEFAULT 12,
-  `created_at` int(11) UNSIGNED NOT NULL DEFAULT 0
-) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
---
--- Đang đổ dữ liệu cho bảng `nv4_vi_baohanh_warranties`
---
-
-INSERT INTO `nv4_vi_baohanh_warranties` (`id`, `machine_code`, `brand`, `model`, `details`, `image_url`, `customer_name`, `phone`, `purchase_date`, `warranty_months`, `created_at`) VALUES
-(1, 'TEST-BAOHANH-001', 'Lenovo', 'ThinkPad E14 Gen 5', 'Du lieu gia lap de kiem thu tra cuu.', '', 'Khach thu nghiem 01', '', '2026-06-03', 12, 1796319113),
-(2, 'TEST-BAOHANH-002', 'Dell', 'Inspiron 14 5430', 'Du lieu gia lap de kiem thu tra cuu.', '', 'Khach thu nghiem 02', '', '2024-01-15', 12, 1796319113),
-(3, 'TEST-BAOHANH-003', 'ASUS', 'Vivobook 15 X1504', 'Du lieu gia lap de kiem thu tra cuu.', '', 'Khach thu nghiem 03', '', '2025-12-03', 24, 1796319113),
-(4, 'TEST-BAOHANH-004', 'Acer', 'Aspire 5 A515', 'Du lieu gia lap de kiem thu tra cuu.', '', 'Khach thu nghiem 04', '', '2023-08-20', 6, 1796319113),
-(5, 'TEST-BAOHANH-005', 'HP', 'Pavilion 15', 'Du lieu gia lap de kiem thu tra cuu.', '', 'Khach thu nghiem 05', '', '2026-01-10', 12, 1796319113),
-(6, 'TEST-BAOHANH-006', 'MSI', 'Modern 14 C13M', 'Du lieu gia lap de kiem thu tra cuu.', '', 'Khach thu nghiem 06', '', '2026-10-15', 6, 1796319113);
-
--- --------------------------------------------------------
-
---
--- Cấu trúc bảng cho bảng `nv4_vi_blocks_groups`
+-- Table structure for table `nv4_vi_blocks_groups`
 --
 
 CREATE TABLE `nv4_vi_blocks_groups` (
@@ -3483,7 +3395,7 @@ CREATE TABLE `nv4_vi_blocks_groups` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_blocks_groups`
+-- Dumping data for table `nv4_vi_blocks_groups`
 --
 
 INSERT INTO `nv4_vi_blocks_groups` (`bid`, `theme`, `module`, `file_name`, `title`, `link`, `template`, `position`, `exp_time`, `active`, `act`, `groups_view`, `all_func`, `weight`, `config`) VALUES
@@ -3517,7 +3429,7 @@ INSERT INTO `nv4_vi_blocks_groups` (`bid`, `theme`, `module`, `file_name`, `titl
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_blocks_weight`
+-- Table structure for table `nv4_vi_blocks_weight`
 --
 
 CREATE TABLE `nv4_vi_blocks_weight` (
@@ -3527,7 +3439,7 @@ CREATE TABLE `nv4_vi_blocks_weight` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_blocks_weight`
+-- Dumping data for table `nv4_vi_blocks_weight`
 --
 
 INSERT INTO `nv4_vi_blocks_weight` (`bid`, `func_id`, `weight`) VALUES
@@ -5219,33 +5131,12 @@ INSERT INTO `nv4_vi_blocks_weight` (`bid`, `func_id`, `weight`) VALUES
 (24, 95, 1),
 (25, 95, 2),
 (26, 95, 3),
-(27, 95, 4),
-(16, 96, 1),
-(18, 96, 1),
-(34, 96, 1),
-(11, 96, 1),
-(12, 96, 2),
-(31, 96, 1),
-(20, 96, 1),
-(17, 96, 1),
-(15, 96, 1),
-(13, 96, 1),
-(14, 96, 2),
-(19, 96, 1),
-(30, 96, 1),
-(28, 96, 1),
-(29, 96, 1),
-(22, 96, 1),
-(23, 96, 2),
-(24, 96, 1),
-(25, 96, 2),
-(26, 96, 3),
-(27, 96, 4);
+(27, 95, 4);
 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_comment`
+-- Table structure for table `nv4_vi_comment`
 --
 
 CREATE TABLE `nv4_vi_comment` (
@@ -5269,7 +5160,7 @@ CREATE TABLE `nv4_vi_comment` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_contact_department`
+-- Table structure for table `nv4_vi_contact_department`
 --
 
 CREATE TABLE `nv4_vi_contact_department` (
@@ -5291,7 +5182,7 @@ CREATE TABLE `nv4_vi_contact_department` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_contact_department`
+-- Dumping data for table `nv4_vi_contact_department`
 --
 
 INSERT INTO `nv4_vi_contact_department` (`id`, `full_name`, `alias`, `image`, `phone`, `fax`, `email`, `address`, `note`, `others`, `cats`, `admins`, `act`, `weight`, `is_default`) VALUES
@@ -5301,7 +5192,7 @@ INSERT INTO `nv4_vi_contact_department` (`id`, `full_name`, `alias`, `image`, `p
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_contact_reply`
+-- Table structure for table `nv4_vi_contact_reply`
 --
 
 CREATE TABLE `nv4_vi_contact_reply` (
@@ -5315,7 +5206,7 @@ CREATE TABLE `nv4_vi_contact_reply` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_contact_send`
+-- Table structure for table `nv4_vi_contact_send`
 --
 
 CREATE TABLE `nv4_vi_contact_send` (
@@ -5341,7 +5232,7 @@ CREATE TABLE `nv4_vi_contact_send` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_contact_supporter`
+-- Table structure for table `nv4_vi_contact_supporter`
 --
 
 CREATE TABLE `nv4_vi_contact_supporter` (
@@ -5359,7 +5250,7 @@ CREATE TABLE `nv4_vi_contact_supporter` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_freecontent_blocks`
+-- Table structure for table `nv4_vi_freecontent_blocks`
 --
 
 CREATE TABLE `nv4_vi_freecontent_blocks` (
@@ -5369,7 +5260,7 @@ CREATE TABLE `nv4_vi_freecontent_blocks` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_freecontent_blocks`
+-- Dumping data for table `nv4_vi_freecontent_blocks`
 --
 
 INSERT INTO `nv4_vi_freecontent_blocks` (`bid`, `title`, `description`) VALUES
@@ -5378,7 +5269,7 @@ INSERT INTO `nv4_vi_freecontent_blocks` (`bid`, `title`, `description`) VALUES
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_freecontent_rows`
+-- Table structure for table `nv4_vi_freecontent_rows`
 --
 
 CREATE TABLE `nv4_vi_freecontent_rows` (
@@ -5395,7 +5286,7 @@ CREATE TABLE `nv4_vi_freecontent_rows` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_freecontent_rows`
+-- Dumping data for table `nv4_vi_freecontent_rows`
 --
 
 INSERT INTO `nv4_vi_freecontent_rows` (`id`, `bid`, `title`, `description`, `link`, `target`, `image`, `start_time`, `end_time`, `status`) VALUES
@@ -5408,7 +5299,7 @@ INSERT INTO `nv4_vi_freecontent_rows` (`id`, `bid`, `title`, `description`, `lin
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_menu`
+-- Table structure for table `nv4_vi_menu`
 --
 
 CREATE TABLE `nv4_vi_menu` (
@@ -5417,7 +5308,7 @@ CREATE TABLE `nv4_vi_menu` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_menu`
+-- Dumping data for table `nv4_vi_menu`
 --
 
 INSERT INTO `nv4_vi_menu` (`id`, `title`) VALUES
@@ -5426,7 +5317,7 @@ INSERT INTO `nv4_vi_menu` (`id`, `title`) VALUES
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_menu_rows`
+-- Table structure for table `nv4_vi_menu_rows`
 --
 
 CREATE TABLE `nv4_vi_menu_rows` (
@@ -5452,7 +5343,7 @@ CREATE TABLE `nv4_vi_menu_rows` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_menu_rows`
+-- Dumping data for table `nv4_vi_menu_rows`
 --
 
 INSERT INTO `nv4_vi_menu_rows` (`id`, `parentid`, `mid`, `title`, `link`, `icon`, `image`, `note`, `weight`, `sort`, `lev`, `subitem`, `groups_view`, `module_name`, `op`, `target`, `css`, `active_type`, `status`) VALUES
@@ -5472,13 +5363,12 @@ INSERT INTO `nv4_vi_menu_rows` (`id`, `parentid`, `mid`, `title`, `link`, `icon`
 (372, 0, 2, 'Quảng cáo', '/LaptopStore/LaptopStore/index.php?language=vi&nv=banners', '', '', '', 10, 10, 0, '', '6', 'banners', '', 1, '', 1, 0),
 (371, 0, 2, 'Thăm dò ý kiến', '/LaptopStore/LaptopStore/index.php?language=vi&nv=voting', '', '', '', 9, 9, 0, '', '6', 'voting', '', 1, '', 1, 0),
 (367, 0, 2, 'Tin Tức', '/LaptopStore/LaptopStore/index.php?language=vi&nv=news', '', '', '', 6, 6, 0, '', '6', 'news', '', 1, '', 1, 0),
-(366, 0, 2, 'Giới thiệu', '/LaptopStore/LaptopStore/index.php?language=vi&nv=about', '', '', '', 4, 4, 0, '', '6', 'about', '', 1, '', 1, 1),
-(383, 0, 2, 'Bảo Hành', '/LaptopStore/LaptopStore/index.php?language=vi&nv=baohanh', '', '', '', 18, 18, 0, '', '6', 'baohanh', '', 1, '', 1, 1);
+(366, 0, 2, 'Giới thiệu', '/LaptopStore/LaptopStore/index.php?language=vi&nv=about', '', '', '', 4, 4, 0, '', '6', 'about', '', 1, '', 1, 1);
 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_modblocks`
+-- Table structure for table `nv4_vi_modblocks`
 --
 
 CREATE TABLE `nv4_vi_modblocks` (
@@ -5491,7 +5381,7 @@ CREATE TABLE `nv4_vi_modblocks` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_modfuncs`
+-- Table structure for table `nv4_vi_modfuncs`
 --
 
 CREATE TABLE `nv4_vi_modfuncs` (
@@ -5508,7 +5398,7 @@ CREATE TABLE `nv4_vi_modfuncs` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_modfuncs`
+-- Dumping data for table `nv4_vi_modfuncs`
 --
 
 INSERT INTO `nv4_vi_modfuncs` (`func_id`, `func_name`, `alias`, `func_custom_name`, `func_site_title`, `in_module`, `show_func`, `in_submenu`, `subweight`, `setting`) VALUES
@@ -5606,13 +5496,12 @@ INSERT INTO `nv4_vi_modfuncs` (`func_id`, `func_name`, `alias`, `func_custom_nam
 (92, 'wishlist', 'wishlist', 'Wishlist', '', 'shops', 1, 0, 11, ''),
 (93, 'wishlist_update', 'wishlist_update', 'Wishlist_update', '', 'shops', 0, 0, 0, ''),
 (94, 'main', 'main', 'Main', '', 'tragop', 1, 0, 1, ''),
-(95, 'main', 'main', 'Main', '', 'tuvan', 1, 1, 1, ''),
-(96, 'main', 'main', 'Main', '', 'baohanh', 1, 1, 1, '');
+(95, 'main', 'main', 'Main', '', 'tuvan', 1, 1, 1, '');
 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_modthemes`
+-- Table structure for table `nv4_vi_modthemes`
 --
 
 CREATE TABLE `nv4_vi_modthemes` (
@@ -5622,7 +5511,7 @@ CREATE TABLE `nv4_vi_modthemes` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_modthemes`
+-- Dumping data for table `nv4_vi_modthemes`
 --
 
 INSERT INTO `nv4_vi_modthemes` (`func_id`, `layout`, `theme`) VALUES
@@ -5770,14 +5659,12 @@ INSERT INTO `nv4_vi_modthemes` (`func_id`, `layout`, `theme`) VALUES
 (94, 'main', 'default'),
 (94, 'main', 'mobile_default'),
 (95, 'left-main-right', 'default'),
-(95, 'main', 'mobile_default'),
-(96, 'left-main-right', 'default'),
-(96, 'main', 'mobile_default');
+(95, 'main', 'mobile_default');
 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_modules`
+-- Table structure for table `nv4_vi_modules`
 --
 
 CREATE TABLE `nv4_vi_modules` (
@@ -5805,7 +5692,7 @@ CREATE TABLE `nv4_vi_modules` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_modules`
+-- Dumping data for table `nv4_vi_modules`
 --
 
 INSERT INTO `nv4_vi_modules` (`title`, `module_file`, `module_data`, `module_upload`, `module_theme`, `custom_title`, `site_title`, `admin_title`, `set_time`, `main_file`, `admin_file`, `theme`, `mobile`, `description`, `keywords`, `groups_view`, `weight`, `act`, `admins`, `rss`, `sitemap`) VALUES
@@ -5826,13 +5713,12 @@ INSERT INTO `nv4_vi_modules` (`title`, `module_file`, `module_data`, `module_upl
 ('two-step-verification', 'two-step-verification', 'two_step_verification', 'two_step_verification', 'two-step-verification', 'Xác thực hai bước', '', '', 1795017340, 1, 0, '', '', '', '', '6', 15, 1, '', 0, 1),
 ('shops', 'shops', 'shops', 'shops', 'shops', 'Sản phẩm', 'Danh sách sản phẩm Laptop', 'Quản lý sản phẩm', 1795018154, 1, 1, '', '', '', '', '6', 16, 1, '', 1, 1),
 ('tragop', 'tragop', 'tragop', 'tragop', 'tragop', 'Dự toán trả góp', '', 'Quản lý trả góp', 1795020902, 1, 1, '', '', '', '', '6', 17, 1, '', 0, 0),
-('tuvan', 'tuvan', 'tuvan', 'tuvan', 'tuvan', 'Tư vấn mua hàng', '', 'Tư vấn mua hàng', 1796032837, 1, 1, '', '', '', '', '6', 18, 1, '', 0, 0),
-('baohanh', 'baohanh', 'baohanh', 'baohanh', 'baohanh', 'Bảo Hành', '', '', 1796319325, 1, 1, '', '', '', '', '6', 19, 1, '', 0, 0);
+('tuvan', 'tuvan', 'tuvan', 'tuvan', 'tuvan', 'Tư vấn mua hàng', '', 'Tư vấn mua hàng', 1796032837, 1, 1, '', '', '', '', '6', 18, 1, '', 0, 0);
 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_1`
+-- Table structure for table `nv4_vi_news_1`
 --
 
 CREATE TABLE `nv4_vi_news_1` (
@@ -5867,7 +5753,7 @@ CREATE TABLE `nv4_vi_news_1` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_news_1`
+-- Dumping data for table `nv4_vi_news_1`
 --
 
 INSERT INTO `nv4_vi_news_1` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, `author`, `sourceid`, `addtime`, `edittime`, `status`, `weight`, `publtime`, `exptime`, `archive`, `title`, `alias`, `hometext`, `homeimgfile`, `homeimgalt`, `homeimgthumb`, `inhome`, `allowed_comm`, `allowed_rating`, `external_link`, `hitstotal`, `hitscm`, `total_rating`, `click_rating`) VALUES
@@ -5882,7 +5768,7 @@ INSERT INTO `nv4_vi_news_1` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_2`
+-- Table structure for table `nv4_vi_news_2`
 --
 
 CREATE TABLE `nv4_vi_news_2` (
@@ -5917,7 +5803,7 @@ CREATE TABLE `nv4_vi_news_2` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_news_2`
+-- Dumping data for table `nv4_vi_news_2`
 --
 
 INSERT INTO `nv4_vi_news_2` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, `author`, `sourceid`, `addtime`, `edittime`, `status`, `weight`, `publtime`, `exptime`, `archive`, `title`, `alias`, `hometext`, `homeimgfile`, `homeimgalt`, `homeimgthumb`, `inhome`, `allowed_comm`, `allowed_rating`, `external_link`, `hitstotal`, `hitscm`, `total_rating`, `click_rating`) VALUES
@@ -5928,7 +5814,7 @@ INSERT INTO `nv4_vi_news_2` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_3`
+-- Table structure for table `nv4_vi_news_3`
 --
 
 CREATE TABLE `nv4_vi_news_3` (
@@ -5963,7 +5849,7 @@ CREATE TABLE `nv4_vi_news_3` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_news_3`
+-- Dumping data for table `nv4_vi_news_3`
 --
 
 INSERT INTO `nv4_vi_news_3` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, `author`, `sourceid`, `addtime`, `edittime`, `status`, `weight`, `publtime`, `exptime`, `archive`, `title`, `alias`, `hometext`, `homeimgfile`, `homeimgalt`, `homeimgthumb`, `inhome`, `allowed_comm`, `allowed_rating`, `external_link`, `hitstotal`, `hitscm`, `total_rating`, `click_rating`) VALUES
@@ -5972,7 +5858,7 @@ INSERT INTO `nv4_vi_news_3` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_4`
+-- Table structure for table `nv4_vi_news_4`
 --
 
 CREATE TABLE `nv4_vi_news_4` (
@@ -6007,7 +5893,7 @@ CREATE TABLE `nv4_vi_news_4` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_news_4`
+-- Dumping data for table `nv4_vi_news_4`
 --
 
 INSERT INTO `nv4_vi_news_4` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, `author`, `sourceid`, `addtime`, `edittime`, `status`, `weight`, `publtime`, `exptime`, `archive`, `title`, `alias`, `hometext`, `homeimgfile`, `homeimgalt`, `homeimgthumb`, `inhome`, `allowed_comm`, `allowed_rating`, `external_link`, `hitstotal`, `hitscm`, `total_rating`, `click_rating`) VALUES
@@ -6021,7 +5907,7 @@ INSERT INTO `nv4_vi_news_4` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_5`
+-- Table structure for table `nv4_vi_news_5`
 --
 
 CREATE TABLE `nv4_vi_news_5` (
@@ -6056,7 +5942,7 @@ CREATE TABLE `nv4_vi_news_5` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_news_5`
+-- Dumping data for table `nv4_vi_news_5`
 --
 
 INSERT INTO `nv4_vi_news_5` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, `author`, `sourceid`, `addtime`, `edittime`, `status`, `weight`, `publtime`, `exptime`, `archive`, `title`, `alias`, `hometext`, `homeimgfile`, `homeimgalt`, `homeimgthumb`, `inhome`, `allowed_comm`, `allowed_rating`, `external_link`, `hitstotal`, `hitscm`, `total_rating`, `click_rating`) VALUES
@@ -6065,7 +5951,7 @@ INSERT INTO `nv4_vi_news_5` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_6`
+-- Table structure for table `nv4_vi_news_6`
 --
 
 CREATE TABLE `nv4_vi_news_6` (
@@ -6100,7 +5986,7 @@ CREATE TABLE `nv4_vi_news_6` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_news_6`
+-- Dumping data for table `nv4_vi_news_6`
 --
 
 INSERT INTO `nv4_vi_news_6` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, `author`, `sourceid`, `addtime`, `edittime`, `status`, `weight`, `publtime`, `exptime`, `archive`, `title`, `alias`, `hometext`, `homeimgfile`, `homeimgalt`, `homeimgthumb`, `inhome`, `allowed_comm`, `allowed_rating`, `external_link`, `hitstotal`, `hitscm`, `total_rating`, `click_rating`) VALUES
@@ -6109,7 +5995,7 @@ INSERT INTO `nv4_vi_news_6` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_7`
+-- Table structure for table `nv4_vi_news_7`
 --
 
 CREATE TABLE `nv4_vi_news_7` (
@@ -6144,7 +6030,7 @@ CREATE TABLE `nv4_vi_news_7` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_news_7`
+-- Dumping data for table `nv4_vi_news_7`
 --
 
 INSERT INTO `nv4_vi_news_7` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, `author`, `sourceid`, `addtime`, `edittime`, `status`, `weight`, `publtime`, `exptime`, `archive`, `title`, `alias`, `hometext`, `homeimgfile`, `homeimgalt`, `homeimgthumb`, `inhome`, `allowed_comm`, `allowed_rating`, `external_link`, `hitstotal`, `hitscm`, `total_rating`, `click_rating`) VALUES
@@ -6154,7 +6040,7 @@ INSERT INTO `nv4_vi_news_7` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_admins`
+-- Table structure for table `nv4_vi_news_admins`
 --
 
 CREATE TABLE `nv4_vi_news_admins` (
@@ -6171,7 +6057,7 @@ CREATE TABLE `nv4_vi_news_admins` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_author`
+-- Table structure for table `nv4_vi_news_author`
 --
 
 CREATE TABLE `nv4_vi_news_author` (
@@ -6190,7 +6076,7 @@ CREATE TABLE `nv4_vi_news_author` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_authorlist`
+-- Table structure for table `nv4_vi_news_authorlist`
 --
 
 CREATE TABLE `nv4_vi_news_authorlist` (
@@ -6203,7 +6089,7 @@ CREATE TABLE `nv4_vi_news_authorlist` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_block`
+-- Table structure for table `nv4_vi_news_block`
 --
 
 CREATE TABLE `nv4_vi_news_block` (
@@ -6213,7 +6099,7 @@ CREATE TABLE `nv4_vi_news_block` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_news_block`
+-- Dumping data for table `nv4_vi_news_block`
 --
 
 INSERT INTO `nv4_vi_news_block` (`bid`, `id`, `weight`) VALUES
@@ -6230,7 +6116,7 @@ INSERT INTO `nv4_vi_news_block` (`bid`, `id`, `weight`) VALUES
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_block_cat`
+-- Table structure for table `nv4_vi_news_block_cat`
 --
 
 CREATE TABLE `nv4_vi_news_block_cat` (
@@ -6248,7 +6134,7 @@ CREATE TABLE `nv4_vi_news_block_cat` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_news_block_cat`
+-- Dumping data for table `nv4_vi_news_block_cat`
 --
 
 INSERT INTO `nv4_vi_news_block_cat` (`bid`, `adddefault`, `numbers`, `title`, `alias`, `image`, `description`, `weight`, `keywords`, `add_time`, `edit_time`) VALUES
@@ -6258,7 +6144,7 @@ INSERT INTO `nv4_vi_news_block_cat` (`bid`, `adddefault`, `numbers`, `title`, `a
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_cat`
+-- Table structure for table `nv4_vi_news_cat`
 --
 
 CREATE TABLE `nv4_vi_news_cat` (
@@ -6291,7 +6177,7 @@ CREATE TABLE `nv4_vi_news_cat` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_news_cat`
+-- Dumping data for table `nv4_vi_news_cat`
 --
 
 INSERT INTO `nv4_vi_news_cat` (`catid`, `parentid`, `title`, `titlesite`, `alias`, `description`, `descriptionhtml`, `image`, `viewdescription`, `weight`, `sort`, `lev`, `viewcat`, `numsubcat`, `subcatid`, `numlinks`, `newday`, `featured`, `ad_block_cat`, `layout_func`, `keywords`, `admins`, `add_time`, `edit_time`, `groups_view`, `status`) VALUES
@@ -6306,7 +6192,7 @@ INSERT INTO `nv4_vi_news_cat` (`catid`, `parentid`, `title`, `titlesite`, `alias
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_config_post`
+-- Table structure for table `nv4_vi_news_config_post`
 --
 
 CREATE TABLE `nv4_vi_news_config_post` (
@@ -6320,7 +6206,7 @@ CREATE TABLE `nv4_vi_news_config_post` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_detail`
+-- Table structure for table `nv4_vi_news_detail`
 --
 
 CREATE TABLE `nv4_vi_news_detail` (
@@ -6342,7 +6228,7 @@ CREATE TABLE `nv4_vi_news_detail` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_news_detail`
+-- Dumping data for table `nv4_vi_news_detail`
 --
 
 INSERT INTO `nv4_vi_news_detail` (`id`, `titlesite`, `description`, `bodyhtml`, `voicedata`, `keywords`, `sourcetext`, `files`, `reject_reason`, `imgposition`, `layout_func`, `copyright`, `allowed_send`, `allowed_print`, `allowed_save`) VALUES
@@ -6366,7 +6252,7 @@ INSERT INTO `nv4_vi_news_detail` (`id`, `titlesite`, `description`, `bodyhtml`, 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_logs`
+-- Table structure for table `nv4_vi_news_logs`
 --
 
 CREATE TABLE `nv4_vi_news_logs` (
@@ -6382,7 +6268,7 @@ CREATE TABLE `nv4_vi_news_logs` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_rows`
+-- Table structure for table `nv4_vi_news_rows`
 --
 
 CREATE TABLE `nv4_vi_news_rows` (
@@ -6417,7 +6303,7 @@ CREATE TABLE `nv4_vi_news_rows` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_news_rows`
+-- Dumping data for table `nv4_vi_news_rows`
 --
 
 INSERT INTO `nv4_vi_news_rows` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, `author`, `sourceid`, `addtime`, `edittime`, `status`, `weight`, `publtime`, `exptime`, `archive`, `title`, `alias`, `hometext`, `homeimgfile`, `homeimgalt`, `homeimgthumb`, `inhome`, `allowed_comm`, `allowed_rating`, `external_link`, `hitstotal`, `hitscm`, `total_rating`, `click_rating`) VALUES
@@ -6440,7 +6326,7 @@ INSERT INTO `nv4_vi_news_rows` (`id`, `catid`, `listcatid`, `topicid`, `admin_id
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_row_histories`
+-- Table structure for table `nv4_vi_news_row_histories`
 --
 
 CREATE TABLE `nv4_vi_news_row_histories` (
@@ -6486,7 +6372,7 @@ CREATE TABLE `nv4_vi_news_row_histories` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_sources`
+-- Table structure for table `nv4_vi_news_sources`
 --
 
 CREATE TABLE `nv4_vi_news_sources` (
@@ -6500,7 +6386,7 @@ CREATE TABLE `nv4_vi_news_sources` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_news_sources`
+-- Dumping data for table `nv4_vi_news_sources`
 --
 
 INSERT INTO `nv4_vi_news_sources` (`sourceid`, `title`, `link`, `logo`, `weight`, `add_time`, `edit_time`) VALUES
@@ -6512,7 +6398,7 @@ INSERT INTO `nv4_vi_news_sources` (`sourceid`, `title`, `link`, `logo`, `weight`
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_tags`
+-- Table structure for table `nv4_vi_news_tags`
 --
 
 CREATE TABLE `nv4_vi_news_tags` (
@@ -6526,7 +6412,7 @@ CREATE TABLE `nv4_vi_news_tags` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_news_tags`
+-- Dumping data for table `nv4_vi_news_tags`
 --
 
 INSERT INTO `nv4_vi_news_tags` (`tid`, `numnews`, `title`, `alias`, `image`, `description`, `keywords`) VALUES
@@ -6576,7 +6462,7 @@ INSERT INTO `nv4_vi_news_tags` (`tid`, `numnews`, `title`, `alias`, `image`, `de
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_tags_id`
+-- Table structure for table `nv4_vi_news_tags_id`
 --
 
 CREATE TABLE `nv4_vi_news_tags_id` (
@@ -6586,7 +6472,7 @@ CREATE TABLE `nv4_vi_news_tags_id` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_news_tags_id`
+-- Dumping data for table `nv4_vi_news_tags_id`
 --
 
 INSERT INTO `nv4_vi_news_tags_id` (`id`, `tid`, `keyword`) VALUES
@@ -6665,7 +6551,7 @@ INSERT INTO `nv4_vi_news_tags_id` (`id`, `tid`, `keyword`) VALUES
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_tmp`
+-- Table structure for table `nv4_vi_news_tmp`
 --
 
 CREATE TABLE `nv4_vi_news_tmp` (
@@ -6679,7 +6565,7 @@ CREATE TABLE `nv4_vi_news_tmp` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_topics`
+-- Table structure for table `nv4_vi_news_topics`
 --
 
 CREATE TABLE `nv4_vi_news_topics` (
@@ -6695,7 +6581,7 @@ CREATE TABLE `nv4_vi_news_topics` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_news_topics`
+-- Dumping data for table `nv4_vi_news_topics`
 --
 
 INSERT INTO `nv4_vi_news_topics` (`topicid`, `title`, `alias`, `image`, `description`, `weight`, `keywords`, `add_time`, `edit_time`) VALUES
@@ -6704,7 +6590,7 @@ INSERT INTO `nv4_vi_news_topics` (`topicid`, `title`, `alias`, `image`, `descrip
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_news_voices`
+-- Table structure for table `nv4_vi_news_voices`
 --
 
 CREATE TABLE `nv4_vi_news_voices` (
@@ -6721,7 +6607,7 @@ CREATE TABLE `nv4_vi_news_voices` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_page`
+-- Table structure for table `nv4_vi_page`
 --
 
 CREATE TABLE `nv4_vi_page` (
@@ -6749,7 +6635,7 @@ CREATE TABLE `nv4_vi_page` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_page_config`
+-- Table structure for table `nv4_vi_page_config`
 --
 
 CREATE TABLE `nv4_vi_page_config` (
@@ -6758,7 +6644,7 @@ CREATE TABLE `nv4_vi_page_config` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_page_config`
+-- Dumping data for table `nv4_vi_page_config`
 --
 
 INSERT INTO `nv4_vi_page_config` (`config_name`, `config_value`) VALUES
@@ -6774,7 +6660,7 @@ INSERT INTO `nv4_vi_page_config` (`config_name`, `config_value`) VALUES
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_referer_stats`
+-- Table structure for table `nv4_vi_referer_stats`
 --
 
 CREATE TABLE `nv4_vi_referer_stats` (
@@ -6798,7 +6684,7 @@ CREATE TABLE `nv4_vi_referer_stats` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_searchkeys`
+-- Table structure for table `nv4_vi_searchkeys`
 --
 
 CREATE TABLE `nv4_vi_searchkeys` (
@@ -6811,7 +6697,7 @@ CREATE TABLE `nv4_vi_searchkeys` (
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_siteterms`
+-- Table structure for table `nv4_vi_siteterms`
 --
 
 CREATE TABLE `nv4_vi_siteterms` (
@@ -6837,7 +6723,7 @@ CREATE TABLE `nv4_vi_siteterms` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_siteterms`
+-- Dumping data for table `nv4_vi_siteterms`
 --
 
 INSERT INTO `nv4_vi_siteterms` (`id`, `title`, `alias`, `image`, `imagealt`, `imageposition`, `description`, `bodytext`, `keywords`, `socialbutton`, `activecomm`, `layout_func`, `weight`, `admin_id`, `add_time`, `edit_time`, `status`, `hitstotal`, `hot_post`) VALUES
@@ -6847,7 +6733,7 @@ INSERT INTO `nv4_vi_siteterms` (`id`, `title`, `alias`, `image`, `imagealt`, `im
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_siteterms_config`
+-- Table structure for table `nv4_vi_siteterms_config`
 --
 
 CREATE TABLE `nv4_vi_siteterms_config` (
@@ -6856,7 +6742,7 @@ CREATE TABLE `nv4_vi_siteterms_config` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_siteterms_config`
+-- Dumping data for table `nv4_vi_siteterms_config`
 --
 
 INSERT INTO `nv4_vi_siteterms_config` (`config_name`, `config_value`) VALUES
@@ -6872,7 +6758,7 @@ INSERT INTO `nv4_vi_siteterms_config` (`config_name`, `config_value`) VALUES
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_tragop_orders`
+-- Table structure for table `nv4_vi_tragop_orders`
 --
 
 CREATE TABLE `nv4_vi_tragop_orders` (
@@ -6884,27 +6770,30 @@ CREATE TABLE `nv4_vi_tragop_orders` (
   `prepay_percent` tinyint(3) UNSIGNED NOT NULL DEFAULT 0,
   `months` tinyint(3) UNSIGNED NOT NULL DEFAULT 0,
   `monthly_payment` bigint(20) UNSIGNED NOT NULL DEFAULT 0,
-  `created_at` int(11) UNSIGNED NOT NULL DEFAULT 0
+  `created_at` int(11) UNSIGNED NOT NULL DEFAULT 0,
+  `status` tinyint(4) NOT NULL DEFAULT 0
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_tragop_orders`
+-- Dumping data for table `nv4_vi_tragop_orders`
 --
 
-INSERT INTO `nv4_vi_tragop_orders` (`id`, `customer_name`, `customer_phone`, `laptop_name`, `laptop_price`, `prepay_percent`, `months`, `monthly_payment`, `created_at`) VALUES
-(1, 'Hieu vui ve', '0976370126', 'Laptop 100', 20000000, 30, 12, 1166667, 1795021325),
-(2, 'Hieu vui ve', '0976370126', 'Laptop 100', 20000000, 30, 12, 1166667, 1795021537),
-(3, 'Hieu vui ve', '0976370126', 'Laptop 100', 20000000, 30, 12, 1166667, 1795021538),
-(4, 'Hieu vui ve', '0976370126', 'Laptop 100', 20000000, 30, 12, 1166667, 1795021702),
-(5, 'Hieu vui ve', '0976370126', 'Laptop 100', 20000000, 30, 12, 1166667, 1795021710),
-(6, 'Hieu vui ve', '0976370126', 'Laptop 100', 20000000, 30, 12, 1166667, 1795022866),
-(7, 'Hieu vui ve', '0976370126', 'lop', 20000000, 30, 12, 0, 1795060845),
-(8, 'Hieu vui ve', '0976370126', 'MacBook Pro 14 M3 Pro (18GB / 512GB SSD)', 47990000, 40, 9, 3199333, 1795541951);
+INSERT INTO `nv4_vi_tragop_orders` (`id`, `customer_name`, `customer_phone`, `laptop_name`, `laptop_price`, `prepay_percent`, `months`, `monthly_payment`, `created_at`, `status`) VALUES
+(5, 'Hieu vui ve', '0976370126', 'Laptop 100', 20000000, 30, 12, 1166667, 1795021710, 1),
+(6, 'Hieu vui ve', '0976370126', 'Laptop 100', 20000000, 30, 12, 1166667, 1795022866, 1),
+(8, 'Hieu vui ve', '0976370126', 'MacBook Pro 14 M3 Pro (18GB / 512GB SSD)', 47990000, 40, 9, 3199333, 1795541951, 1),
+(9, 'Võ Tá Học', '0976370126', 'MacBook Pro 14 M3 Pro (18GB / 512GB SSD)', 47990000, 20, 12, 3199333, 1796054134, 0),
+(10, 'Võ Tá Học', '0976370126', 'MacBook Pro 14 M3 Pro (18GB / 512GB SSD)', 47990000, 20, 12, 3199333, 1796054213, 0),
+(11, 'Võ Tá Học', '0976370126', 'MacBook Pro 14 M3 Pro (18GB / 512GB SSD)', 47990000, 20, 12, 3199333, 1796054215, 0),
+(12, 'Võ Tá Học', '0976370126', 'MacBook Pro 14 M3 Pro (18GB / 512GB SSD)', 47990000, 70, 6, 2399500, 1796054226, 0),
+(13, 'Võ Tá Học', '0976370126', 'MacBook Pro 14 M3 Pro (18GB / 512GB SSD)', 47990000, 70, 6, 2399500, 1796054243, 0),
+(14, 'Võ Tá Học', '0976370126', 'MacBook Pro 14 M3 Pro (18GB / 512GB SSD)', 47990000, 70, 6, 2399500, 1796054296, 0),
+(15, 'Võ Tá Học', '123456789', 'ASUS Vivobook 15 OLED (i5-13500H / 16GB / 512GB)', 16990000, 20, 6, 2265333, 1796054312, 0);
 
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_tuvan_log`
+-- Table structure for table `nv4_vi_tuvan_log`
 --
 
 CREATE TABLE `nv4_vi_tuvan_log` (
@@ -6917,7 +6806,7 @@ CREATE TABLE `nv4_vi_tuvan_log` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_tuvan_log`
+-- Dumping data for table `nv4_vi_tuvan_log`
 --
 
 INSERT INTO `nv4_vi_tuvan_log` (`id`, `userid`, `query`, `parsed`, `top_ids`, `addtime`) VALUES
@@ -6946,7 +6835,7 @@ INSERT INTO `nv4_vi_tuvan_log` (`id`, `userid`, `query`, `parsed`, `top_ids`, `a
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_voting`
+-- Table structure for table `nv4_vi_voting`
 --
 
 CREATE TABLE `nv4_vi_voting` (
@@ -6964,7 +6853,7 @@ CREATE TABLE `nv4_vi_voting` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_voting`
+-- Dumping data for table `nv4_vi_voting`
 --
 
 INSERT INTO `nv4_vi_voting` (`vid`, `question`, `link`, `acceptcm`, `active_captcha`, `admin_id`, `groups_view`, `publ_time`, `exp_time`, `act`, `vote_one`) VALUES
@@ -6974,7 +6863,7 @@ INSERT INTO `nv4_vi_voting` (`vid`, `question`, `link`, `acceptcm`, `active_capt
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_voting_rows`
+-- Table structure for table `nv4_vi_voting_rows`
 --
 
 CREATE TABLE `nv4_vi_voting_rows` (
@@ -6986,7 +6875,7 @@ CREATE TABLE `nv4_vi_voting_rows` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Đang đổ dữ liệu cho bảng `nv4_vi_voting_rows`
+-- Dumping data for table `nv4_vi_voting_rows`
 --
 
 INSERT INTO `nv4_vi_voting_rows` (`id`, `vid`, `title`, `url`, `hitstotal`) VALUES
@@ -7003,7 +6892,7 @@ INSERT INTO `nv4_vi_voting_rows` (`id`, `vid`, `title`, `url`, `hitstotal`) VALU
 -- --------------------------------------------------------
 
 --
--- Cấu trúc bảng cho bảng `nv4_vi_voting_voted`
+-- Table structure for table `nv4_vi_voting_voted`
 --
 
 CREATE TABLE `nv4_vi_voting_voted` (
@@ -7012,17 +6901,17 @@ CREATE TABLE `nv4_vi_voting_voted` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Chỉ mục cho các bảng đã đổ
+-- Indexes for dumped tables
 --
 
 --
--- Chỉ mục cho bảng `nv4_authors`
+-- Indexes for table `nv4_authors`
 --
 ALTER TABLE `nv4_authors`
   ADD PRIMARY KEY (`admin_id`);
 
 --
--- Chỉ mục cho bảng `nv4_authors_api_credential`
+-- Indexes for table `nv4_authors_api_credential`
 --
 ALTER TABLE `nv4_authors_api_credential`
   ADD UNIQUE KEY `credential_ident` (`credential_ident`),
@@ -7030,27 +6919,27 @@ ALTER TABLE `nv4_authors_api_credential`
   ADD KEY `admin_id` (`admin_id`);
 
 --
--- Chỉ mục cho bảng `nv4_authors_api_role`
+-- Indexes for table `nv4_authors_api_role`
 --
 ALTER TABLE `nv4_authors_api_role`
   ADD PRIMARY KEY (`role_id`);
 
 --
--- Chỉ mục cho bảng `nv4_authors_config`
+-- Indexes for table `nv4_authors_config`
 --
 ALTER TABLE `nv4_authors_config`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `keyname` (`keyname`);
 
 --
--- Chỉ mục cho bảng `nv4_authors_module`
+-- Indexes for table `nv4_authors_module`
 --
 ALTER TABLE `nv4_authors_module`
   ADD PRIMARY KEY (`mid`),
   ADD UNIQUE KEY `module` (`module`);
 
 --
--- Chỉ mục cho bảng `nv4_authors_oauth`
+-- Indexes for table `nv4_authors_oauth`
 --
 ALTER TABLE `nv4_authors_oauth`
   ADD PRIMARY KEY (`id`),
@@ -7058,7 +6947,7 @@ ALTER TABLE `nv4_authors_oauth`
   ADD KEY `oauth_email` (`oauth_email`);
 
 --
--- Chỉ mục cho bảng `nv4_banners_click`
+-- Indexes for table `nv4_banners_click`
 --
 ALTER TABLE `nv4_banners_click`
   ADD PRIMARY KEY (`id`),
@@ -7070,14 +6959,14 @@ ALTER TABLE `nv4_banners_click`
   ADD KEY `click_os_key` (`click_os_key`);
 
 --
--- Chỉ mục cho bảng `nv4_banners_plans`
+-- Indexes for table `nv4_banners_plans`
 --
 ALTER TABLE `nv4_banners_plans`
   ADD PRIMARY KEY (`id`),
   ADD KEY `title` (`title`);
 
 --
--- Chỉ mục cho bảng `nv4_banners_rows`
+-- Indexes for table `nv4_banners_rows`
 --
 ALTER TABLE `nv4_banners_rows`
   ADD PRIMARY KEY (`id`),
@@ -7085,66 +6974,66 @@ ALTER TABLE `nv4_banners_rows`
   ADD KEY `clid` (`clid`);
 
 --
--- Chỉ mục cho bảng `nv4_config`
+-- Indexes for table `nv4_config`
 --
 ALTER TABLE `nv4_config`
   ADD UNIQUE KEY `lang` (`lang`,`module`,`config_name`);
 
 --
--- Chỉ mục cho bảng `nv4_cookies`
+-- Indexes for table `nv4_cookies`
 --
 ALTER TABLE `nv4_cookies`
   ADD UNIQUE KEY `cookiename` (`name`,`domain`,`path`),
   ADD KEY `name` (`name`);
 
 --
--- Chỉ mục cho bảng `nv4_counter`
+-- Indexes for table `nv4_counter`
 --
 ALTER TABLE `nv4_counter`
   ADD UNIQUE KEY `c_type` (`c_type`,`c_val`);
 
 --
--- Chỉ mục cho bảng `nv4_cronjobs`
+-- Indexes for table `nv4_cronjobs`
 --
 ALTER TABLE `nv4_cronjobs`
   ADD PRIMARY KEY (`id`),
   ADD KEY `is_sys` (`is_sys`);
 
 --
--- Chỉ mục cho bảng `nv4_extension_files`
+-- Indexes for table `nv4_extension_files`
 --
 ALTER TABLE `nv4_extension_files`
   ADD PRIMARY KEY (`idfile`);
 
 --
--- Chỉ mục cho bảng `nv4_ips`
+-- Indexes for table `nv4_ips`
 --
 ALTER TABLE `nv4_ips`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `ip` (`ip`,`type`);
 
 --
--- Chỉ mục cho bảng `nv4_language`
+-- Indexes for table `nv4_language`
 --
 ALTER TABLE `nv4_language`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `filelang` (`idfile`,`lang_key`,`langtype`);
 
 --
--- Chỉ mục cho bảng `nv4_language_file`
+-- Indexes for table `nv4_language_file`
 --
 ALTER TABLE `nv4_language_file`
   ADD PRIMARY KEY (`idfile`),
   ADD UNIQUE KEY `module` (`module`,`admin_file`);
 
 --
--- Chỉ mục cho bảng `nv4_logs`
+-- Indexes for table `nv4_logs`
 --
 ALTER TABLE `nv4_logs`
   ADD PRIMARY KEY (`id`);
 
 --
--- Chỉ mục cho bảng `nv4_notification`
+-- Indexes for table `nv4_notification`
 --
 ALTER TABLE `nv4_notification`
   ADD PRIMARY KEY (`id`),
@@ -7153,21 +7042,21 @@ ALTER TABLE `nv4_notification`
   ADD KEY `logic_mode` (`logic_mode`);
 
 --
--- Chỉ mục cho bảng `nv4_plugin`
+-- Indexes for table `nv4_plugin`
 --
 ALTER TABLE `nv4_plugin`
   ADD PRIMARY KEY (`pid`),
   ADD UNIQUE KEY `plugin_file` (`plugin_file`);
 
 --
--- Chỉ mục cho bảng `nv4_sessions`
+-- Indexes for table `nv4_sessions`
 --
 ALTER TABLE `nv4_sessions`
   ADD UNIQUE KEY `session_id` (`session_id`),
   ADD KEY `onl_time` (`onl_time`);
 
 --
--- Chỉ mục cho bảng `nv4_setup_extensions`
+-- Indexes for table `nv4_setup_extensions`
 --
 ALTER TABLE `nv4_setup_extensions`
   ADD UNIQUE KEY `title` (`type`,`title`),
@@ -7175,50 +7064,50 @@ ALTER TABLE `nv4_setup_extensions`
   ADD KEY `type` (`type`);
 
 --
--- Chỉ mục cho bảng `nv4_setup_language`
+-- Indexes for table `nv4_setup_language`
 --
 ALTER TABLE `nv4_setup_language`
   ADD PRIMARY KEY (`lang`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_block`
+-- Indexes for table `nv4_shops_block`
 --
 ALTER TABLE `nv4_shops_block`
   ADD UNIQUE KEY `bid` (`bid`,`id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_block_cat`
+-- Indexes for table `nv4_shops_block_cat`
 --
 ALTER TABLE `nv4_shops_block_cat`
   ADD PRIMARY KEY (`bid`),
   ADD UNIQUE KEY `vi_alias` (`vi_alias`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_carrier`
+-- Indexes for table `nv4_shops_carrier`
 --
 ALTER TABLE `nv4_shops_carrier`
   ADD PRIMARY KEY (`id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_carrier_config`
+-- Indexes for table `nv4_shops_carrier_config`
 --
 ALTER TABLE `nv4_shops_carrier_config`
   ADD PRIMARY KEY (`id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_carrier_config_items`
+-- Indexes for table `nv4_shops_carrier_config_items`
 --
 ALTER TABLE `nv4_shops_carrier_config_items`
   ADD PRIMARY KEY (`id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_carrier_config_location`
+-- Indexes for table `nv4_shops_carrier_config_location`
 --
 ALTER TABLE `nv4_shops_carrier_config_location`
   ADD UNIQUE KEY `cid` (`cid`,`lid`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_catalogs`
+-- Indexes for table `nv4_shops_catalogs`
 --
 ALTER TABLE `nv4_shops_catalogs`
   ADD PRIMARY KEY (`catid`),
@@ -7226,58 +7115,58 @@ ALTER TABLE `nv4_shops_catalogs`
   ADD KEY `parentid` (`parentid`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_coupons`
+-- Indexes for table `nv4_shops_coupons`
 --
 ALTER TABLE `nv4_shops_coupons`
   ADD PRIMARY KEY (`id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_coupons_history`
+-- Indexes for table `nv4_shops_coupons_history`
 --
 ALTER TABLE `nv4_shops_coupons_history`
   ADD PRIMARY KEY (`id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_coupons_product`
+-- Indexes for table `nv4_shops_coupons_product`
 --
 ALTER TABLE `nv4_shops_coupons_product`
   ADD UNIQUE KEY `cid` (`cid`,`pid`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_discounts`
+-- Indexes for table `nv4_shops_discounts`
 --
 ALTER TABLE `nv4_shops_discounts`
   ADD PRIMARY KEY (`did`),
   ADD KEY `begin_time` (`begin_time`,`end_time`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_field`
+-- Indexes for table `nv4_shops_field`
 --
 ALTER TABLE `nv4_shops_field`
   ADD PRIMARY KEY (`fid`),
   ADD UNIQUE KEY `field` (`field`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_field_value_vi`
+-- Indexes for table `nv4_shops_field_value_vi`
 --
 ALTER TABLE `nv4_shops_field_value_vi`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `rows_id` (`rows_id`,`field_id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_files`
+-- Indexes for table `nv4_shops_files`
 --
 ALTER TABLE `nv4_shops_files`
   ADD PRIMARY KEY (`id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_files_rows`
+-- Indexes for table `nv4_shops_files_rows`
 --
 ALTER TABLE `nv4_shops_files_rows`
   ADD UNIQUE KEY `id_files` (`id_files`,`id_rows`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_group`
+-- Indexes for table `nv4_shops_group`
 --
 ALTER TABLE `nv4_shops_group`
   ADD PRIMARY KEY (`groupid`),
@@ -7285,13 +7174,13 @@ ALTER TABLE `nv4_shops_group`
   ADD KEY `parentid` (`parentid`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_group_cateid`
+-- Indexes for table `nv4_shops_group_cateid`
 --
 ALTER TABLE `nv4_shops_group_cateid`
   ADD UNIQUE KEY `groupid` (`groupid`,`cateid`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_group_items`
+-- Indexes for table `nv4_shops_group_items`
 --
 ALTER TABLE `nv4_shops_group_items`
   ADD PRIMARY KEY (`pro_id`,`group_id`),
@@ -7299,27 +7188,27 @@ ALTER TABLE `nv4_shops_group_items`
   ADD KEY `group_id` (`group_id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_group_quantity`
+-- Indexes for table `nv4_shops_group_quantity`
 --
 ALTER TABLE `nv4_shops_group_quantity`
   ADD UNIQUE KEY `pro_id` (`pro_id`,`listgroup`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_location`
+-- Indexes for table `nv4_shops_location`
 --
 ALTER TABLE `nv4_shops_location`
   ADD PRIMARY KEY (`id`),
   ADD KEY `parentid` (`parentid`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_money_vi`
+-- Indexes for table `nv4_shops_money_vi`
 --
 ALTER TABLE `nv4_shops_money_vi`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `code` (`code`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_orders`
+-- Indexes for table `nv4_shops_orders`
 --
 ALTER TABLE `nv4_shops_orders`
   ADD PRIMARY KEY (`order_id`),
@@ -7329,45 +7218,45 @@ ALTER TABLE `nv4_shops_orders`
   ADD KEY `shop_id` (`shop_id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_orders_id`
+-- Indexes for table `nv4_shops_orders_id`
 --
 ALTER TABLE `nv4_shops_orders_id`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `orderid` (`order_id`,`id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_orders_id_group`
+-- Indexes for table `nv4_shops_orders_id_group`
 --
 ALTER TABLE `nv4_shops_orders_id_group`
   ADD UNIQUE KEY `orderid` (`order_i`,`group_id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_orders_shipping`
+-- Indexes for table `nv4_shops_orders_shipping`
 --
 ALTER TABLE `nv4_shops_orders_shipping`
   ADD PRIMARY KEY (`id`),
   ADD KEY `add_time` (`add_time`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_point`
+-- Indexes for table `nv4_shops_point`
 --
 ALTER TABLE `nv4_shops_point`
   ADD PRIMARY KEY (`userid`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_point_history`
+-- Indexes for table `nv4_shops_point_history`
 --
 ALTER TABLE `nv4_shops_point_history`
   ADD PRIMARY KEY (`id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_review`
+-- Indexes for table `nv4_shops_review`
 --
 ALTER TABLE `nv4_shops_review`
   ADD PRIMARY KEY (`review_id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_rows`
+-- Indexes for table `nv4_shops_rows`
 --
 ALTER TABLE `nv4_shops_rows`
   ADD PRIMARY KEY (`id`),
@@ -7378,46 +7267,46 @@ ALTER TABLE `nv4_shops_rows`
   ADD KEY `exptime` (`exptime`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_shops`
+-- Indexes for table `nv4_shops_shops`
 --
 ALTER TABLE `nv4_shops_shops`
   ADD PRIMARY KEY (`id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_shops_carrier`
+-- Indexes for table `nv4_shops_shops_carrier`
 --
 ALTER TABLE `nv4_shops_shops_carrier`
   ADD UNIQUE KEY `shops_id` (`shops_id`,`carrier_id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_tabs`
+-- Indexes for table `nv4_shops_tabs`
 --
 ALTER TABLE `nv4_shops_tabs`
   ADD PRIMARY KEY (`id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_tags_id_vi`
+-- Indexes for table `nv4_shops_tags_id_vi`
 --
 ALTER TABLE `nv4_shops_tags_id_vi`
   ADD UNIQUE KEY `sid` (`id`,`tid`),
   ADD KEY `tid` (`tid`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_tags_vi`
+-- Indexes for table `nv4_shops_tags_vi`
 --
 ALTER TABLE `nv4_shops_tags_vi`
   ADD PRIMARY KEY (`tid`),
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_template`
+-- Indexes for table `nv4_shops_template`
 --
 ALTER TABLE `nv4_shops_template`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_transaction`
+-- Indexes for table `nv4_shops_transaction`
 --
 ALTER TABLE `nv4_shops_transaction`
   ADD PRIMARY KEY (`transaction_id`),
@@ -7425,59 +7314,59 @@ ALTER TABLE `nv4_shops_transaction`
   ADD KEY `payment_id` (`payment_id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_units`
+-- Indexes for table `nv4_shops_units`
 --
 ALTER TABLE `nv4_shops_units`
   ADD PRIMARY KEY (`id`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_warehouse`
+-- Indexes for table `nv4_shops_warehouse`
 --
 ALTER TABLE `nv4_shops_warehouse`
   ADD PRIMARY KEY (`wid`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_warehouse_logs`
+-- Indexes for table `nv4_shops_warehouse_logs`
 --
 ALTER TABLE `nv4_shops_warehouse_logs`
   ADD PRIMARY KEY (`logid`),
   ADD KEY `wid` (`wid`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_warehouse_logs_group`
+-- Indexes for table `nv4_shops_warehouse_logs_group`
 --
 ALTER TABLE `nv4_shops_warehouse_logs_group`
   ADD PRIMARY KEY (`id`),
   ADD KEY `logid` (`logid`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_weight_vi`
+-- Indexes for table `nv4_shops_weight_vi`
 --
 ALTER TABLE `nv4_shops_weight_vi`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `code` (`code`);
 
 --
--- Chỉ mục cho bảng `nv4_shops_wishlist`
+-- Indexes for table `nv4_shops_wishlist`
 --
 ALTER TABLE `nv4_shops_wishlist`
   ADD PRIMARY KEY (`wid`);
 
 --
--- Chỉ mục cho bảng `nv4_tuvan_specs`
+-- Indexes for table `nv4_tuvan_specs`
 --
 ALTER TABLE `nv4_tuvan_specs`
   ADD PRIMARY KEY (`product_id`);
 
 --
--- Chỉ mục cho bảng `nv4_upload_dir`
+-- Indexes for table `nv4_upload_dir`
 --
 ALTER TABLE `nv4_upload_dir`
   ADD PRIMARY KEY (`did`),
   ADD UNIQUE KEY `name` (`dirname`);
 
 --
--- Chỉ mục cho bảng `nv4_upload_file`
+-- Indexes for table `nv4_upload_file`
 --
 ALTER TABLE `nv4_upload_file`
   ADD UNIQUE KEY `did` (`did`,`title`),
@@ -7485,7 +7374,7 @@ ALTER TABLE `nv4_upload_file`
   ADD KEY `type` (`type`);
 
 --
--- Chỉ mục cho bảng `nv4_users`
+-- Indexes for table `nv4_users`
 --
 ALTER TABLE `nv4_users`
   ADD PRIMARY KEY (`userid`),
@@ -7495,32 +7384,32 @@ ALTER TABLE `nv4_users`
   ADD KEY `idsite` (`idsite`);
 
 --
--- Chỉ mục cho bảng `nv4_users_backupcodes`
+-- Indexes for table `nv4_users_backupcodes`
 --
 ALTER TABLE `nv4_users_backupcodes`
   ADD UNIQUE KEY `userid` (`userid`,`code`);
 
 --
--- Chỉ mục cho bảng `nv4_users_config`
+-- Indexes for table `nv4_users_config`
 --
 ALTER TABLE `nv4_users_config`
   ADD PRIMARY KEY (`config`);
 
 --
--- Chỉ mục cho bảng `nv4_users_edit`
+-- Indexes for table `nv4_users_edit`
 --
 ALTER TABLE `nv4_users_edit`
   ADD PRIMARY KEY (`userid`);
 
 --
--- Chỉ mục cho bảng `nv4_users_field`
+-- Indexes for table `nv4_users_field`
 --
 ALTER TABLE `nv4_users_field`
   ADD PRIMARY KEY (`fid`),
   ADD UNIQUE KEY `field` (`field`);
 
 --
--- Chỉ mục cho bảng `nv4_users_groups`
+-- Indexes for table `nv4_users_groups`
 --
 ALTER TABLE `nv4_users_groups`
   ADD PRIMARY KEY (`group_id`),
@@ -7528,25 +7417,25 @@ ALTER TABLE `nv4_users_groups`
   ADD KEY `exp_time` (`exp_time`);
 
 --
--- Chỉ mục cho bảng `nv4_users_groups_detail`
+-- Indexes for table `nv4_users_groups_detail`
 --
 ALTER TABLE `nv4_users_groups_detail`
   ADD UNIQUE KEY `group_id_lang` (`lang`,`group_id`);
 
 --
--- Chỉ mục cho bảng `nv4_users_groups_users`
+-- Indexes for table `nv4_users_groups_users`
 --
 ALTER TABLE `nv4_users_groups_users`
   ADD PRIMARY KEY (`group_id`,`userid`);
 
 --
--- Chỉ mục cho bảng `nv4_users_info`
+-- Indexes for table `nv4_users_info`
 --
 ALTER TABLE `nv4_users_info`
   ADD PRIMARY KEY (`userid`);
 
 --
--- Chỉ mục cho bảng `nv4_users_openid`
+-- Indexes for table `nv4_users_openid`
 --
 ALTER TABLE `nv4_users_openid`
   ADD UNIQUE KEY `opid` (`openid`,`opid`),
@@ -7554,14 +7443,14 @@ ALTER TABLE `nv4_users_openid`
   ADD KEY `email` (`email`);
 
 --
--- Chỉ mục cho bảng `nv4_users_question`
+-- Indexes for table `nv4_users_question`
 --
 ALTER TABLE `nv4_users_question`
   ADD PRIMARY KEY (`qid`),
   ADD UNIQUE KEY `title` (`title`,`lang`);
 
 --
--- Chỉ mục cho bảng `nv4_users_reg`
+-- Indexes for table `nv4_users_reg`
 --
 ALTER TABLE `nv4_users_reg`
   ADD PRIMARY KEY (`userid`),
@@ -7570,48 +7459,20 @@ ALTER TABLE `nv4_users_reg`
   ADD UNIQUE KEY `email` (`email`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_about`
+-- Indexes for table `nv4_vi_about`
 --
 ALTER TABLE `nv4_vi_about`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_about_config`
+-- Indexes for table `nv4_vi_about_config`
 --
 ALTER TABLE `nv4_vi_about_config`
   ADD UNIQUE KEY `config_name` (`config_name`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_baohanh_history`
---
-ALTER TABLE `nv4_vi_baohanh_history`
-  ADD PRIMARY KEY (`id`),
-  ADD KEY `warranty_id` (`warranty_id`,`service_date`);
-
---
--- Chỉ mục cho bảng `nv4_vi_baohanh_requests`
---
-ALTER TABLE `nv4_vi_baohanh_requests`
-  ADD PRIMARY KEY (`id`),
-  ADD KEY `serial_phone` (`serial_number`,`phone`),
-  ADD KEY `status_created` (`status`,`created_at`);
-
---
--- Chỉ mục cho bảng `nv4_vi_baohanh_request_meta`
---
-ALTER TABLE `nv4_vi_baohanh_request_meta`
-  ADD PRIMARY KEY (`request_id`);
-
---
--- Chỉ mục cho bảng `nv4_vi_baohanh_warranties`
---
-ALTER TABLE `nv4_vi_baohanh_warranties`
-  ADD PRIMARY KEY (`id`),
-  ADD UNIQUE KEY `machine_code` (`machine_code`);
-
---
--- Chỉ mục cho bảng `nv4_vi_blocks_groups`
+-- Indexes for table `nv4_vi_blocks_groups`
 --
 ALTER TABLE `nv4_vi_blocks_groups`
   ADD PRIMARY KEY (`bid`),
@@ -7621,13 +7482,13 @@ ALTER TABLE `nv4_vi_blocks_groups`
   ADD KEY `exp_time` (`exp_time`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_blocks_weight`
+-- Indexes for table `nv4_vi_blocks_weight`
 --
 ALTER TABLE `nv4_vi_blocks_weight`
   ADD UNIQUE KEY `bid` (`bid`,`func_id`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_comment`
+-- Indexes for table `nv4_vi_comment`
 --
 ALTER TABLE `nv4_vi_comment`
   ADD PRIMARY KEY (`cid`),
@@ -7635,7 +7496,7 @@ ALTER TABLE `nv4_vi_comment`
   ADD KEY `post_time` (`post_time`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_contact_department`
+-- Indexes for table `nv4_vi_contact_department`
 --
 ALTER TABLE `nv4_vi_contact_department`
   ADD PRIMARY KEY (`id`),
@@ -7643,53 +7504,53 @@ ALTER TABLE `nv4_vi_contact_department`
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_contact_reply`
+-- Indexes for table `nv4_vi_contact_reply`
 --
 ALTER TABLE `nv4_vi_contact_reply`
   ADD PRIMARY KEY (`rid`),
   ADD KEY `id` (`id`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_contact_send`
+-- Indexes for table `nv4_vi_contact_send`
 --
 ALTER TABLE `nv4_vi_contact_send`
   ADD PRIMARY KEY (`id`),
   ADD KEY `sender_name` (`sender_name`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_contact_supporter`
+-- Indexes for table `nv4_vi_contact_supporter`
 --
 ALTER TABLE `nv4_vi_contact_supporter`
   ADD PRIMARY KEY (`id`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_freecontent_blocks`
+-- Indexes for table `nv4_vi_freecontent_blocks`
 --
 ALTER TABLE `nv4_vi_freecontent_blocks`
   ADD PRIMARY KEY (`bid`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_freecontent_rows`
+-- Indexes for table `nv4_vi_freecontent_rows`
 --
 ALTER TABLE `nv4_vi_freecontent_rows`
   ADD PRIMARY KEY (`id`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_menu`
+-- Indexes for table `nv4_vi_menu`
 --
 ALTER TABLE `nv4_vi_menu`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `title` (`title`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_menu_rows`
+-- Indexes for table `nv4_vi_menu_rows`
 --
 ALTER TABLE `nv4_vi_menu_rows`
   ADD PRIMARY KEY (`id`),
   ADD KEY `parentid` (`parentid`,`mid`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_modblocks`
+-- Indexes for table `nv4_vi_modblocks`
 --
 ALTER TABLE `nv4_vi_modblocks`
   ADD UNIQUE KEY `modblock` (`module_name`,`tag`),
@@ -7697,7 +7558,7 @@ ALTER TABLE `nv4_vi_modblocks`
   ADD KEY `tag` (`tag`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_modfuncs`
+-- Indexes for table `nv4_vi_modfuncs`
 --
 ALTER TABLE `nv4_vi_modfuncs`
   ADD PRIMARY KEY (`func_id`),
@@ -7705,19 +7566,19 @@ ALTER TABLE `nv4_vi_modfuncs`
   ADD UNIQUE KEY `alias` (`alias`,`in_module`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_modthemes`
+-- Indexes for table `nv4_vi_modthemes`
 --
 ALTER TABLE `nv4_vi_modthemes`
   ADD UNIQUE KEY `func_id` (`func_id`,`layout`,`theme`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_modules`
+-- Indexes for table `nv4_vi_modules`
 --
 ALTER TABLE `nv4_vi_modules`
   ADD PRIMARY KEY (`title`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_1`
+-- Indexes for table `nv4_vi_news_1`
 --
 ALTER TABLE `nv4_vi_news_1`
   ADD PRIMARY KEY (`id`),
@@ -7733,7 +7594,7 @@ ALTER TABLE `nv4_vi_news_1`
   ADD KEY `status` (`status`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_2`
+-- Indexes for table `nv4_vi_news_2`
 --
 ALTER TABLE `nv4_vi_news_2`
   ADD PRIMARY KEY (`id`),
@@ -7749,7 +7610,7 @@ ALTER TABLE `nv4_vi_news_2`
   ADD KEY `status` (`status`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_3`
+-- Indexes for table `nv4_vi_news_3`
 --
 ALTER TABLE `nv4_vi_news_3`
   ADD PRIMARY KEY (`id`),
@@ -7765,7 +7626,7 @@ ALTER TABLE `nv4_vi_news_3`
   ADD KEY `status` (`status`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_4`
+-- Indexes for table `nv4_vi_news_4`
 --
 ALTER TABLE `nv4_vi_news_4`
   ADD PRIMARY KEY (`id`),
@@ -7781,7 +7642,7 @@ ALTER TABLE `nv4_vi_news_4`
   ADD KEY `status` (`status`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_5`
+-- Indexes for table `nv4_vi_news_5`
 --
 ALTER TABLE `nv4_vi_news_5`
   ADD PRIMARY KEY (`id`),
@@ -7797,7 +7658,7 @@ ALTER TABLE `nv4_vi_news_5`
   ADD KEY `status` (`status`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_6`
+-- Indexes for table `nv4_vi_news_6`
 --
 ALTER TABLE `nv4_vi_news_6`
   ADD PRIMARY KEY (`id`),
@@ -7813,7 +7674,7 @@ ALTER TABLE `nv4_vi_news_6`
   ADD KEY `status` (`status`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_7`
+-- Indexes for table `nv4_vi_news_7`
 --
 ALTER TABLE `nv4_vi_news_7`
   ADD PRIMARY KEY (`id`),
@@ -7829,13 +7690,13 @@ ALTER TABLE `nv4_vi_news_7`
   ADD KEY `status` (`status`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_admins`
+-- Indexes for table `nv4_vi_news_admins`
 --
 ALTER TABLE `nv4_vi_news_admins`
   ADD UNIQUE KEY `userid` (`userid`,`catid`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_author`
+-- Indexes for table `nv4_vi_news_author`
 --
 ALTER TABLE `nv4_vi_news_author`
   ADD PRIMARY KEY (`id`),
@@ -7843,7 +7704,7 @@ ALTER TABLE `nv4_vi_news_author`
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_authorlist`
+-- Indexes for table `nv4_vi_news_authorlist`
 --
 ALTER TABLE `nv4_vi_news_authorlist`
   ADD UNIQUE KEY `id_aid` (`id`,`aid`),
@@ -7851,13 +7712,13 @@ ALTER TABLE `nv4_vi_news_authorlist`
   ADD KEY `alias` (`alias`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_block`
+-- Indexes for table `nv4_vi_news_block`
 --
 ALTER TABLE `nv4_vi_news_block`
   ADD UNIQUE KEY `bid` (`bid`,`id`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_block_cat`
+-- Indexes for table `nv4_vi_news_block_cat`
 --
 ALTER TABLE `nv4_vi_news_block_cat`
   ADD PRIMARY KEY (`bid`),
@@ -7865,7 +7726,7 @@ ALTER TABLE `nv4_vi_news_block_cat`
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_cat`
+-- Indexes for table `nv4_vi_news_cat`
 --
 ALTER TABLE `nv4_vi_news_cat`
   ADD PRIMARY KEY (`catid`),
@@ -7874,19 +7735,19 @@ ALTER TABLE `nv4_vi_news_cat`
   ADD KEY `status` (`status`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_config_post`
+-- Indexes for table `nv4_vi_news_config_post`
 --
 ALTER TABLE `nv4_vi_news_config_post`
   ADD PRIMARY KEY (`group_id`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_detail`
+-- Indexes for table `nv4_vi_news_detail`
 --
 ALTER TABLE `nv4_vi_news_detail`
   ADD PRIMARY KEY (`id`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_logs`
+-- Indexes for table `nv4_vi_news_logs`
 --
 ALTER TABLE `nv4_vi_news_logs`
   ADD PRIMARY KEY (`id`),
@@ -7896,7 +7757,7 @@ ALTER TABLE `nv4_vi_news_logs`
   ADD KEY `userid` (`userid`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_rows`
+-- Indexes for table `nv4_vi_news_rows`
 --
 ALTER TABLE `nv4_vi_news_rows`
   ADD PRIMARY KEY (`id`),
@@ -7912,7 +7773,7 @@ ALTER TABLE `nv4_vi_news_rows`
   ADD KEY `status` (`status`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_row_histories`
+-- Indexes for table `nv4_vi_news_row_histories`
 --
 ALTER TABLE `nv4_vi_news_row_histories`
   ADD PRIMARY KEY (`id`),
@@ -7921,34 +7782,34 @@ ALTER TABLE `nv4_vi_news_row_histories`
   ADD KEY `admin_id` (`admin_id`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_sources`
+-- Indexes for table `nv4_vi_news_sources`
 --
 ALTER TABLE `nv4_vi_news_sources`
   ADD PRIMARY KEY (`sourceid`),
   ADD UNIQUE KEY `title` (`title`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_tags`
+-- Indexes for table `nv4_vi_news_tags`
 --
 ALTER TABLE `nv4_vi_news_tags`
   ADD PRIMARY KEY (`tid`),
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_tags_id`
+-- Indexes for table `nv4_vi_news_tags_id`
 --
 ALTER TABLE `nv4_vi_news_tags_id`
   ADD UNIQUE KEY `id_tid` (`id`,`tid`),
   ADD KEY `tid` (`tid`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_tmp`
+-- Indexes for table `nv4_vi_news_tmp`
 --
 ALTER TABLE `nv4_vi_news_tmp`
   ADD PRIMARY KEY (`id`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_topics`
+-- Indexes for table `nv4_vi_news_topics`
 --
 ALTER TABLE `nv4_vi_news_topics`
   ADD PRIMARY KEY (`topicid`),
@@ -7956,7 +7817,7 @@ ALTER TABLE `nv4_vi_news_topics`
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_news_voices`
+-- Indexes for table `nv4_vi_news_voices`
 --
 ALTER TABLE `nv4_vi_news_voices`
   ADD PRIMARY KEY (`id`),
@@ -7965,27 +7826,27 @@ ALTER TABLE `nv4_vi_news_voices`
   ADD KEY `status` (`status`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_page`
+-- Indexes for table `nv4_vi_page`
 --
 ALTER TABLE `nv4_vi_page`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_page_config`
+-- Indexes for table `nv4_vi_page_config`
 --
 ALTER TABLE `nv4_vi_page_config`
   ADD UNIQUE KEY `config_name` (`config_name`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_referer_stats`
+-- Indexes for table `nv4_vi_referer_stats`
 --
 ALTER TABLE `nv4_vi_referer_stats`
   ADD UNIQUE KEY `host` (`host`),
   ADD KEY `total` (`total`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_searchkeys`
+-- Indexes for table `nv4_vi_searchkeys`
 --
 ALTER TABLE `nv4_vi_searchkeys`
   ADD KEY `id` (`id`),
@@ -7993,591 +7854,573 @@ ALTER TABLE `nv4_vi_searchkeys`
   ADD KEY `search_engine` (`search_engine`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_siteterms`
+-- Indexes for table `nv4_vi_siteterms`
 --
 ALTER TABLE `nv4_vi_siteterms`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_siteterms_config`
+-- Indexes for table `nv4_vi_siteterms_config`
 --
 ALTER TABLE `nv4_vi_siteterms_config`
   ADD UNIQUE KEY `config_name` (`config_name`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_tragop_orders`
+-- Indexes for table `nv4_vi_tragop_orders`
 --
 ALTER TABLE `nv4_vi_tragop_orders`
   ADD PRIMARY KEY (`id`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_tuvan_log`
+-- Indexes for table `nv4_vi_tuvan_log`
 --
 ALTER TABLE `nv4_vi_tuvan_log`
   ADD PRIMARY KEY (`id`),
   ADD KEY `addtime` (`addtime`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_voting`
+-- Indexes for table `nv4_vi_voting`
 --
 ALTER TABLE `nv4_vi_voting`
   ADD PRIMARY KEY (`vid`),
   ADD UNIQUE KEY `question` (`question`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_voting_rows`
+-- Indexes for table `nv4_vi_voting_rows`
 --
 ALTER TABLE `nv4_vi_voting_rows`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `vid` (`vid`,`title`);
 
 --
--- Chỉ mục cho bảng `nv4_vi_voting_voted`
+-- Indexes for table `nv4_vi_voting_voted`
 --
 ALTER TABLE `nv4_vi_voting_voted`
   ADD UNIQUE KEY `vid` (`vid`);
 
 --
--- AUTO_INCREMENT cho các bảng đã đổ
+-- AUTO_INCREMENT for dumped tables
 --
 
 --
--- AUTO_INCREMENT cho bảng `nv4_authors_api_role`
+-- AUTO_INCREMENT for table `nv4_authors_api_role`
 --
 ALTER TABLE `nv4_authors_api_role`
   MODIFY `role_id` smallint(4) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_authors_config`
+-- AUTO_INCREMENT for table `nv4_authors_config`
 --
 ALTER TABLE `nv4_authors_config`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_authors_module`
+-- AUTO_INCREMENT for table `nv4_authors_module`
 --
 ALTER TABLE `nv4_authors_module`
   MODIFY `mid` mediumint(8) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=13;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_authors_oauth`
+-- AUTO_INCREMENT for table `nv4_authors_oauth`
 --
 ALTER TABLE `nv4_authors_oauth`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_banners_click`
+-- AUTO_INCREMENT for table `nv4_banners_click`
 --
 ALTER TABLE `nv4_banners_click`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_banners_plans`
+-- AUTO_INCREMENT for table `nv4_banners_plans`
 --
 ALTER TABLE `nv4_banners_plans`
   MODIFY `id` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_banners_rows`
+-- AUTO_INCREMENT for table `nv4_banners_rows`
 --
 ALTER TABLE `nv4_banners_rows`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_cronjobs`
+-- AUTO_INCREMENT for table `nv4_cronjobs`
 --
 ALTER TABLE `nv4_cronjobs`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_extension_files`
+-- AUTO_INCREMENT for table `nv4_extension_files`
 --
 ALTER TABLE `nv4_extension_files`
   MODIFY `idfile` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=285;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_ips`
+-- AUTO_INCREMENT for table `nv4_ips`
 --
 ALTER TABLE `nv4_ips`
   MODIFY `id` mediumint(8) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_language`
+-- AUTO_INCREMENT for table `nv4_language`
 --
 ALTER TABLE `nv4_language`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_language_file`
+-- AUTO_INCREMENT for table `nv4_language_file`
 --
 ALTER TABLE `nv4_language_file`
   MODIFY `idfile` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_logs`
+-- AUTO_INCREMENT for table `nv4_logs`
 --
 ALTER TABLE `nv4_logs`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=151;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=148;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_notification`
+-- AUTO_INCREMENT for table `nv4_notification`
 --
 ALTER TABLE `nv4_notification`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_plugin`
+-- AUTO_INCREMENT for table `nv4_plugin`
 --
 ALTER TABLE `nv4_plugin`
   MODIFY `pid` tinyint(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_block_cat`
+-- AUTO_INCREMENT for table `nv4_shops_block_cat`
 --
 ALTER TABLE `nv4_shops_block_cat`
   MODIFY `bid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_carrier`
+-- AUTO_INCREMENT for table `nv4_shops_carrier`
 --
 ALTER TABLE `nv4_shops_carrier`
   MODIFY `id` tinyint(3) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_carrier_config`
+-- AUTO_INCREMENT for table `nv4_shops_carrier_config`
 --
 ALTER TABLE `nv4_shops_carrier_config`
   MODIFY `id` tinyint(3) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_carrier_config_items`
+-- AUTO_INCREMENT for table `nv4_shops_carrier_config_items`
 --
 ALTER TABLE `nv4_shops_carrier_config_items`
   MODIFY `id` smallint(4) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_catalogs`
+-- AUTO_INCREMENT for table `nv4_shops_catalogs`
 --
 ALTER TABLE `nv4_shops_catalogs`
   MODIFY `catid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=23;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_coupons`
+-- AUTO_INCREMENT for table `nv4_shops_coupons`
 --
 ALTER TABLE `nv4_shops_coupons`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_coupons_history`
+-- AUTO_INCREMENT for table `nv4_shops_coupons_history`
 --
 ALTER TABLE `nv4_shops_coupons_history`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_discounts`
+-- AUTO_INCREMENT for table `nv4_shops_discounts`
 --
 ALTER TABLE `nv4_shops_discounts`
   MODIFY `did` smallint(6) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_field`
+-- AUTO_INCREMENT for table `nv4_shops_field`
 --
 ALTER TABLE `nv4_shops_field`
   MODIFY `fid` mediumint(8) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_field_value_vi`
+-- AUTO_INCREMENT for table `nv4_shops_field_value_vi`
 --
 ALTER TABLE `nv4_shops_field_value_vi`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_files`
+-- AUTO_INCREMENT for table `nv4_shops_files`
 --
 ALTER TABLE `nv4_shops_files`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_group`
+-- AUTO_INCREMENT for table `nv4_shops_group`
 --
 ALTER TABLE `nv4_shops_group`
   MODIFY `groupid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=58;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_location`
+-- AUTO_INCREMENT for table `nv4_shops_location`
 --
 ALTER TABLE `nv4_shops_location`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_orders`
+-- AUTO_INCREMENT for table `nv4_shops_orders`
 --
 ALTER TABLE `nv4_shops_orders`
   MODIFY `order_id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_orders_id`
+-- AUTO_INCREMENT for table `nv4_shops_orders_id`
 --
 ALTER TABLE `nv4_shops_orders_id`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_orders_shipping`
+-- AUTO_INCREMENT for table `nv4_shops_orders_shipping`
 --
 ALTER TABLE `nv4_shops_orders_shipping`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_point_history`
+-- AUTO_INCREMENT for table `nv4_shops_point_history`
 --
 ALTER TABLE `nv4_shops_point_history`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_review`
+-- AUTO_INCREMENT for table `nv4_shops_review`
 --
 ALTER TABLE `nv4_shops_review`
   MODIFY `review_id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_rows`
+-- AUTO_INCREMENT for table `nv4_shops_rows`
 --
 ALTER TABLE `nv4_shops_rows`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=30;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_shops`
+-- AUTO_INCREMENT for table `nv4_shops_shops`
 --
 ALTER TABLE `nv4_shops_shops`
   MODIFY `id` tinyint(3) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_tabs`
+-- AUTO_INCREMENT for table `nv4_shops_tabs`
 --
 ALTER TABLE `nv4_shops_tabs`
   MODIFY `id` int(3) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_tags_vi`
+-- AUTO_INCREMENT for table `nv4_shops_tags_vi`
 --
 ALTER TABLE `nv4_shops_tags_vi`
   MODIFY `tid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_template`
+-- AUTO_INCREMENT for table `nv4_shops_template`
 --
 ALTER TABLE `nv4_shops_template`
   MODIFY `id` mediumint(8) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_transaction`
+-- AUTO_INCREMENT for table `nv4_shops_transaction`
 --
 ALTER TABLE `nv4_shops_transaction`
   MODIFY `transaction_id` int(11) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_units`
+-- AUTO_INCREMENT for table `nv4_shops_units`
 --
 ALTER TABLE `nv4_shops_units`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_warehouse`
+-- AUTO_INCREMENT for table `nv4_shops_warehouse`
 --
 ALTER TABLE `nv4_shops_warehouse`
   MODIFY `wid` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=12;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_warehouse_logs`
+-- AUTO_INCREMENT for table `nv4_shops_warehouse_logs`
 --
 ALTER TABLE `nv4_shops_warehouse_logs`
   MODIFY `logid` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=12;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_warehouse_logs_group`
+-- AUTO_INCREMENT for table `nv4_shops_warehouse_logs_group`
 --
 ALTER TABLE `nv4_shops_warehouse_logs_group`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_weight_vi`
+-- AUTO_INCREMENT for table `nv4_shops_weight_vi`
 --
 ALTER TABLE `nv4_shops_weight_vi`
   MODIFY `id` tinyint(2) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_shops_wishlist`
+-- AUTO_INCREMENT for table `nv4_shops_wishlist`
 --
 ALTER TABLE `nv4_shops_wishlist`
   MODIFY `wid` smallint(6) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_upload_dir`
+-- AUTO_INCREMENT for table `nv4_upload_dir`
 --
 ALTER TABLE `nv4_upload_dir`
   MODIFY `did` mediumint(8) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=22;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_users`
+-- AUTO_INCREMENT for table `nv4_users`
 --
 ALTER TABLE `nv4_users`
   MODIFY `userid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_users_backupcodes`
+-- AUTO_INCREMENT for table `nv4_users_backupcodes`
 --
 ALTER TABLE `nv4_users_backupcodes`
   MODIFY `userid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_users_field`
+-- AUTO_INCREMENT for table `nv4_users_field`
 --
 ALTER TABLE `nv4_users_field`
   MODIFY `fid` mediumint(8) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_users_groups`
+-- AUTO_INCREMENT for table `nv4_users_groups`
 --
 ALTER TABLE `nv4_users_groups`
   MODIFY `group_id` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=13;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_users_question`
+-- AUTO_INCREMENT for table `nv4_users_question`
 --
 ALTER TABLE `nv4_users_question`
   MODIFY `qid` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_users_reg`
+-- AUTO_INCREMENT for table `nv4_users_reg`
 --
 ALTER TABLE `nv4_users_reg`
   MODIFY `userid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_about`
+-- AUTO_INCREMENT for table `nv4_vi_about`
 --
 ALTER TABLE `nv4_vi_about`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_baohanh_history`
---
-ALTER TABLE `nv4_vi_baohanh_history`
-  MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT;
-
---
--- AUTO_INCREMENT cho bảng `nv4_vi_baohanh_requests`
---
-ALTER TABLE `nv4_vi_baohanh_requests`
-  MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT;
-
---
--- AUTO_INCREMENT cho bảng `nv4_vi_baohanh_warranties`
---
-ALTER TABLE `nv4_vi_baohanh_warranties`
-  MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
-
---
--- AUTO_INCREMENT cho bảng `nv4_vi_blocks_groups`
+-- AUTO_INCREMENT for table `nv4_vi_blocks_groups`
 --
 ALTER TABLE `nv4_vi_blocks_groups`
   MODIFY `bid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=36;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_comment`
+-- AUTO_INCREMENT for table `nv4_vi_comment`
 --
 ALTER TABLE `nv4_vi_comment`
   MODIFY `cid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_contact_department`
+-- AUTO_INCREMENT for table `nv4_vi_contact_department`
 --
 ALTER TABLE `nv4_vi_contact_department`
   MODIFY `id` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_contact_reply`
+-- AUTO_INCREMENT for table `nv4_vi_contact_reply`
 --
 ALTER TABLE `nv4_vi_contact_reply`
   MODIFY `rid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_contact_send`
+-- AUTO_INCREMENT for table `nv4_vi_contact_send`
 --
 ALTER TABLE `nv4_vi_contact_send`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_contact_supporter`
+-- AUTO_INCREMENT for table `nv4_vi_contact_supporter`
 --
 ALTER TABLE `nv4_vi_contact_supporter`
   MODIFY `id` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_freecontent_blocks`
+-- AUTO_INCREMENT for table `nv4_vi_freecontent_blocks`
 --
 ALTER TABLE `nv4_vi_freecontent_blocks`
   MODIFY `bid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_freecontent_rows`
+-- AUTO_INCREMENT for table `nv4_vi_freecontent_rows`
 --
 ALTER TABLE `nv4_vi_freecontent_rows`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_menu`
+-- AUTO_INCREMENT for table `nv4_vi_menu`
 --
 ALTER TABLE `nv4_vi_menu`
   MODIFY `id` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_menu_rows`
+-- AUTO_INCREMENT for table `nv4_vi_menu_rows`
 --
 ALTER TABLE `nv4_vi_menu_rows`
-  MODIFY `id` mediumint(5) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=384;
+  MODIFY `id` mediumint(5) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=383;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_modfuncs`
+-- AUTO_INCREMENT for table `nv4_vi_modfuncs`
 --
 ALTER TABLE `nv4_vi_modfuncs`
-  MODIFY `func_id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=97;
+  MODIFY `func_id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=96;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_news_1`
+-- AUTO_INCREMENT for table `nv4_vi_news_1`
 --
 ALTER TABLE `nv4_vi_news_1`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=13;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_news_2`
+-- AUTO_INCREMENT for table `nv4_vi_news_2`
 --
 ALTER TABLE `nv4_vi_news_2`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_news_3`
+-- AUTO_INCREMENT for table `nv4_vi_news_3`
 --
 ALTER TABLE `nv4_vi_news_3`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=13;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_news_4`
+-- AUTO_INCREMENT for table `nv4_vi_news_4`
 --
 ALTER TABLE `nv4_vi_news_4`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_news_5`
+-- AUTO_INCREMENT for table `nv4_vi_news_5`
 --
 ALTER TABLE `nv4_vi_news_5`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_news_6`
+-- AUTO_INCREMENT for table `nv4_vi_news_6`
 --
 ALTER TABLE `nv4_vi_news_6`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_news_7`
+-- AUTO_INCREMENT for table `nv4_vi_news_7`
 --
 ALTER TABLE `nv4_vi_news_7`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_news_author`
+-- AUTO_INCREMENT for table `nv4_vi_news_author`
 --
 ALTER TABLE `nv4_vi_news_author`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_news_block_cat`
+-- AUTO_INCREMENT for table `nv4_vi_news_block_cat`
 --
 ALTER TABLE `nv4_vi_news_block_cat`
   MODIFY `bid` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_news_cat`
+-- AUTO_INCREMENT for table `nv4_vi_news_cat`
 --
 ALTER TABLE `nv4_vi_news_cat`
   MODIFY `catid` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_news_logs`
+-- AUTO_INCREMENT for table `nv4_vi_news_logs`
 --
 ALTER TABLE `nv4_vi_news_logs`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_news_rows`
+-- AUTO_INCREMENT for table `nv4_vi_news_rows`
 --
 ALTER TABLE `nv4_vi_news_rows`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_news_row_histories`
+-- AUTO_INCREMENT for table `nv4_vi_news_row_histories`
 --
 ALTER TABLE `nv4_vi_news_row_histories`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_news_sources`
+-- AUTO_INCREMENT for table `nv4_vi_news_sources`
 --
 ALTER TABLE `nv4_vi_news_sources`
   MODIFY `sourceid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_news_tags`
+-- AUTO_INCREMENT for table `nv4_vi_news_tags`
 --
 ALTER TABLE `nv4_vi_news_tags`
   MODIFY `tid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=43;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_news_topics`
+-- AUTO_INCREMENT for table `nv4_vi_news_topics`
 --
 ALTER TABLE `nv4_vi_news_topics`
   MODIFY `topicid` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_news_voices`
+-- AUTO_INCREMENT for table `nv4_vi_news_voices`
 --
 ALTER TABLE `nv4_vi_news_voices`
   MODIFY `id` smallint(4) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_page`
+-- AUTO_INCREMENT for table `nv4_vi_page`
 --
 ALTER TABLE `nv4_vi_page`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_siteterms`
+-- AUTO_INCREMENT for table `nv4_vi_siteterms`
 --
 ALTER TABLE `nv4_vi_siteterms`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_tragop_orders`
+-- AUTO_INCREMENT for table `nv4_vi_tragop_orders`
 --
 ALTER TABLE `nv4_vi_tragop_orders`
-  MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
+  MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_tuvan_log`
+-- AUTO_INCREMENT for table `nv4_vi_tuvan_log`
 --
 ALTER TABLE `nv4_vi_tuvan_log`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=22;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_voting`
+-- AUTO_INCREMENT for table `nv4_vi_voting`
 --
 ALTER TABLE `nv4_vi_voting`
   MODIFY `vid` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
--- AUTO_INCREMENT cho bảng `nv4_vi_voting_rows`
+-- AUTO_INCREMENT for table `nv4_vi_voting_rows`
 --
 ALTER TABLE `nv4_vi_voting_rows`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=14;
