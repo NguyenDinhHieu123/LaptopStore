@@ -399,3 +399,77 @@ header, .section-header, .section-header .wraper {
     background: #111115 !important;
     color: #9ca3af;
 }
+
+
+/* ==========================================================
+   Giao dien toan man hinh + luoi san pham 4 cot
+   ========================================================== */
+
+/* 1. Bo khung co dinh 1080px: noi dung gian het chieu rong man hinh */
+.wraper,
+.section-header-bar .wraper,
+.section-header .wraper,
+.section-nav > .wraper,
+.section-body > .wraper,
+.section-footer .wraper,
+#footer .wraper {
+    width: 100% !important;
+    max-width: none !important;
+    box-sizing: border-box;
+    padding-left: 28px;
+    padding-right: 28px;
+}
+
+@media (max-width: 767.98px) {
+    .wraper,
+    .section-header-bar .wraper,
+    .section-header .wraper,
+    .section-nav > .wraper,
+    .section-body > .wraper,
+    #footer .wraper {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
+
+/* 2. Khung noi dung chinh bot khoang trong thua o hai ben */
+.section-body > .wraper > section > .container#body {
+    padding: 16px 20px 28px !important;
+}
+
+/* 3. Danh sach san pham: 4 san pham tren mot hang (man hinh >= 992px), 2 san pham (tablet), 1 (dien thoai) */
+@media (min-width: 992px) {
+    .shops-viewgrid > div {
+        width: 25% !important;
+        max-width: 25% !important;
+        flex: 0 0 25% !important;
+        float: none !important;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .shops-viewgrid > div {
+        width: 50% !important;
+        max-width: 50% !important;
+        flex: 0 0 50% !important;
+    }
+}
+
+/* Anh san pham to hon mot chut khi o ra rong hon */
+.shops-viewgrid .item-image {
+    height: 200px;
+    max-height: 200px !important;
+}
+
+.shops-viewgrid .item-image img.img-thumbnail {
+    max-height: 190px !important;
+}
+
+/* Ten san pham: toi da 2 dong de cac the bang chieu cao nhau */
+.shops-viewgrid .caption h3 {
+    min-height: 2.8em;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
