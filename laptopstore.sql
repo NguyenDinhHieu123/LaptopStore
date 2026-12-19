@@ -1,11 +1,11 @@
 -- phpMyAdmin SQL Dump
--- version 5.2.1
+-- version 5.2.3
 -- https://www.phpmyadmin.net/
 --
--- Host: 127.0.0.1
--- Generation Time: Dec 10, 2026 at 05:08 AM
--- Server version: 10.4.32-MariaDB
--- PHP Version: 8.2.12
+-- Máy chủ: 127.0.0.1
+-- Thời gian đã tạo: Th12 19, 2026 lúc 04:37 PM
+-- Phiên bản máy phục vụ: 10.11.19-MariaDB
+-- Phiên bản PHP: 8.3.37
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -18,13 +18,13 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Database: `laptopstore`
+-- Cơ sở dữ liệu: `laptopstore`
 --
 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_authors`
+-- Cấu trúc bảng cho bảng `nv4_authors`
 --
 
 CREATE TABLE `nv4_authors` (
@@ -50,16 +50,16 @@ CREATE TABLE `nv4_authors` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_authors`
+-- Đang đổ dữ liệu cho bảng `nv4_authors`
 --
 
 INSERT INTO `nv4_authors` (`admin_id`, `editor`, `lev`, `files_level`, `position`, `main_module`, `admin_theme`, `addtime`, `edittime`, `is_suspend`, `susp_reason`, `pre_check_num`, `pre_last_login`, `pre_last_ip`, `pre_last_agent`, `check_num`, `last_login`, `last_ip`, `last_agent`) VALUES
-(1, 'ckeditor5-classic', 1, 'adobe,archives,audio,documents,flash,images,real,video|1|1|1', 'Administrator', 'siteinfo', '', 0, 0, 0, '', '', 0, '', '', 'f5e6036917072ceed215a73a141e7807', 1796871489, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36');
+(1, 'ckeditor5-classic', 1, 'adobe,archives,audio,documents,flash,images,real,video|1|1|1', 'Administrator', 'siteinfo', '', 0, 0, 0, '', '', 0, '', '', 'a6817e4b9bbcf29c372f048a478fb4be', 1797691279, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36');
 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_authors_api_credential`
+-- Cấu trúc bảng cho bảng `nv4_authors_api_credential`
 --
 
 CREATE TABLE `nv4_authors_api_credential` (
@@ -78,7 +78,7 @@ CREATE TABLE `nv4_authors_api_credential` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_authors_api_role`
+-- Cấu trúc bảng cho bảng `nv4_authors_api_role`
 --
 
 CREATE TABLE `nv4_authors_api_role` (
@@ -93,7 +93,7 @@ CREATE TABLE `nv4_authors_api_role` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_authors_config`
+-- Cấu trúc bảng cho bảng `nv4_authors_config`
 --
 
 CREATE TABLE `nv4_authors_config` (
@@ -108,7 +108,7 @@ CREATE TABLE `nv4_authors_config` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_authors_module`
+-- Cấu trúc bảng cho bảng `nv4_authors_module`
 --
 
 CREATE TABLE `nv4_authors_module` (
@@ -123,7 +123,7 @@ CREATE TABLE `nv4_authors_module` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_authors_module`
+-- Đang đổ dữ liệu cho bảng `nv4_authors_module`
 --
 
 INSERT INTO `nv4_authors_module` (`mid`, `module`, `lang_key`, `weight`, `act_1`, `act_2`, `act_3`, `checksum`) VALUES
@@ -143,7 +143,7 @@ INSERT INTO `nv4_authors_module` (`mid`, `module`, `lang_key`, `weight`, `act_1`
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_authors_oauth`
+-- Cấu trúc bảng cho bảng `nv4_authors_oauth`
 --
 
 CREATE TABLE `nv4_authors_oauth` (
@@ -159,7 +159,7 @@ CREATE TABLE `nv4_authors_oauth` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_banners_click`
+-- Cấu trúc bảng cho bảng `nv4_banners_click`
 --
 
 CREATE TABLE `nv4_banners_click` (
@@ -177,7 +177,7 @@ CREATE TABLE `nv4_banners_click` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_banners_click`
+-- Đang đổ dữ liệu cho bảng `nv4_banners_click`
 --
 
 INSERT INTO `nv4_banners_click` (`id`, `bid`, `click_time`, `click_day`, `click_ip`, `click_country`, `click_browse_key`, `click_browse_name`, `click_os_key`, `click_os_name`, `click_ref`) VALUES
@@ -186,7 +186,7 @@ INSERT INTO `nv4_banners_click` (`id`, `bid`, `click_time`, `click_day`, `click_
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_banners_plans`
+-- Cấu trúc bảng cho bảng `nv4_banners_plans`
 --
 
 CREATE TABLE `nv4_banners_plans` (
@@ -205,7 +205,7 @@ CREATE TABLE `nv4_banners_plans` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_banners_plans`
+-- Đang đổ dữ liệu cho bảng `nv4_banners_plans`
 --
 
 INSERT INTO `nv4_banners_plans` (`id`, `blang`, `title`, `description`, `form`, `width`, `height`, `act`, `require_image`, `uploadtype`, `uploadgroup`, `exp_time`) VALUES
@@ -216,7 +216,7 @@ INSERT INTO `nv4_banners_plans` (`id`, `blang`, `title`, `description`, `form`, 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_banners_rows`
+-- Cấu trúc bảng cho bảng `nv4_banners_rows`
 --
 
 CREATE TABLE `nv4_banners_rows` (
@@ -243,7 +243,7 @@ CREATE TABLE `nv4_banners_rows` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_banners_rows`
+-- Đang đổ dữ liệu cho bảng `nv4_banners_rows`
 --
 
 INSERT INTO `nv4_banners_rows` (`id`, `title`, `pid`, `clid`, `file_name`, `file_ext`, `file_mime`, `width`, `height`, `file_alt`, `imageforswf`, `click_url`, `target`, `bannerhtml`, `add_time`, `publ_time`, `exp_time`, `hits_total`, `act`, `weight`) VALUES
@@ -253,7 +253,7 @@ INSERT INTO `nv4_banners_rows` (`id`, `title`, `pid`, `clid`, `file_name`, `file
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_config`
+-- Cấu trúc bảng cho bảng `nv4_config`
 --
 
 CREATE TABLE `nv4_config` (
@@ -264,7 +264,7 @@ CREATE TABLE `nv4_config` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_config`
+-- Đang đổ dữ liệu cho bảng `nv4_config`
 --
 
 INSERT INTO `nv4_config` (`lang`, `module`, `config_name`, `config_value`) VALUES
@@ -380,7 +380,7 @@ INSERT INTO `nv4_config` (`lang`, `module`, `config_name`, `config_value`) VALUE
 ('sys', 'global', 'gzip_method', '1'),
 ('sys', 'global', 'authors_detail_main', '0'),
 ('sys', 'global', 'spadmin_add_admin', '1'),
-('sys', 'global', 'timestamp', '1796871532'),
+('sys', 'global', 'timestamp', '1797694042'),
 ('sys', 'global', 'version', '4.6.01'),
 ('sys', 'global', 'cookie_httponly', '1'),
 ('sys', 'global', 'admin_check_pass_time', '1800'),
@@ -650,7 +650,7 @@ INSERT INTO `nv4_config` (`lang`, `module`, `config_name`, `config_value`) VALUE
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_cookies`
+-- Cấu trúc bảng cho bảng `nv4_cookies`
 --
 
 CREATE TABLE `nv4_cookies` (
@@ -663,7 +663,7 @@ CREATE TABLE `nv4_cookies` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_cookies`
+-- Đang đổ dữ liệu cho bảng `nv4_cookies`
 --
 
 INSERT INTO `nv4_cookies` (`name`, `value`, `domain`, `path`, `expires`, `secure`) VALUES
@@ -674,7 +674,7 @@ INSERT INTO `nv4_cookies` (`name`, `value`, `domain`, `path`, `expires`, `secure
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_counter`
+-- Cấu trúc bảng cho bảng `nv4_counter`
 --
 
 CREATE TABLE `nv4_counter` (
@@ -686,14 +686,14 @@ CREATE TABLE `nv4_counter` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_counter`
+-- Đang đổ dữ liệu cho bảng `nv4_counter`
 --
 
 INSERT INTO `nv4_counter` (`c_type`, `c_val`, `last_update`, `c_count`, `vi_count`) VALUES
 ('c_time', 'start', 0, 0, 0),
-('c_time', 'last', 0, 1796875602, 0),
-('total', 'hits', 1796875602, 78, 78),
-('year', '2026', 1796875602, 78, 78),
+('c_time', 'last', 0, 1797692878, 0),
+('total', 'hits', 1797692878, 80, 80),
+('year', '2026', 1797692878, 80, 80),
 ('year', '2027', 0, 0, 0),
 ('year', '2028', 0, 0, 0),
 ('year', '2029', 0, 0, 0),
@@ -713,7 +713,7 @@ INSERT INTO `nv4_counter` (`c_type`, `c_val`, `last_update`, `c_count`, `vi_coun
 ('month', 'Sep', 0, 0, 0),
 ('month', 'Oct', 0, 0, 0),
 ('month', 'Nov', 1796053965, 37, 37),
-('month', 'Dec', 1796875602, 41, 41),
+('month', 'Dec', 1797692878, 43, 43),
 ('day', '01', 0, 0, 0),
 ('day', '02', 0, 0, 0),
 ('day', '03', 0, 0, 0),
@@ -732,7 +732,7 @@ INSERT INTO `nv4_counter` (`c_type`, `c_val`, `last_update`, `c_count`, `vi_coun
 ('day', '16', 0, 0, 0),
 ('day', '17', 0, 0, 0),
 ('day', '18', 1795021092, 0, 0),
-('day', '19', 1795059772, 0, 0),
+('day', '19', 1797692878, 2, 2),
 ('day', '20', 0, 0, 0),
 ('day', '21', 0, 0, 0),
 ('day', '22', 0, 0, 0),
@@ -751,7 +751,7 @@ INSERT INTO `nv4_counter` (`c_type`, `c_val`, `last_update`, `c_count`, `vi_coun
 ('dayofweek', 'Wednesday', 1795541875, 6, 6),
 ('dayofweek', 'Thursday', 1796875602, 43, 43),
 ('dayofweek', 'Friday', 0, 0, 0),
-('dayofweek', 'Saturday', 0, 0, 0),
+('dayofweek', 'Saturday', 1797692878, 2, 2),
 ('hour', '00', 1795541875, 0, 0),
 ('hour', '01', 1795024922, 0, 0),
 ('hour', '02', 0, 0, 0),
@@ -761,9 +761,9 @@ INSERT INTO `nv4_counter` (`c_type`, `c_val`, `last_update`, `c_count`, `vi_coun
 ('hour', '06', 0, 0, 0),
 ('hour', '07', 0, 0, 0),
 ('hour', '08', 0, 0, 0),
-('hour', '09', 1796871326, 4, 4),
-('hour', '10', 1796874864, 34, 34),
-('hour', '11', 1796875602, 1, 1),
+('hour', '09', 1796871326, 0, 0),
+('hour', '10', 1796874864, 0, 0),
+('hour', '11', 1796875602, 0, 0),
 ('hour', '12', 0, 0, 0),
 ('hour', '13', 1796538939, 0, 0),
 ('hour', '14', 1796023946, 0, 0),
@@ -773,8 +773,8 @@ INSERT INTO `nv4_counter` (`c_type`, `c_val`, `last_update`, `c_count`, `vi_coun
 ('hour', '18', 1796039852, 0, 0),
 ('hour', '19', 1796041922, 0, 0),
 ('hour', '20', 0, 0, 0),
-('hour', '21', 1795531100, 0, 0),
-('hour', '22', 1796053965, 0, 0),
+('hour', '21', 1797690793, 1, 1),
+('hour', '22', 1797692878, 1, 1),
 ('hour', '23', 1795969824, 0, 0),
 ('bot', 'googlebot', 0, 0, 0),
 ('bot', 'msnbot', 0, 0, 0),
@@ -801,7 +801,7 @@ INSERT INTO `nv4_counter` (`c_type`, `c_val`, `last_update`, `c_count`, `vi_coun
 ('browser', 'iphone', 0, 0, 0),
 ('browser', 'ipod', 0, 0, 0),
 ('browser', 'ipad', 0, 0, 0),
-('browser', 'chrome', 1796875602, 31, 31),
+('browser', 'chrome', 1797692878, 33, 33),
 ('browser', 'cococ', 0, 0, 0),
 ('browser', 'android', 0, 0, 0),
 ('browser', 'googlebot', 0, 0, 0),
@@ -823,7 +823,7 @@ INSERT INTO `nv4_counter` (`c_type`, `c_val`, `last_update`, `c_count`, `vi_coun
 ('browser', 'Unknown', 0, 0, 0),
 ('os', 'unknown', 0, 0, 0),
 ('os', 'win', 0, 0, 0),
-('os', 'win10', 1796875602, 78, 78),
+('os', 'win10', 1797692878, 80, 80),
 ('os', 'win8', 0, 0, 0),
 ('os', 'win7', 0, 0, 0),
 ('os', 'win2003', 0, 0, 0),
@@ -1075,13 +1075,13 @@ INSERT INTO `nv4_counter` (`c_type`, `c_val`, `last_update`, `c_count`, `vi_coun
 ('country', 'ZA', 0, 0, 0),
 ('country', 'ZM', 0, 0, 0),
 ('country', 'ZW', 0, 0, 0),
-('country', 'ZZ', 1796875602, 78, 78),
+('country', 'ZZ', 1797692878, 80, 80),
 ('country', 'unkown', 0, 0, 0);
 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_cronjobs`
+-- Cấu trúc bảng cho bảng `nv4_cronjobs`
 --
 
 CREATE TABLE `nv4_cronjobs` (
@@ -1101,7 +1101,7 @@ CREATE TABLE `nv4_cronjobs` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_cronjobs`
+-- Đang đổ dữ liệu cho bảng `nv4_cronjobs`
 --
 
 INSERT INTO `nv4_cronjobs` (`id`, `start_time`, `inter_val`, `inter_val_type`, `run_file`, `run_func`, `params`, `del`, `is_sys`, `act`, `last_time`, `last_result`, `vi_cron_name`) VALUES
@@ -1118,7 +1118,7 @@ INSERT INTO `nv4_cronjobs` (`id`, `start_time`, `inter_val`, `inter_val_type`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_extension_files`
+-- Cấu trúc bảng cho bảng `nv4_extension_files`
 --
 
 CREATE TABLE `nv4_extension_files` (
@@ -1131,7 +1131,7 @@ CREATE TABLE `nv4_extension_files` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_extension_files`
+-- Đang đổ dữ liệu cho bảng `nv4_extension_files`
 --
 
 INSERT INTO `nv4_extension_files` (`idfile`, `type`, `title`, `path`, `lastmodified`, `duplicate`) VALUES
@@ -1423,7 +1423,7 @@ INSERT INTO `nv4_extension_files` (`idfile`, `type`, `title`, `path`, `lastmodif
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_ips`
+-- Cấu trúc bảng cho bảng `nv4_ips`
 --
 
 CREATE TABLE `nv4_ips` (
@@ -1438,7 +1438,7 @@ CREATE TABLE `nv4_ips` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_ips`
+-- Đang đổ dữ liệu cho bảng `nv4_ips`
 --
 
 INSERT INTO `nv4_ips` (`id`, `type`, `ip`, `mask`, `area`, `begintime`, `endtime`, `notice`) VALUES
@@ -1447,7 +1447,7 @@ INSERT INTO `nv4_ips` (`id`, `type`, `ip`, `mask`, `area`, `begintime`, `endtime
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_language`
+-- Cấu trúc bảng cho bảng `nv4_language`
 --
 
 CREATE TABLE `nv4_language` (
@@ -1460,7 +1460,7 @@ CREATE TABLE `nv4_language` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_language_file`
+-- Cấu trúc bảng cho bảng `nv4_language_file`
 --
 
 CREATE TABLE `nv4_language_file` (
@@ -1473,7 +1473,7 @@ CREATE TABLE `nv4_language_file` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_logs`
+-- Cấu trúc bảng cho bảng `nv4_logs`
 --
 
 CREATE TABLE `nv4_logs` (
@@ -1488,7 +1488,7 @@ CREATE TABLE `nv4_logs` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_logs`
+-- Đang đổ dữ liệu cho bảng `nv4_logs`
 --
 
 INSERT INTO `nv4_logs` (`id`, `lang`, `module_name`, `name_key`, `note_action`, `link_acess`, `userid`, `log_time`) VALUES
@@ -1685,12 +1685,17 @@ INSERT INTO `nv4_logs` (`id`, `lang`, `module_name`, `name_key`, `note_action`, 
 (191, 'vi', 'login', '[admin] Đăng nhập', ' Client IP:::1', '', 0, 1796871489),
 (192, 'vi', 'webtools', 'Dọn dẹp hệ thống', 'clearcache, clearfiletemp, clearerrorlogs, clearip_logs', '', 1, 1796871532),
 (193, 'vi', 'themes', 'Thêm block', 'Name : global theme switch', '', 1, 1796871626),
-(194, 'vi', 'menu', 'Inactive row menu', 'Row menu id: 401', '', 1, 1796871682);
+(194, 'vi', 'menu', 'Inactive row menu', 'Row menu id: 401', '', 1, 1796871682),
+(195, 'vi', 'users', '[admin] Đăng nhập theo kiểu thông thường', ' Client IP:::1', '', 0, 1797691243),
+(196, 'vi', 'login', '[admin] Đăng nhập', ' Client IP:::1', '', 0, 1797691279),
+(197, 'vi', 'shops', 'log_del_catalog', 'id 5', '', 1, 1797691804),
+(198, 'vi', 'webtools', 'Dọn dẹp hệ thống', 'clearcache', '', 1, 1797692906),
+(199, 'vi', 'webtools', 'Dọn dẹp hệ thống', 'clearcache', '', 1, 1797694042);
 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_notification`
+-- Cấu trúc bảng cho bảng `nv4_notification`
 --
 
 CREATE TABLE `nv4_notification` (
@@ -1710,7 +1715,7 @@ CREATE TABLE `nv4_notification` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_notification`
+-- Đang đổ dữ liệu cho bảng `nv4_notification`
 --
 
 INSERT INTO `nv4_notification` (`id`, `admin_view_allowed`, `logic_mode`, `send_to`, `send_from`, `area`, `language`, `module`, `obid`, `type`, `content`, `add_time`, `view`) VALUES
@@ -1721,7 +1726,7 @@ INSERT INTO `nv4_notification` (`id`, `admin_view_allowed`, `logic_mode`, `send_
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_plugin`
+-- Cấu trúc bảng cho bảng `nv4_plugin`
 --
 
 CREATE TABLE `nv4_plugin` (
@@ -1732,7 +1737,7 @@ CREATE TABLE `nv4_plugin` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_plugin`
+-- Đang đổ dữ liệu cho bảng `nv4_plugin`
 --
 
 INSERT INTO `nv4_plugin` (`pid`, `plugin_file`, `plugin_area`, `weight`) VALUES
@@ -1742,7 +1747,7 @@ INSERT INTO `nv4_plugin` (`pid`, `plugin_file`, `plugin_area`, `weight`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_sessions`
+-- Cấu trúc bảng cho bảng `nv4_sessions`
 --
 
 CREATE TABLE `nv4_sessions` (
@@ -1753,7 +1758,7 @@ CREATE TABLE `nv4_sessions` (
 ) ENGINE=MEMORY DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_sessions`
+-- Đang đổ dữ liệu cho bảng `nv4_sessions`
 --
 
 INSERT INTO `nv4_sessions` (`session_id`, `userid`, `username`, `onl_time`) VALUES
@@ -1818,12 +1823,14 @@ INSERT INTO `nv4_sessions` (`session_id`, `userid`, `username`, `onl_time`) VALU
 ('r7g9htpokg7kqojq93e3iu9qop', 0, 'guest', 1796874038),
 ('qlv1ovbbcs91bvfst0j3kr128h', 0, 'guest', 1796874627),
 ('mni7iioda13gll938tss125qbl', 0, 'guest', 1796874640),
-('opivmb1r2ctu5kelmnucf5749b', 0, 'guest', 1796875554);
+('opivmb1r2ctu5kelmnucf5749b', 0, 'guest', 1796875554),
+('e59g6ejaloc4o30a9tri621j03', 1, 'admin', 1797691247),
+('iil5oh70lioonftcoto2uovjob', 1, 'admin', 1797694223);
 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_setup_extensions`
+-- Cấu trúc bảng cho bảng `nv4_setup_extensions`
 --
 
 CREATE TABLE `nv4_setup_extensions` (
@@ -1841,7 +1848,7 @@ CREATE TABLE `nv4_setup_extensions` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_setup_extensions`
+-- Đang đổ dữ liệu cho bảng `nv4_setup_extensions`
 --
 
 INSERT INTO `nv4_setup_extensions` (`id`, `type`, `title`, `is_sys`, `is_virtual`, `basename`, `table_prefix`, `version`, `addtime`, `author`, `note`) VALUES
@@ -1871,7 +1878,7 @@ INSERT INTO `nv4_setup_extensions` (`id`, `type`, `title`, `is_sys`, `is_virtual
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_setup_language`
+-- Cấu trúc bảng cho bảng `nv4_setup_language`
 --
 
 CREATE TABLE `nv4_setup_language` (
@@ -1881,7 +1888,7 @@ CREATE TABLE `nv4_setup_language` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_setup_language`
+-- Đang đổ dữ liệu cho bảng `nv4_setup_language`
 --
 
 INSERT INTO `nv4_setup_language` (`lang`, `setup`, `weight`) VALUES
@@ -1890,7 +1897,7 @@ INSERT INTO `nv4_setup_language` (`lang`, `setup`, `weight`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_block`
+-- Cấu trúc bảng cho bảng `nv4_shops_block`
 --
 
 CREATE TABLE `nv4_shops_block` (
@@ -1900,7 +1907,7 @@ CREATE TABLE `nv4_shops_block` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_block`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_block`
 --
 
 INSERT INTO `nv4_shops_block` (`bid`, `id`, `weight`) VALUES
@@ -1915,7 +1922,7 @@ INSERT INTO `nv4_shops_block` (`bid`, `id`, `weight`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_block_cat`
+-- Cấu trúc bảng cho bảng `nv4_shops_block_cat`
 --
 
 CREATE TABLE `nv4_shops_block_cat` (
@@ -1935,7 +1942,7 @@ CREATE TABLE `nv4_shops_block_cat` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_block_cat`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_block_cat`
 --
 
 INSERT INTO `nv4_shops_block_cat` (`bid`, `adddefault`, `image`, `weight`, `add_time`, `edit_time`, `vi_title`, `vi_alias`, `vi_description`, `vi_bodytext`, `vi_keywords`, `vi_tag_title`, `vi_tag_description`) VALUES
@@ -1945,7 +1952,7 @@ INSERT INTO `nv4_shops_block_cat` (`bid`, `adddefault`, `image`, `weight`, `add_
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_carrier`
+-- Cấu trúc bảng cho bảng `nv4_shops_carrier`
 --
 
 CREATE TABLE `nv4_shops_carrier` (
@@ -1962,7 +1969,7 @@ CREATE TABLE `nv4_shops_carrier` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_carrier_config`
+-- Cấu trúc bảng cho bảng `nv4_shops_carrier_config`
 --
 
 CREATE TABLE `nv4_shops_carrier_config` (
@@ -1976,7 +1983,7 @@ CREATE TABLE `nv4_shops_carrier_config` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_carrier_config_items`
+-- Cấu trúc bảng cho bảng `nv4_shops_carrier_config_items`
 --
 
 CREATE TABLE `nv4_shops_carrier_config_items` (
@@ -1991,7 +1998,7 @@ CREATE TABLE `nv4_shops_carrier_config_items` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_carrier_config_location`
+-- Cấu trúc bảng cho bảng `nv4_shops_carrier_config_location`
 --
 
 CREATE TABLE `nv4_shops_carrier_config_location` (
@@ -2003,7 +2010,7 @@ CREATE TABLE `nv4_shops_carrier_config_location` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_carrier_config_weight`
+-- Cấu trúc bảng cho bảng `nv4_shops_carrier_config_weight`
 --
 
 CREATE TABLE `nv4_shops_carrier_config_weight` (
@@ -2017,7 +2024,7 @@ CREATE TABLE `nv4_shops_carrier_config_weight` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_catalogs`
+-- Cấu trúc bảng cho bảng `nv4_shops_catalogs`
 --
 
 CREATE TABLE `nv4_shops_catalogs` (
@@ -2054,19 +2061,18 @@ CREATE TABLE `nv4_shops_catalogs` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_catalogs`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_catalogs`
 --
 
 INSERT INTO `nv4_shops_catalogs` (`catid`, `parentid`, `image`, `weight`, `sort`, `lev`, `viewcat`, `numsubcat`, `subcatid`, `inhome`, `numlinks`, `newday`, `typeprice`, `form`, `group_price`, `viewdescriptionhtml`, `admins`, `add_time`, `edit_time`, `groups_view`, `cat_allow_point`, `cat_number_point`, `cat_number_product`, `vi_title`, `vi_title_custom`, `vi_alias`, `vi_description`, `vi_descriptionhtml`, `vi_keywords`, `vi_tag_description`) VALUES
-(2, 0, '', 1, 1, 0, 'viewlist', 0, '', 1, 4, 7, 1, '', '', 0, '', 1432362728, 1432362803, '6', 0, 0, 0, 'Laptop Văn phòng', 'Laptop Văn phòng', 'laptop-van-phong', '', '', 'laptop, văn phòng, laptop van phong', NULL),
-(3, 0, '', 2, 6, 0, 'viewlist', 0, '', 1, 4, 7, 1, '', '', 0, '', 1432362789, 1432362789, '6', 0, 0, 0, 'MacBook Chính Hãng', 'MacBook Chính Hãng', 'macbook-chinh-hang', '', '', 'macbook, apple, macbook chinh hang', NULL),
-(4, 0, '', 3, 11, 0, 'viewlist', 0, '', 1, 4, 7, 1, '', '', 0, '', 1432362835, 1432364806, '6', 0, 0, 0, 'Linh kiện - Phụ kiện', 'Linh kiện - Phụ kiện', 'linh-kien-phu-kien', '', '', 'linh kiện, phụ kiện, linh kien, phu kien', NULL),
-(5, 0, '', 4, 15, 0, 'viewlist', 0, '', 1, 4, 7, 1, '', '', 0, '', 1432362887, 1432362887, '6', 0, 0, 0, 'Phụ kiện', 'Phụ kiện', 'Phu-kien', '', '', 'Phụ kiện, Phu kien, kiện, kien, phu kien', NULL);
+(2, 0, '', 1, 1, 0, 'viewgrid', 0, '', 1, 4, 7, 1, '', '', 0, '', 1432362728, 1432362803, '6', 0, 0, 0, 'Laptop Văn phòng', 'Laptop Văn phòng', 'laptop-van-phong', '', '', 'laptop, văn phòng, laptop van phong', NULL),
+(3, 0, '', 2, 2, 0, 'viewgrid', 0, '', 1, 4, 7, 1, '', '', 0, '', 1432362789, 1432362789, '6', 0, 0, 0, 'MacBook Chính Hãng', 'MacBook Chính Hãng', 'macbook-chinh-hang', '', '', 'macbook, apple, macbook chinh hang', NULL),
+(4, 0, '', 3, 3, 0, 'viewgrid', 0, '', 1, 4, 7, 1, '', '', 0, '', 1432362835, 1432364806, '6', 0, 0, 0, 'Linh kiện - Phụ kiện', 'Linh kiện - Phụ kiện', 'linh-kien-phu-kien', '', '', 'linh kiện, phụ kiện, linh kien, phu kien', NULL);
 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_coupons`
+-- Cấu trúc bảng cho bảng `nv4_shops_coupons`
 --
 
 CREATE TABLE `nv4_shops_coupons` (
@@ -2087,7 +2093,7 @@ CREATE TABLE `nv4_shops_coupons` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_coupons_history`
+-- Cấu trúc bảng cho bảng `nv4_shops_coupons_history`
 --
 
 CREATE TABLE `nv4_shops_coupons_history` (
@@ -2101,7 +2107,7 @@ CREATE TABLE `nv4_shops_coupons_history` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_coupons_product`
+-- Cấu trúc bảng cho bảng `nv4_shops_coupons_product`
 --
 
 CREATE TABLE `nv4_shops_coupons_product` (
@@ -2112,7 +2118,7 @@ CREATE TABLE `nv4_shops_coupons_product` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_discounts`
+-- Cấu trúc bảng cho bảng `nv4_shops_discounts`
 --
 
 CREATE TABLE `nv4_shops_discounts` (
@@ -2130,7 +2136,7 @@ CREATE TABLE `nv4_shops_discounts` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_field`
+-- Cấu trúc bảng cho bảng `nv4_shops_field`
 --
 
 CREATE TABLE `nv4_shops_field` (
@@ -2155,7 +2161,7 @@ CREATE TABLE `nv4_shops_field` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_field_value_vi`
+-- Cấu trúc bảng cho bảng `nv4_shops_field_value_vi`
 --
 
 CREATE TABLE `nv4_shops_field_value_vi` (
@@ -2168,7 +2174,7 @@ CREATE TABLE `nv4_shops_field_value_vi` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_files`
+-- Cấu trúc bảng cho bảng `nv4_shops_files`
 --
 
 CREATE TABLE `nv4_shops_files` (
@@ -2186,7 +2192,7 @@ CREATE TABLE `nv4_shops_files` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_files_rows`
+-- Cấu trúc bảng cho bảng `nv4_shops_files_rows`
 --
 
 CREATE TABLE `nv4_shops_files_rows` (
@@ -2198,7 +2204,7 @@ CREATE TABLE `nv4_shops_files_rows` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_group`
+-- Cấu trúc bảng cho bảng `nv4_shops_group`
 --
 
 CREATE TABLE `nv4_shops_group` (
@@ -2225,7 +2231,7 @@ CREATE TABLE `nv4_shops_group` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_group`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_group`
 --
 
 INSERT INTO `nv4_shops_group` (`groupid`, `parentid`, `image`, `weight`, `sort`, `lev`, `viewgroup`, `numsubgroup`, `subgroupid`, `inhome`, `indetail`, `add_time`, `edit_time`, `numpro`, `in_order`, `is_require`, `vi_title`, `vi_alias`, `vi_description`, `vi_keywords`) VALUES
@@ -2289,7 +2295,7 @@ INSERT INTO `nv4_shops_group` (`groupid`, `parentid`, `image`, `weight`, `sort`,
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_group_cateid`
+-- Cấu trúc bảng cho bảng `nv4_shops_group_cateid`
 --
 
 CREATE TABLE `nv4_shops_group_cateid` (
@@ -2298,7 +2304,7 @@ CREATE TABLE `nv4_shops_group_cateid` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_group_cateid`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_group_cateid`
 --
 
 INSERT INTO `nv4_shops_group_cateid` (`groupid`, `cateid`) VALUES
@@ -2326,7 +2332,7 @@ INSERT INTO `nv4_shops_group_cateid` (`groupid`, `cateid`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_group_items`
+-- Cấu trúc bảng cho bảng `nv4_shops_group_items`
 --
 
 CREATE TABLE `nv4_shops_group_items` (
@@ -2335,7 +2341,7 @@ CREATE TABLE `nv4_shops_group_items` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_group_items`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_group_items`
 --
 
 INSERT INTO `nv4_shops_group_items` (`pro_id`, `group_id`) VALUES
@@ -2350,7 +2356,7 @@ INSERT INTO `nv4_shops_group_items` (`pro_id`, `group_id`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_group_quantity`
+-- Cấu trúc bảng cho bảng `nv4_shops_group_quantity`
 --
 
 CREATE TABLE `nv4_shops_group_quantity` (
@@ -2360,7 +2366,7 @@ CREATE TABLE `nv4_shops_group_quantity` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_group_quantity`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_group_quantity`
 --
 
 INSERT INTO `nv4_shops_group_quantity` (`pro_id`, `listgroup`, `quantity`) VALUES
@@ -2369,7 +2375,7 @@ INSERT INTO `nv4_shops_group_quantity` (`pro_id`, `listgroup`, `quantity`) VALUE
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_location`
+-- Cấu trúc bảng cho bảng `nv4_shops_location`
 --
 
 CREATE TABLE `nv4_shops_location` (
@@ -2386,7 +2392,7 @@ CREATE TABLE `nv4_shops_location` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_money_vi`
+-- Cấu trúc bảng cho bảng `nv4_shops_money_vi`
 --
 
 CREATE TABLE `nv4_shops_money_vi` (
@@ -2400,7 +2406,7 @@ CREATE TABLE `nv4_shops_money_vi` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_money_vi`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_money_vi`
 --
 
 INSERT INTO `nv4_shops_money_vi` (`id`, `code`, `currency`, `symbol`, `exchange`, `round`, `number_format`) VALUES
@@ -2410,7 +2416,7 @@ INSERT INTO `nv4_shops_money_vi` (`id`, `code`, `currency`, `symbol`, `exchange`
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_orders`
+-- Cấu trúc bảng cho bảng `nv4_shops_orders`
 --
 
 CREATE TABLE `nv4_shops_orders` (
@@ -2438,7 +2444,7 @@ CREATE TABLE `nv4_shops_orders` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_orders`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_orders`
 --
 
 INSERT INTO `nv4_shops_orders` (`order_id`, `order_code`, `lang`, `order_name`, `order_email`, `order_phone`, `order_address`, `order_note`, `user_id`, `admin_id`, `shop_id`, `who_is`, `unit_total`, `order_total`, `order_time`, `edit_time`, `postip`, `order_view`, `transaction_status`, `transaction_id`, `transaction_count`) VALUES
@@ -2448,7 +2454,7 @@ INSERT INTO `nv4_shops_orders` (`order_id`, `order_code`, `lang`, `order_name`, 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_orders_id`
+-- Cấu trúc bảng cho bảng `nv4_shops_orders_id`
 --
 
 CREATE TABLE `nv4_shops_orders_id` (
@@ -2462,7 +2468,7 @@ CREATE TABLE `nv4_shops_orders_id` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_orders_id`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_orders_id`
 --
 
 INSERT INTO `nv4_shops_orders_id` (`id`, `order_id`, `listgroupid`, `proid`, `num`, `price`, `discount_id`) VALUES
@@ -2472,7 +2478,7 @@ INSERT INTO `nv4_shops_orders_id` (`id`, `order_id`, `listgroupid`, `proid`, `nu
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_orders_id_group`
+-- Cấu trúc bảng cho bảng `nv4_shops_orders_id_group`
 --
 
 CREATE TABLE `nv4_shops_orders_id_group` (
@@ -2483,7 +2489,7 @@ CREATE TABLE `nv4_shops_orders_id_group` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_orders_shipping`
+-- Cấu trúc bảng cho bảng `nv4_shops_orders_shipping`
 --
 
 CREATE TABLE `nv4_shops_orders_shipping` (
@@ -2506,7 +2512,7 @@ CREATE TABLE `nv4_shops_orders_shipping` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_point`
+-- Cấu trúc bảng cho bảng `nv4_shops_point`
 --
 
 CREATE TABLE `nv4_shops_point` (
@@ -2517,7 +2523,7 @@ CREATE TABLE `nv4_shops_point` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_point_history`
+-- Cấu trúc bảng cho bảng `nv4_shops_point_history`
 --
 
 CREATE TABLE `nv4_shops_point_history` (
@@ -2531,7 +2537,7 @@ CREATE TABLE `nv4_shops_point_history` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_point_queue`
+-- Cấu trúc bảng cho bảng `nv4_shops_point_queue`
 --
 
 CREATE TABLE `nv4_shops_point_queue` (
@@ -2543,7 +2549,7 @@ CREATE TABLE `nv4_shops_point_queue` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_review`
+-- Cấu trúc bảng cho bảng `nv4_shops_review`
 --
 
 CREATE TABLE `nv4_shops_review` (
@@ -2561,7 +2567,7 @@ CREATE TABLE `nv4_shops_review` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_rows`
+-- Cấu trúc bảng cho bảng `nv4_shops_rows`
 --
 
 CREATE TABLE `nv4_shops_rows` (
@@ -2615,7 +2621,7 @@ CREATE TABLE `nv4_shops_rows` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_rows`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_rows`
 --
 
 INSERT INTO `nv4_shops_rows` (`id`, `listcatid`, `user_id`, `addtime`, `edittime`, `status`, `publtime`, `exptime`, `archive`, `product_code`, `product_number`, `product_price`, `price_config`, `saleprice`, `money_unit`, `product_unit`, `product_weight`, `weight_unit`, `discount_id`, `homeimgfile`, `homeimgthumb`, `homeimgalt`, `otherimage`, `imgposition`, `copyright`, `gift_from`, `gift_to`, `inhome`, `allowed_comm`, `allowed_rating`, `ratingdetail`, `allowed_send`, `allowed_print`, `allowed_save`, `hitstotal`, `hitscm`, `hitslm`, `num_sell`, `showprice`, `vi_title`, `vi_alias`, `vi_hometext`, `vi_bodytext`, `vi_gift_content`, `vi_address`, `vi_tag_title`, `vi_tag_description`) VALUES
@@ -2647,12 +2653,32 @@ INSERT INTO `nv4_shops_rows` (`id`, `listcatid`, `user_id`, `addtime`, `edittime
 (26, 2, 1, 1795924800, 1795924800, 1, 1795924800, 0, 2, 'LT026', 7, 31990000, '', 0, 'VND', 1, 1800, 'g', 0, 'laptops/asus-vivobook-pro-15-oled.jpg', 2, 'ASUS Vivobook Pro 15 OLED (i7-13700H / 16GB / 1TB / RTX 4050)', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 11, 0, 0, 6, 1, 'ASUS Vivobook Pro 15 OLED (i7-13700H / 16GB / 1TB / RTX 4050)', 'asus-vivobook-pro-15-oled', 'Màn hình OLED chuẩn màu, card rời RTX 4050, hợp thiết kế đồ hoạ và dựng video.', '<p><strong>Thông số kỹ thuật</strong></p><ul><li>CPU: Intel Core i7-13700H</li><li>RAM: 16GB</li><li>Ổ cứng: SSD 1TB</li><li>Card đồ hoạ: NVIDIA RTX 4050</li><li>Màn hình: 15.6 inch, OLED 2.8K</li><li>Trọng lượng: 1.8 kg</li><li>Pin: khoảng 7 giờ (ước tính)</li></ul><p>Phù hợp: Đồ hoạ, Lập trình, Gaming</p>', '', '', '', ''),
 (27, 3, 1, 1795921200, 1795921200, 1, 1795921200, 0, 2, 'LT027', 14, 36990000, '', 0, 'VND', 1, 1510, 'g', 0, 'laptops/macbook-air-15-inch-m3.jpg', 2, 'MacBook Air 15 inch M3 (M3 / 16GB / 512GB SSD)', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 21, 0, 0, 0, 1, 'MacBook Air 15 inch M3 (M3 / 16GB / 512GB SSD)', 'macbook-air-15-inch-m3', 'Màn hình lớn 15 inch, RAM 16GB, mỏng nhẹ mà vẫn đủ mạnh cho làm việc sáng tạo.', '<p><strong>Thông số kỹ thuật</strong></p><ul><li>CPU: Apple M3</li><li>RAM: 16GB</li><li>Ổ cứng: SSD 512GB</li><li>Card đồ hoạ: Apple M3 GPU 10 nhân</li><li>Màn hình: 15.3 inch, Liquid Retina</li><li>Trọng lượng: 1.51 kg</li><li>Pin: khoảng 18 giờ (ước tính)</li></ul><p>Phù hợp: Mỏng nhẹ, Văn phòng, Lập trình, Đồ hoạ</p>', '', '', '', ''),
 (28, 2, 1, 1795917600, 1795917600, 1, 1795917600, 0, 2, 'LT028', 21, 42990000, '', 0, 'VND', 1, 2350, 'g', 0, 'laptops/hp-omen-16.jpg', 2, 'HP OMEN 16 (i7-13700HX / 16GB / 1TB / RTX 4070)', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 31, 0, 0, 3, 1, 'HP OMEN 16 (i7-13700HX / 16GB / 1TB / RTX 4070)', 'hp-omen-16', 'Gaming cao cấp, card RTX 4070, màn hình QHD 165Hz, tản nhiệt mạnh.', '<p><strong>Thông số kỹ thuật</strong></p><ul><li>CPU: Intel Core i7-13700HX</li><li>RAM: 16GB</li><li>Ổ cứng: SSD 1TB</li><li>Card đồ hoạ: NVIDIA RTX 4070</li><li>Màn hình: 16.1 inch, QHD 165Hz</li><li>Trọng lượng: 2.35 kg</li><li>Pin: khoảng 5 giờ (ước tính)</li></ul><p>Phù hợp: Gaming, Đồ hoạ</p>', '', '', '', ''),
-(29, 2, 1, 1795914000, 1795914000, 1, 1795914000, 0, 2, 'LT029', 15, 27990000, '', 0, 'VND', 1, 2650, 'g', 0, 'laptops/dell-g15-5530.jpg', 2, 'Dell G15 5530 (i7-13650HX / 16GB / 512GB / RTX 4050)', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 45, 0, 0, 11, 1, 'Dell G15 5530 (i7-13650HX / 16GB / 512GB / RTX 4050)', 'dell-g15-5530', 'Gaming mạnh mẽ giá hợp lý, chip HX hiệu năng cao, tản nhiệt Alienware.', '<p><strong>Thông số kỹ thuật</strong></p><ul><li>CPU: Intel Core i7-13650HX</li><li>RAM: 16GB</li><li>Ổ cứng: SSD 512GB</li><li>Card đồ hoạ: NVIDIA RTX 4050</li><li>Màn hình: 15.6 inch, FHD 120Hz</li><li>Trọng lượng: 2.65 kg</li><li>Pin: khoảng 5 giờ (ước tính)</li></ul><p>Phù hợp: Gaming</p>', '', '', '', '');
+(29, 2, 1, 1795914000, 1795914000, 1, 1795914000, 0, 2, 'LT029', 15, 27990000, '', 0, 'VND', 1, 2650, 'g', 0, 'laptops/dell-g15-5530.jpg', 2, 'Dell G15 5530 (i7-13650HX / 16GB / 512GB / RTX 4050)', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 45, 0, 0, 11, 1, 'Dell G15 5530 (i7-13650HX / 16GB / 512GB / RTX 4050)', 'dell-g15-5530', 'Gaming mạnh mẽ giá hợp lý, chip HX hiệu năng cao, tản nhiệt Alienware.', '<p><strong>Thông số kỹ thuật</strong></p><ul><li>CPU: Intel Core i7-13650HX</li><li>RAM: 16GB</li><li>Ổ cứng: SSD 512GB</li><li>Card đồ hoạ: NVIDIA RTX 4050</li><li>Màn hình: 15.6 inch, FHD 120Hz</li><li>Trọng lượng: 2.65 kg</li><li>Pin: khoảng 5 giờ (ước tính)</li></ul><p>Phù hợp: Gaming</p>', '', '', '', ''),
+(30, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'LK001', 40, 650000, '', 0, 'VND', 1, 15, 'g', 0, 'linhkien/ram-laptop-kingston-fury-impact-8gb-ddr4-3200mhz.jpg', 2, 'RAM laptop Kingston Fury Impact 8GB DDR4 3200MHz', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 20, 0, 0, 3, 1, 'RAM laptop Kingston Fury Impact 8GB DDR4 3200MHz', 'ram-laptop-kingston-fury-impact-8gb-ddr4-3200mhz', 'RAM SODIMM DDR4 cho laptop, tăng tốc đa nhiệm, dễ nâng cấp.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Dung lượng: 8GB</li><li>Chuẩn: DDR4 SO-DIMM</li><li>Tốc độ: 3200MHz</li><li>Bảo hành: 36 tháng</li></ul>', '', '', '', ''),
+(31, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'LK002', 35, 1150000, '', 0, 'VND', 1, 15, 'g', 0, 'linhkien/ram-laptop-kingston-fury-impact-16gb-ddr4-3200mhz.jpg', 2, 'RAM laptop Kingston Fury Impact 16GB DDR4 3200MHz', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 23, 0, 0, 4, 1, 'RAM laptop Kingston Fury Impact 16GB DDR4 3200MHz', 'ram-laptop-kingston-fury-impact-16gb-ddr4-3200mhz', 'RAM 16GB DDR4 cho laptop văn phòng, lập trình, đồ hoạ nhẹ.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Dung lượng: 16GB</li><li>Chuẩn: DDR4 SO-DIMM</li><li>Tốc độ: 3200MHz</li><li>Bảo hành: 36 tháng</li></ul>', '', '', '', ''),
+(32, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'LK003', 30, 1450000, '', 0, 'VND', 1, 15, 'g', 0, 'linhkien/ram-laptop-crucial-16gb-ddr5-4800mhz.jpg', 2, 'RAM laptop Crucial 16GB DDR5 4800MHz', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 26, 0, 0, 5, 1, 'RAM laptop Crucial 16GB DDR5 4800MHz', 'ram-laptop-crucial-16gb-ddr5-4800mhz', 'RAM DDR5 cho laptop đời mới, băng thông cao.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Dung lượng: 16GB</li><li>Chuẩn: DDR5 SO-DIMM</li><li>Tốc độ: 4800MHz</li><li>Bảo hành: 36 tháng</li></ul>', '', '', '', ''),
+(33, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'LK004', 15, 2990000, '', 0, 'VND', 1, 30, 'g', 0, 'linhkien/ram-laptop-corsair-vengeance-32gb-2x16gb-ddr5-5200mhz.jpg', 2, 'RAM laptop Corsair Vengeance 32GB (2x16GB) DDR5 5200MHz', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 29, 0, 0, 6, 1, 'RAM laptop Corsair Vengeance 32GB (2x16GB) DDR5 5200MHz', 'ram-laptop-corsair-vengeance-32gb-2x16gb-ddr5-5200mhz', 'Bộ RAM 32GB chạy kênh đôi cho laptop gaming và dựng phim.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Dung lượng: 32GB (2 thanh 16GB)</li><li>Chuẩn: DDR5 SO-DIMM</li><li>Tốc độ: 5200MHz</li><li>Bảo hành: 36 tháng</li></ul>', '', '', '', ''),
+(34, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'LK005', 40, 1090000, '', 0, 'VND', 1, 9, 'g', 0, 'linhkien/ssd-samsung-980-500gb-nvme-m-2-pcie-3-0.jpg', 2, 'SSD Samsung 980 500GB NVMe M.2 PCIe 3.0', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 32, 0, 0, 7, 1, 'SSD Samsung 980 500GB NVMe M.2 PCIe 3.0', 'ssd-samsung-980-500gb-nvme-m-2-pcie-3-0', 'SSD NVMe tốc độ cao, nâng cấp laptop khởi động và mở ứng dụng nhanh hơn.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Dung lượng: 500GB</li><li>Chuẩn: M.2 2280 NVMe PCIe 3.0</li><li>Tốc độ đọc: khoảng 3.100 MB/s</li><li>Bảo hành: 60 tháng</li></ul>', '', '', '', ''),
+(35, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'LK006', 40, 1790000, '', 0, 'VND', 1, 9, 'g', 0, 'linhkien/ssd-kingston-nv2-1tb-nvme-m-2-pcie-4-0.jpg', 2, 'SSD Kingston NV2 1TB NVMe M.2 PCIe 4.0', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 35, 0, 0, 8, 1, 'SSD Kingston NV2 1TB NVMe M.2 PCIe 4.0', 'ssd-kingston-nv2-1tb-nvme-m-2-pcie-4-0', 'SSD 1TB PCIe 4.0 giá tốt, phù hợp học tập và làm việc.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Dung lượng: 1TB</li><li>Chuẩn: M.2 2280 NVMe PCIe 4.0</li><li>Tốc độ đọc: khoảng 3.500 MB/s</li><li>Bảo hành: 36 tháng</li></ul>', '', '', '', ''),
+(36, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'LK007', 25, 2290000, '', 0, 'VND', 1, 9, 'g', 0, 'linhkien/ssd-wd-black-sn770-1tb-nvme-m-2-pcie-4-0.jpg', 2, 'SSD WD Black SN770 1TB NVMe M.2 PCIe 4.0', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 38, 0, 0, 9, 1, 'SSD WD Black SN770 1TB NVMe M.2 PCIe 4.0', 'ssd-wd-black-sn770-1tb-nvme-m-2-pcie-4-0', 'SSD hiệu năng cao cho laptop gaming, load game nhanh.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Dung lượng: 1TB</li><li>Chuẩn: M.2 2280 NVMe PCIe 4.0</li><li>Tốc độ đọc: khoảng 5.150 MB/s</li><li>Bảo hành: 60 tháng</li></ul>', '', '', '', ''),
+(37, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'LK008', 10, 4990000, '', 0, 'VND', 1, 9, 'g', 0, 'linhkien/ssd-samsung-990-pro-2tb-nvme-m-2-pcie-4-0.jpg', 2, 'SSD Samsung 990 Pro 2TB NVMe M.2 PCIe 4.0', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 41, 0, 0, 3, 1, 'SSD Samsung 990 Pro 2TB NVMe M.2 PCIe 4.0', 'ssd-samsung-990-pro-2tb-nvme-m-2-pcie-4-0', 'SSD cao cấp dung lượng lớn cho dân đồ hoạ và dựng video.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Dung lượng: 2TB</li><li>Chuẩn: M.2 2280 NVMe PCIe 4.0</li><li>Tốc độ đọc: khoảng 7.450 MB/s</li><li>Bảo hành: 60 tháng</li></ul>', '', '', '', ''),
+(38, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'LK009', 30, 1890000, '', 0, 'VND', 1, 230, 'g', 0, 'linhkien/o-cung-di-dong-wd-my-passport-2tb-usb-3-0.jpg', 2, 'Ổ cứng di động WD My Passport 2TB USB 3.0', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 44, 0, 0, 4, 1, 'Ổ cứng di động WD My Passport 2TB USB 3.0', 'o-cung-di-dong-wd-my-passport-2tb-usb-3-0', 'Ổ cứng di động nhỏ gọn để sao lưu dữ liệu, có phần mềm mã hoá.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Dung lượng: 2TB</li><li>Kết nối: USB 3.0</li><li>Kích thước: 2.5 inch</li><li>Bảo hành: 36 tháng</li></ul>', '', '', '', ''),
+(39, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'LK010', 50, 390000, '', 0, 'VND', 1, 300, 'g', 0, 'linhkien/sac-laptop-dell-65w-dau-kim-nho.jpg', 2, 'Sạc laptop Dell 65W đầu kim nhỏ', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 47, 0, 0, 5, 1, 'Sạc laptop Dell 65W đầu kim nhỏ', 'sac-laptop-dell-65w-dau-kim-nho', 'Adapter sạc thay thế cho nhiều dòng laptop Dell Inspiron, Vostro, Latitude.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Công suất: 65W</li><li>Đầu cắm: Kim nhỏ 4.5mm</li><li>Điện áp: 19.5V - 3.34A</li><li>Bảo hành: 12 tháng</li></ul>', '', '', '', ''),
+(40, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'LK011', 50, 350000, '', 0, 'VND', 1, 280, 'g', 0, 'linhkien/sac-laptop-asus-65w-dau-4-0mm.jpg', 2, 'Sạc laptop ASUS 65W đầu 4.0mm', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 50, 0, 0, 6, 1, 'Sạc laptop ASUS 65W đầu 4.0mm', 'sac-laptop-asus-65w-dau-4-0mm', 'Adapter sạc thay thế cho laptop ASUS Vivobook, Zenbook.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Công suất: 65W</li><li>Đầu cắm: 4.0 x 1.35 mm</li><li>Điện áp: 19V - 3.42A</li><li>Bảo hành: 12 tháng</li></ul>', '', '', '', ''),
+(41, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'LK012', 60, 120000, '', 0, 'VND', 1, 10, 'g', 0, 'linhkien/keo-tan-nhiet-arctic-mx-4-4g.jpg', 2, 'Keo tản nhiệt Arctic MX-4 4g', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 53, 0, 0, 7, 1, 'Keo tản nhiệt Arctic MX-4 4g', 'keo-tan-nhiet-arctic-mx-4-4g', 'Keo tản nhiệt hiệu suất cao, dùng thay keo khi vệ sinh laptop, PC.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Khối lượng: 4g</li><li>Độ dẫn nhiệt: khoảng 8,5 W/mK</li><li>Màu: Xám</li></ul>', '', '', '', ''),
+(42, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'PK001', 60, 320000, '', 0, 'VND', 1, 91, 'g', 0, 'linhkien/chuot-khong-day-logitech-m331-silent-plus.jpg', 2, 'Chuột không dây Logitech M331 Silent Plus', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 56, 0, 0, 8, 1, 'Chuột không dây Logitech M331 Silent Plus', 'chuot-khong-day-logitech-m331-silent-plus', 'Chuột không dây click êm, pin dùng đến 24 tháng.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Kết nối: Không dây 2.4GHz (USB)</li><li>Độ phân giải: 1000 DPI</li><li>Đặc điểm: Click êm giảm 90% tiếng ồn</li><li>Bảo hành: 12 tháng</li></ul>', '', '', '', ''),
+(43, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'PK002', 45, 450000, '', 0, 'VND', 1, 85, 'g', 0, 'linhkien/chuot-gaming-logitech-g102-lightsync.jpg', 2, 'Chuột gaming Logitech G102 Lightsync', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 59, 0, 0, 9, 1, 'Chuột gaming Logitech G102 Lightsync', 'chuot-gaming-logitech-g102-lightsync', 'Chuột gaming có dây, LED RGB, cảm biến 8.000 DPI.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Kết nối: Có dây USB</li><li>Độ phân giải: tối đa 8.000 DPI</li><li>Đèn: RGB Lightsync</li><li>Bảo hành: 24 tháng</li></ul>', '', '', '', ''),
+(44, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'PK003', 20, 1990000, '', 0, 'VND', 1, 680, 'g', 0, 'linhkien/ban-phim-co-khong-day-keychron-k2-v2.jpg', 2, 'Bàn phím cơ không dây Keychron K2 V2', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 62, 0, 0, 3, 1, 'Bàn phím cơ không dây Keychron K2 V2', 'ban-phim-co-khong-day-keychron-k2-v2', 'Bàn phím cơ 75% kết nối Bluetooth và có dây, dùng được cả macOS và Windows.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Kết nối: Bluetooth 5.1 / USB-C</li><li>Bố cục: 84 phím (75%)</li><li>Switch: Gateron</li><li>Pin: khoảng 4.000 mAh</li></ul>', '', '', '', ''),
+(45, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'PK004', 30, 1190000, '', 0, 'VND', 1, 147, 'g', 0, 'linhkien/tai-nghe-bluetooth-sony-wh-ch520.jpg', 2, 'Tai nghe Bluetooth Sony WH-CH520', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 65, 0, 0, 4, 1, 'Tai nghe Bluetooth Sony WH-CH520', 'tai-nghe-bluetooth-sony-wh-ch520', 'Tai nghe chụp tai nhẹ, pin dài, có micro đàm thoại.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Kết nối: Bluetooth 5.2</li><li>Thời lượng pin: khoảng 50 giờ</li><li>Trọng lượng: 147g</li><li>Bảo hành: 12 tháng</li></ul>', '', '', '', ''),
+(46, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'PK005', 35, 790000, '', 0, 'VND', 1, 850, 'g', 0, 'linhkien/balo-laptop-targus-15-6-inch.jpg', 2, 'Balo laptop Targus 15.6 inch', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 68, 0, 0, 5, 1, 'Balo laptop Targus 15.6 inch', 'balo-laptop-targus-15-6-inch', 'Balo chống sốc, nhiều ngăn cho laptop đến 15.6 inch.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Kích thước laptop: tối đa 15.6 inch</li><li>Chất liệu: Vải chống nước</li><li>Trọng lượng: khoảng 850g</li></ul>', '', '', '', ''),
+(47, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'PK006', 25, 590000, '', 0, 'VND', 1, 900, 'g', 0, 'linhkien/de-tan-nhiet-laptop-cooler-master-notepal-x-slim.jpg', 2, 'Đế tản nhiệt laptop Cooler Master NotePal X-Slim', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 71, 0, 0, 6, 1, 'Đế tản nhiệt laptop Cooler Master NotePal X-Slim', 'de-tan-nhiet-laptop-cooler-master-notepal-x-slim', 'Đế tản nhiệt mỏng, quạt lớn giúp laptop mát hơn khi chơi game.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Kích thước laptop: đến 17 inch</li><li>Quạt: 200mm</li><li>Nguồn: USB</li></ul>', '', '', '', ''),
+(48, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'PK007', 40, 690000, '', 0, 'VND', 1, 70, 'g', 0, 'linhkien/hub-usb-c-ugreen-6-trong-1-hdmi-usb-3-0-sd.jpg', 2, 'Hub USB-C Ugreen 6 trong 1 (HDMI, USB 3.0, SD)', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 74, 0, 0, 7, 1, 'Hub USB-C Ugreen 6 trong 1 (HDMI, USB 3.0, SD)', 'hub-usb-c-ugreen-6-trong-1-hdmi-usb-3-0-sd', 'Hub mở rộng cổng cho laptop mỏng nhẹ: HDMI 4K, USB 3.0, khe thẻ SD.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Cổng: HDMI 4K, 2x USB 3.0, SD, TF, USB-C PD</li><li>Chất liệu: Nhôm</li><li>Bảo hành: 18 tháng</li></ul>', '', '', '', ''),
+(49, 4, 1, 1796400000, 1796400000, 1, 1796400000, 0, 2, 'PK008', 25, 1690000, '', 0, 'VND', 1, 162, 'g', 0, 'linhkien/webcam-logitech-c920-hd-pro-1080p.jpg', 2, 'Webcam Logitech C920 HD Pro 1080p', '', 0, 0, 0, 0, 1, 4, 1, '0', 1, 1, 1, 77, 0, 0, 8, 1, 'Webcam Logitech C920 HD Pro 1080p', 'webcam-logitech-c920-hd-pro-1080p', 'Webcam Full HD cho học online, họp trực tuyến và livestream.', '<p><strong>Thông tin sản phẩm</strong></p><ul><li>Độ phân giải: 1080p 30fps</li><li>Micro: 2 micro stereo</li><li>Kết nối: USB-A</li><li>Bảo hành: 24 tháng</li></ul>', '', '', '', '');
 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_shops`
+-- Cấu trúc bảng cho bảng `nv4_shops_shops`
 --
 
 CREATE TABLE `nv4_shops_shops` (
@@ -2668,7 +2694,7 @@ CREATE TABLE `nv4_shops_shops` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_shops_carrier`
+-- Cấu trúc bảng cho bảng `nv4_shops_shops_carrier`
 --
 
 CREATE TABLE `nv4_shops_shops_carrier` (
@@ -2680,7 +2706,7 @@ CREATE TABLE `nv4_shops_shops_carrier` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_tabs`
+-- Cấu trúc bảng cho bảng `nv4_shops_tabs`
 --
 
 CREATE TABLE `nv4_shops_tabs` (
@@ -2693,7 +2719,7 @@ CREATE TABLE `nv4_shops_tabs` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_tabs`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_tabs`
 --
 
 INSERT INTO `nv4_shops_tabs` (`id`, `icon`, `content`, `weight`, `active`, `vi_title`) VALUES
@@ -2704,7 +2730,7 @@ INSERT INTO `nv4_shops_tabs` (`id`, `icon`, `content`, `weight`, `active`, `vi_t
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_tags_id_vi`
+-- Cấu trúc bảng cho bảng `nv4_shops_tags_id_vi`
 --
 
 CREATE TABLE `nv4_shops_tags_id_vi` (
@@ -2714,7 +2740,7 @@ CREATE TABLE `nv4_shops_tags_id_vi` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_tags_id_vi`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_tags_id_vi`
 --
 
 INSERT INTO `nv4_shops_tags_id_vi` (`id`, `tid`, `keyword`) VALUES
@@ -2729,7 +2755,7 @@ INSERT INTO `nv4_shops_tags_id_vi` (`id`, `tid`, `keyword`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_tags_vi`
+-- Cấu trúc bảng cho bảng `nv4_shops_tags_vi`
 --
 
 CREATE TABLE `nv4_shops_tags_vi` (
@@ -2743,7 +2769,7 @@ CREATE TABLE `nv4_shops_tags_vi` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_tags_vi`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_tags_vi`
 --
 
 INSERT INTO `nv4_shops_tags_vi` (`tid`, `numpro`, `alias`, `image`, `description`, `bodytext`, `keywords`) VALUES
@@ -2758,7 +2784,7 @@ INSERT INTO `nv4_shops_tags_vi` (`tid`, `numpro`, `alias`, `image`, `description
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_template`
+-- Cấu trúc bảng cho bảng `nv4_shops_template`
 --
 
 CREATE TABLE `nv4_shops_template` (
@@ -2772,7 +2798,7 @@ CREATE TABLE `nv4_shops_template` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_transaction`
+-- Cấu trúc bảng cho bảng `nv4_shops_transaction`
 --
 
 CREATE TABLE `nv4_shops_transaction` (
@@ -2789,7 +2815,7 @@ CREATE TABLE `nv4_shops_transaction` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_transaction`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_transaction`
 --
 
 INSERT INTO `nv4_shops_transaction` (`transaction_id`, `transaction_time`, `transaction_status`, `order_id`, `userid`, `payment`, `payment_id`, `payment_time`, `payment_amount`, `payment_data`) VALUES
@@ -2800,7 +2826,7 @@ INSERT INTO `nv4_shops_transaction` (`transaction_id`, `transaction_time`, `tran
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_units`
+-- Cấu trúc bảng cho bảng `nv4_shops_units`
 --
 
 CREATE TABLE `nv4_shops_units` (
@@ -2810,7 +2836,7 @@ CREATE TABLE `nv4_shops_units` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_units`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_units`
 --
 
 INSERT INTO `nv4_shops_units` (`id`, `vi_title`, `vi_note`) VALUES
@@ -2820,7 +2846,7 @@ INSERT INTO `nv4_shops_units` (`id`, `vi_title`, `vi_note`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_warehouse`
+-- Cấu trúc bảng cho bảng `nv4_shops_warehouse`
 --
 
 CREATE TABLE `nv4_shops_warehouse` (
@@ -2832,7 +2858,7 @@ CREATE TABLE `nv4_shops_warehouse` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_warehouse`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_warehouse`
 --
 
 INSERT INTO `nv4_shops_warehouse` (`wid`, `title`, `note`, `user_id`, `addtime`) VALUES
@@ -2851,7 +2877,7 @@ INSERT INTO `nv4_shops_warehouse` (`wid`, `title`, `note`, `user_id`, `addtime`)
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_warehouse_logs`
+-- Cấu trúc bảng cho bảng `nv4_shops_warehouse_logs`
 --
 
 CREATE TABLE `nv4_shops_warehouse_logs` (
@@ -2864,7 +2890,7 @@ CREATE TABLE `nv4_shops_warehouse_logs` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_warehouse_logs`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_warehouse_logs`
 --
 
 INSERT INTO `nv4_shops_warehouse_logs` (`logid`, `wid`, `pro_id`, `quantity`, `price`, `money_unit`) VALUES
@@ -2883,7 +2909,7 @@ INSERT INTO `nv4_shops_warehouse_logs` (`logid`, `wid`, `pro_id`, `quantity`, `p
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_warehouse_logs_group`
+-- Cấu trúc bảng cho bảng `nv4_shops_warehouse_logs_group`
 --
 
 CREATE TABLE `nv4_shops_warehouse_logs_group` (
@@ -2896,7 +2922,7 @@ CREATE TABLE `nv4_shops_warehouse_logs_group` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_warehouse_logs_group`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_warehouse_logs_group`
 --
 
 INSERT INTO `nv4_shops_warehouse_logs_group` (`id`, `logid`, `listgroup`, `quantity`, `price`, `money_unit`) VALUES
@@ -2907,7 +2933,7 @@ INSERT INTO `nv4_shops_warehouse_logs_group` (`id`, `logid`, `listgroup`, `quant
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_weight_vi`
+-- Cấu trúc bảng cho bảng `nv4_shops_weight_vi`
 --
 
 CREATE TABLE `nv4_shops_weight_vi` (
@@ -2919,7 +2945,7 @@ CREATE TABLE `nv4_shops_weight_vi` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_shops_weight_vi`
+-- Đang đổ dữ liệu cho bảng `nv4_shops_weight_vi`
 --
 
 INSERT INTO `nv4_shops_weight_vi` (`id`, `code`, `title`, `exchange`, `round`) VALUES
@@ -2929,7 +2955,7 @@ INSERT INTO `nv4_shops_weight_vi` (`id`, `code`, `title`, `exchange`, `round`) V
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_shops_wishlist`
+-- Cấu trúc bảng cho bảng `nv4_shops_wishlist`
 --
 
 CREATE TABLE `nv4_shops_wishlist` (
@@ -2941,7 +2967,7 @@ CREATE TABLE `nv4_shops_wishlist` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_tuvan_specs`
+-- Cấu trúc bảng cho bảng `nv4_tuvan_specs`
 --
 
 CREATE TABLE `nv4_tuvan_specs` (
@@ -2962,7 +2988,7 @@ CREATE TABLE `nv4_tuvan_specs` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_tuvan_specs`
+-- Đang đổ dữ liệu cho bảng `nv4_tuvan_specs`
 --
 
 INSERT INTO `nv4_tuvan_specs` (`product_id`, `brand`, `cpu_name`, `cpu_score`, `ram_gb`, `ssd_gb`, `gpu_name`, `gpu_score`, `has_dgpu`, `screen_inch`, `screen_note`, `weight_kg`, `battery_hours`, `tags`) VALUES
@@ -2999,7 +3025,7 @@ INSERT INTO `nv4_tuvan_specs` (`product_id`, `brand`, `cpu_name`, `cpu_score`, `
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_upload_dir`
+-- Cấu trúc bảng cho bảng `nv4_upload_dir`
 --
 
 CREATE TABLE `nv4_upload_dir` (
@@ -3014,7 +3040,7 @@ CREATE TABLE `nv4_upload_dir` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_upload_dir`
+-- Đang đổ dữ liệu cho bảng `nv4_upload_dir`
 --
 
 INSERT INTO `nv4_upload_dir` (`did`, `dirname`, `time`, `total_size`, `thumb_type`, `thumb_width`, `thumb_height`, `thumb_quality`) VALUES
@@ -3044,7 +3070,7 @@ INSERT INTO `nv4_upload_dir` (`did`, `dirname`, `time`, `total_size`, `thumb_typ
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_upload_file`
+-- Cấu trúc bảng cho bảng `nv4_upload_file`
 --
 
 CREATE TABLE `nv4_upload_file` (
@@ -3064,7 +3090,7 @@ CREATE TABLE `nv4_upload_file` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_upload_file`
+-- Đang đổ dữ liệu cho bảng `nv4_upload_file`
 --
 
 INSERT INTO `nv4_upload_file` (`name`, `ext`, `type`, `filesize`, `src`, `srcwidth`, `srcheight`, `sizes`, `userid`, `mtime`, `did`, `title`, `alt`) VALUES
@@ -3098,7 +3124,7 @@ INSERT INTO `nv4_upload_file` (`name`, `ext`, `type`, `filesize`, `src`, `srcwid
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_users`
+-- Cấu trúc bảng cho bảng `nv4_users`
 --
 
 CREATE TABLE `nv4_users` (
@@ -3138,17 +3164,17 @@ CREATE TABLE `nv4_users` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_users`
+-- Đang đổ dữ liệu cho bảng `nv4_users`
 --
 
 INSERT INTO `nv4_users` (`userid`, `group_id`, `username`, `md5username`, `password`, `email`, `first_name`, `last_name`, `gender`, `photo`, `birthday`, `sig`, `regdate`, `question`, `answer`, `passlostkey`, `view_mail`, `remember`, `in_groups`, `active`, `active2step`, `secretkey`, `checknum`, `last_login`, `last_ip`, `last_agent`, `last_openid`, `last_update`, `idsite`, `safemode`, `safekey`, `email_verification_time`, `active_obj`) VALUES
-(1, 1, 'admin', '21232f297a57a5a743894a0e4a801fc3', '{CRYPT}$2y$10$DIXZeCpMisZVlomFyuAiwOC4Y04Rk8h4wP/1ZkFQg/VR4eRxAKPPe', 'anhemqk2018@gmail.com', 'admin', '', '', '', 0, '', 1795017406, 'Ai là GOAT ?', 'Ronaldo', '', 0, 1, '1,4', 1, 0, '', 'c3099c67c8ff1b3a1e3c2904f3e94d0c', 1796871473, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36', '', 0, 0, 0, '', -3, 'SYSTEM'),
+(1, 1, 'admin', '21232f297a57a5a743894a0e4a801fc3', '{CRYPT}$2y$10$DIXZeCpMisZVlomFyuAiwOC4Y04Rk8h4wP/1ZkFQg/VR4eRxAKPPe', 'anhemqk2018@gmail.com', 'admin', '', '', '', 0, '', 1795017406, 'Ai là GOAT ?', 'Ronaldo', '', 0, 1, '1,4', 1, 0, '', '00eb07f9b19a457fb9a07e7d669b9b67', 1797691243, '::1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36', '', 0, 0, 0, '', -3, 'SYSTEM'),
 (2, 4, 'Hocvo', '3c16e3c715290e07e644119e76f7ca1a', '{CRYPT}$2y$10$FntmWjRAIzTwcBcKV1iHF.TeESE77q7N0qj4FctsltXN9n.Yp6s2G', 'votahoc@gmail.com', 'Học', 'Võ Tá', 'M', '', 1119891600, '', 1796032338, 'Nhà có mấy con chó?', '2 con', '', 0, 0, '', 1, 0, '', '', 0, '', '', '', 0, 0, 0, '', -2, '1');
 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_users_backupcodes`
+-- Cấu trúc bảng cho bảng `nv4_users_backupcodes`
 --
 
 CREATE TABLE `nv4_users_backupcodes` (
@@ -3162,7 +3188,7 @@ CREATE TABLE `nv4_users_backupcodes` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_users_config`
+-- Cấu trúc bảng cho bảng `nv4_users_config`
 --
 
 CREATE TABLE `nv4_users_config` (
@@ -3172,7 +3198,7 @@ CREATE TABLE `nv4_users_config` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_users_config`
+-- Đang đổ dữ liệu cho bảng `nv4_users_config`
 --
 
 INSERT INTO `nv4_users_config` (`config`, `content`, `edit_time`) VALUES
@@ -3194,7 +3220,7 @@ INSERT INTO `nv4_users_config` (`config`, `content`, `edit_time`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_users_edit`
+-- Cấu trúc bảng cho bảng `nv4_users_edit`
 --
 
 CREATE TABLE `nv4_users_edit` (
@@ -3207,7 +3233,7 @@ CREATE TABLE `nv4_users_edit` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_users_field`
+-- Cấu trúc bảng cho bảng `nv4_users_field`
 --
 
 CREATE TABLE `nv4_users_field` (
@@ -3233,7 +3259,7 @@ CREATE TABLE `nv4_users_field` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_users_field`
+-- Đang đổ dữ liệu cho bảng `nv4_users_field`
 --
 
 INSERT INTO `nv4_users_field` (`fid`, `field`, `weight`, `field_type`, `field_choices`, `sql_choices`, `match_type`, `match_regex`, `func_callback`, `min_length`, `max_length`, `required`, `show_register`, `user_editable`, `show_profile`, `class`, `language`, `default_value`, `is_system`) VALUES
@@ -3248,7 +3274,7 @@ INSERT INTO `nv4_users_field` (`fid`, `field`, `weight`, `field_type`, `field_ch
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_users_groups`
+-- Cấu trúc bảng cho bảng `nv4_users_groups`
 --
 
 CREATE TABLE `nv4_users_groups` (
@@ -3272,7 +3298,7 @@ CREATE TABLE `nv4_users_groups` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_users_groups`
+-- Đang đổ dữ liệu cho bảng `nv4_users_groups`
 --
 
 INSERT INTO `nv4_users_groups` (`group_id`, `alias`, `email`, `group_type`, `group_color`, `group_avatar`, `require_2step_admin`, `require_2step_site`, `is_default`, `add_time`, `exp_time`, `weight`, `act`, `idsite`, `numbers`, `siteus`, `config`) VALUES
@@ -3290,7 +3316,7 @@ INSERT INTO `nv4_users_groups` (`group_id`, `alias`, `email`, `group_type`, `gro
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_users_groups_detail`
+-- Cấu trúc bảng cho bảng `nv4_users_groups_detail`
 --
 
 CREATE TABLE `nv4_users_groups_detail` (
@@ -3302,7 +3328,7 @@ CREATE TABLE `nv4_users_groups_detail` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_users_groups_detail`
+-- Đang đổ dữ liệu cho bảng `nv4_users_groups_detail`
 --
 
 INSERT INTO `nv4_users_groups_detail` (`group_id`, `lang`, `title`, `description`, `content`) VALUES
@@ -3320,7 +3346,7 @@ INSERT INTO `nv4_users_groups_detail` (`group_id`, `lang`, `title`, `description
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_users_groups_users`
+-- Cấu trúc bảng cho bảng `nv4_users_groups_users`
 --
 
 CREATE TABLE `nv4_users_groups_users` (
@@ -3334,7 +3360,7 @@ CREATE TABLE `nv4_users_groups_users` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_users_groups_users`
+-- Đang đổ dữ liệu cho bảng `nv4_users_groups_users`
 --
 
 INSERT INTO `nv4_users_groups_users` (`group_id`, `userid`, `is_leader`, `approved`, `data`, `time_requested`, `time_approved`) VALUES
@@ -3343,7 +3369,7 @@ INSERT INTO `nv4_users_groups_users` (`group_id`, `userid`, `is_leader`, `approv
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_users_info`
+-- Cấu trúc bảng cho bảng `nv4_users_info`
 --
 
 CREATE TABLE `nv4_users_info` (
@@ -3351,7 +3377,7 @@ CREATE TABLE `nv4_users_info` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_users_info`
+-- Đang đổ dữ liệu cho bảng `nv4_users_info`
 --
 
 INSERT INTO `nv4_users_info` (`userid`) VALUES
@@ -3361,7 +3387,7 @@ INSERT INTO `nv4_users_info` (`userid`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_users_openid`
+-- Cấu trúc bảng cho bảng `nv4_users_openid`
 --
 
 CREATE TABLE `nv4_users_openid` (
@@ -3375,7 +3401,7 @@ CREATE TABLE `nv4_users_openid` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_users_question`
+-- Cấu trúc bảng cho bảng `nv4_users_question`
 --
 
 CREATE TABLE `nv4_users_question` (
@@ -3388,7 +3414,7 @@ CREATE TABLE `nv4_users_question` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_users_question`
+-- Đang đổ dữ liệu cho bảng `nv4_users_question`
 --
 
 INSERT INTO `nv4_users_question` (`qid`, `title`, `lang`, `weight`, `add_time`, `edit_time`) VALUES
@@ -3403,7 +3429,7 @@ INSERT INTO `nv4_users_question` (`qid`, `title`, `lang`, `weight`, `add_time`, 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_users_reg`
+-- Cấu trúc bảng cho bảng `nv4_users_reg`
 --
 
 CREATE TABLE `nv4_users_reg` (
@@ -3429,7 +3455,7 @@ CREATE TABLE `nv4_users_reg` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_about`
+-- Cấu trúc bảng cho bảng `nv4_vi_about`
 --
 
 CREATE TABLE `nv4_vi_about` (
@@ -3455,20 +3481,20 @@ CREATE TABLE `nv4_vi_about` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_about`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_about`
 --
 
 INSERT INTO `nv4_vi_about` (`id`, `title`, `alias`, `image`, `imagealt`, `imageposition`, `description`, `bodytext`, `keywords`, `socialbutton`, `activecomm`, `layout_func`, `weight`, `admin_id`, `add_time`, `edit_time`, `status`, `hitstotal`, `hot_post`) VALUES
-(1, 'Giới thiệu về LaptopStore', 'gioi-thieu-ve-laptopstore', '', '', 0, '', '<div class=\"n6owBd awi2gc\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 16px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAB\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">LaptopStore – Hệ thống bán lẻ Laptop Chính hãng &amp; Giá tốt hàng đầu</strong></div><div class=\"n6owBd awi2gc\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:12px 0px 16px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAC\" data-complete=\"true\">Chào mừng bạn đến với <strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">LaptopStore</strong>! Chúng tôi tự hào là đơn vị chuyên phân phối các dòng máy tính xách tay chính hãng từ những thương hiệu hàng đầu thế giới như ASUS, Dell, Apple MacBook, Lenovo, Acer, MSI và HP. Với phương châm <em class=\"zhvwWe\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><i>&quot;Chất lượng thật - Giá trị thật&quot;</i></em>, LaptopStore luôn nỗ lực mang đến giải pháp công nghệ tối ưu nhất cho sinh viên, nhân viên văn phòng, lập trình viên và game thủ.</div><div class=\"n6owBd awi2gc\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:12px 0px 16px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAD\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Các dòng sản phẩm chủ lực tại cửa hàng</strong></div><ul class=\"XSq4R KI3fJ\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:12px 0px 16px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAE\" data-complete=\"true\"><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 12px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAF\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"e4e8e71b9ad91f019eb1f7dbcbb4b0bc0\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Laptop Gaming &amp; Đồ họa:</strong> Cấu hình cực khủng, tản nhiệt mát mẻ, màn hình tần số quét cao chuyên trị game nặng và dựng hình 3D.</span></span></li><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 12px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAG\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"e6d249c5b416eb038fbde5772ba25a6fa\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Laptop Học tập - Văn phòng:</strong> Thiết kế mỏng nhẹ, vỏ kim loại sang trọng, thời lượng pin bền bỉ cả ngày làm việc.</span></span></li><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 12px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAH\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"e138f26dd6e5ddc2f9873f64b61394865\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Apple MacBook Chính hãng:</strong> Đầy đủ các phiên bản MacBook Air và MacBook Pro chip M-series mới nhất, nguyên seal.</span></span></li><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAI\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"e8ddc8f547a7b60415dc3d7aa156044a0\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Linh kiện &amp; Phụ kiện:</strong> Nâng cấp RAM, ổ cứng SSD lấy ngay, cung cấp chuột, bàn phím cơ và balo chống sốc.</span></span></li></ul><div class=\"n6owBd awi2gc\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:12px 0px 16px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAJ\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">5 Đặc quyền mua sắm chỉ có tại LaptopStore</strong></div><ul class=\"XSq4R KI3fJ\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:12px 0px 16px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAK\" data-complete=\"true\"><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 12px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAL\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"e50ac8e9daf42969ebc7709c33c9f3d28\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Hàng chuẩn chính hãng 100%:</strong> Đầy đủ hộp, phụ kiện zin và giấy tờ chứng nhận nguồn gốc xuất xứ rõ ràng.</span></span></li><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 12px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAM\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"e7db370e26c47e31ff310190a914347ae\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Bảo hành uy tín, đổi mới dễ dàng:</strong> Bảo hành phần cứng từ 12 – 24 tháng, hỗ trợ <strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">1 đổi 1 trong 15 ngày đầu</strong> nếu có lỗi từ nhà sản xuất.</span></span></li><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 12px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAN\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"eae4478248ad62f81bfc25ac4fb302ad4\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Trả góp linh hoạt, duyệt nhanh:</strong> Hỗ trợ trả góp 0% lãi suất qua thẻ tín dụng hoặc duyệt hồ sơ CCCD chỉ trong 15 phút (bạn có thể tính trước số tiền ngay tại mục </span><em class=\"zhvwWe\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><i><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Dự toán trả góp</span></i></em><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"> trên thanh menu).</span></span></li><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 12px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAO\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"ebf2fcf0f2094eee449dcb04e43d4345a\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Quà tặng &amp; Hậu mãi trọn đời:</strong> Tặng bộ phụ kiện trị giá 800.000đ khi mua máy; miễn phí cài đặt phần mềm, vệ sinh laptop và tra keo tản nhiệt trọn đời.</span></span></li><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAP\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"e79bba46cf9a42d3a2bae391835d3ebb0\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Giao hàng hỏa tốc toàn quốc:</strong> Miễn phí giao hàng nội thành trong 2 giờ, khách hàng được kiểm tra máy thoải mái trước khi thanh toán.</span></span></li></ul><div class=\"n6owBd awi2gc\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:12px 0px 16px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAQ\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Thông tin liên hệ &amp; Hệ thống cửa hàng</strong></div><ul class=\"XSq4R KI3fJ\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:12px 0px 16px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAR\" data-complete=\"true\"><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 12px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAS\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"e0a5c5f30b11fa7e55bccf0d282c6f9e6\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Địa chỉ Showroom:</strong> &#91;Điền địa chỉ cửa hàng của bạn tại đây&#93;</span></span></li><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 12px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAT\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"ece897e2ee7eab36f957a88f88ec9b607\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Hotline tư vấn &amp; Bán hàng:</strong> 0976.370.125 (Hỗ trợ từ 8:00 – 21:30 hàng ngày)</span></span></li><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAU\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"e80cd8edd0660ddf71bbeabb193ad09fd\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\" aria-owns=\"action-menu-parent-container\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Email hỗ trợ:</strong> laptopvn@gmail.com</span></span></li></ul>', 'giới thiệu', 0, '4', '', 1, 1, 1795017340, 1795024130, 1, 10, 0),
+(1, 'Giới thiệu về LaptopStore', 'gioi-thieu-ve-laptopstore', '', '', 0, '', '<div class=\"n6owBd awi2gc\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 16px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAB\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">LaptopStore – Hệ thống bán lẻ Laptop Chính hãng &amp; Giá tốt hàng đầu</strong></div><div class=\"n6owBd awi2gc\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:12px 0px 16px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAC\" data-complete=\"true\">Chào mừng bạn đến với <strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">LaptopStore</strong>! Chúng tôi tự hào là đơn vị chuyên phân phối các dòng máy tính xách tay chính hãng từ những thương hiệu hàng đầu thế giới như ASUS, Dell, Apple MacBook, Lenovo, Acer, MSI và HP. Với phương châm <em class=\"zhvwWe\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><i>&quot;Chất lượng thật - Giá trị thật&quot;</i></em>, LaptopStore luôn nỗ lực mang đến giải pháp công nghệ tối ưu nhất cho sinh viên, nhân viên văn phòng, lập trình viên và game thủ.</div><div class=\"n6owBd awi2gc\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:12px 0px 16px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAD\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Các dòng sản phẩm chủ lực tại cửa hàng</strong></div><ul class=\"XSq4R KI3fJ\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:12px 0px 16px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAE\" data-complete=\"true\"><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 12px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAF\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"e4e8e71b9ad91f019eb1f7dbcbb4b0bc0\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Laptop Gaming &amp; Đồ họa:</strong> Cấu hình cực khủng, tản nhiệt mát mẻ, màn hình tần số quét cao chuyên trị game nặng và dựng hình 3D.</span></span></li><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 12px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAG\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"e6d249c5b416eb038fbde5772ba25a6fa\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Laptop Học tập - Văn phòng:</strong> Thiết kế mỏng nhẹ, vỏ kim loại sang trọng, thời lượng pin bền bỉ cả ngày làm việc.</span></span></li><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 12px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAH\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"e138f26dd6e5ddc2f9873f64b61394865\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Apple MacBook Chính hãng:</strong> Đầy đủ các phiên bản MacBook Air và MacBook Pro chip M-series mới nhất, nguyên seal.</span></span></li><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAI\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"e8ddc8f547a7b60415dc3d7aa156044a0\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Linh kiện &amp; Phụ kiện:</strong> Nâng cấp RAM, ổ cứng SSD lấy ngay, cung cấp chuột, bàn phím cơ và balo chống sốc.</span></span></li></ul><div class=\"n6owBd awi2gc\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:12px 0px 16px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAJ\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">5 Đặc quyền mua sắm chỉ có tại LaptopStore</strong></div><ul class=\"XSq4R KI3fJ\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:12px 0px 16px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAK\" data-complete=\"true\"><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 12px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAL\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"e50ac8e9daf42969ebc7709c33c9f3d28\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Hàng chuẩn chính hãng 100%:</strong> Đầy đủ hộp, phụ kiện zin và giấy tờ chứng nhận nguồn gốc xuất xứ rõ ràng.</span></span></li><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 12px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAM\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"e7db370e26c47e31ff310190a914347ae\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Bảo hành uy tín, đổi mới dễ dàng:</strong> Bảo hành phần cứng từ 12 – 24 tháng, hỗ trợ <strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">1 đổi 1 trong 15 ngày đầu</strong> nếu có lỗi từ nhà sản xuất.</span></span></li><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 12px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAN\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"eae4478248ad62f81bfc25ac4fb302ad4\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Trả góp linh hoạt, duyệt nhanh:</strong> Hỗ trợ trả góp 0% lãi suất qua thẻ tín dụng hoặc duyệt hồ sơ CCCD chỉ trong 15 phút (bạn có thể tính trước số tiền ngay tại mục </span><em class=\"zhvwWe\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><i><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Dự toán trả góp</span></i></em><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"> trên thanh menu).</span></span></li><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 12px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAO\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"ebf2fcf0f2094eee449dcb04e43d4345a\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Quà tặng &amp; Hậu mãi trọn đời:</strong> Tặng bộ phụ kiện trị giá 800.000đ khi mua máy; miễn phí cài đặt phần mềm, vệ sinh laptop và tra keo tản nhiệt trọn đời.</span></span></li><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAP\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"e79bba46cf9a42d3a2bae391835d3ebb0\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Giao hàng hỏa tốc toàn quốc:</strong> Miễn phí giao hàng nội thành trong 2 giờ, khách hàng được kiểm tra máy thoải mái trước khi thanh toán.</span></span></li></ul><div class=\"n6owBd awi2gc\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:12px 0px 16px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAQ\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Thông tin liên hệ &amp; Hệ thống cửa hàng</strong></div><ul class=\"XSq4R KI3fJ\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:12px 0px 16px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAR\" data-complete=\"true\"><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 12px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAS\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"e0a5c5f30b11fa7e55bccf0d282c6f9e6\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Địa chỉ Showroom:</strong> &#91;Điền địa chỉ cửa hàng của bạn tại đây&#93;</span></span></li><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px 0px 12px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAT\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"ece897e2ee7eab36f957a88f88ec9b607\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Hotline tư vấn &amp; Bán hàng:</strong> 0976.370.125 (Hỗ trợ từ 8:00 – 21:30 hàng ngày)</span></span></li><li class=\"Z1qcYe ck-list-marker-font-size ck-list-marker-font-family\" style=\"--ck-content-list-marker-font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;--ck-content-list-marker-font-size:16px;border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-hveid=\"CAAIEhAU\" data-complete=\"true\" data-sae=\"\" data-list-item-id=\"e80cd8edd0660ddf71bbeabb193ad09fd\"><span style=\"font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;\"><span class=\"iNqyIf\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-weight:400;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\" aria-owns=\"action-menu-parent-container\"><strong class=\"rQesXe MPyX\" style=\"border-bottom-color:rgb(232, 234, 242);border-bottom-width:0px;font-family:&#039;Google Sans&#039;, Arial, sans-serif, &#039;Noto Color Emoji&#039;;font-size:16px;margin:0px;text-decoration:none;\" data-sfc-cp=\"\" data-sfc-root=\"c\" data-complete=\"true\">Email hỗ trợ:</strong> laptopvn@gmail.com</span></span></li></ul>', 'giới thiệu', 0, '4', '', 1, 1, 1795017340, 1795024130, 1, 11, 0),
 (2, 'Chính sách bảo hành đổi trả', 'chinh-sach-bao-hanh-doi-tra', '', '', 0, 'Chính sách bảo hành chính hãng 12-24 tháng và đổi mới 1-1 trong 15 ngày tại LaptopStore.', '<h3>Chính sách bảo hành chính hãng tại LaptopStore</h3><p>Tất cả sản phẩm laptop bán ra tại <strong>LaptopStore</strong> đều là hàng chính hãng 100%, nguyên seal, đầy đủ hóa đơn và phiếu bảo hành.</p><ul><li><strong>Thời gian bảo hành:</strong> Từ 12 đến 24 tháng theo tiêu chuẩn của từng hãng (ASUS, Acer, Dell, HP, Lenovo, MSI, Apple, LG).</li><li><strong>Đổi mới 1 đổi 1 trong 15 ngày đầu:</strong> Áp dụng nếu sản phẩm phát sinh lỗi phần cứng từ nhà sản xuất (màn hình, mainboard, bàn phím, pin, sạc).</li><li><strong>Hỗ trợ phần mềm trọn đời:</strong> Cài đặt hệ điều hành, vệ sinh máy và tra keo tản nhiệt miễn phí định kỳ tại hệ thống LaptopStore.</li></ul><p>Khách hàng có thể tra cứu tình trạng bảo hành trực tuyến ngay tại mục <strong>Bảo Hành</strong> trên thanh menu.</p>', 'chính sách bảo hành, đổi trả laptop, LaptopStore', 0, '4', '', 2, 1, 1795017340, 1795024200, 1, 1, 0),
 (3, 'Hướng dẫn mua Laptop trả góp', 'huong-dan-mua-laptop-tra-gop', '', '', 0, 'Hướng dẫn mua laptop trả góp lãi suất 0% nhanh chóng, thủ tục đơn giản tại LaptopStore.', '<h3>Hướng dẫn mua Laptop trả góp 0% tại LaptopStore</h3><p><strong>LaptopStore</strong> hỗ trợ khách hàng sở hữu ngay chiếc laptop mơ ước với gói trả góp linh hoạt, duyệt hồ sơ nhanh trong 15 phút.</p><ul><li><strong>Kỳ hạn linh hoạt:</strong> 6 tháng, 9 tháng hoặc 12 tháng.</li><li><strong>Trả trước tối thiểu:</strong> Từ 20% – 70% giá trị máy.</li><li><strong>Thủ tục đơn giản:</strong> Chỉ cần CCCD gắn chip (hoặc thẻ tín dụng Visa/Mastercard).</li></ul><p>Bạn có thể tính trước khoản trả hàng tháng và gửi đăng ký ngay tại mục <strong>Dự toán trả góp</strong> trên website.</p>', 'mua laptop trả góp, trả góp 0%, LaptopStore', 0, '4', '', 3, 1, 1795017340, 1795024217, 1, 1, 0),
 (4, 'Chính sách vận chuyển & Thanh toán', 'chinh-sach-van-chuyen-thanh-toan', '', '', 0, 'Thông tin giao hàng hỏa tốc toàn quốc và các hình thức thanh toán linh hoạt tại LaptopStore.', '<h3>Chính sách vận chuyển &amp; Thanh toán tại LaptopStore</h3><p><strong>1. Vận chuyển:</strong></p><ul><li>Miễn phí giao hàng hỏa tốc trong vòng 2 giờ tại khu vực nội thành.</li><li>Giao hàng toàn quốc qua đơn vị vận chuyển uy tín, được kiểm tra ngoại quan và test máy trước khi thanh toán.</li></ul><p><strong>2. Hình thức thanh toán:</strong></p><ul><li>Thanh toán tiền mặt khi nhận hàng (COD) hoặc trực tiếp tại cửa hàng.</li><li>Chuyển khoản ngân hàng, quét mã QR, thanh toán qua thẻ ATM/Visa/Mastercard.</li><li>Thanh toán trả góp 0% lãi suất.</li></ul>', 'vận chuyển, thanh toán, giao hàng laptop, LaptopStore', 0, '4', '', 4, 1, 1795017340, 1795024235, 1, 1, 0),
-(5, 'Chính sách bảo mật thông tin', 'chinh-sach-bao-mat-thong-tin', '', '', 0, 'Cam kết bảo mật thông tin khách hàng khi mua sắm và sử dụng dịch vụ tại LaptopStore.', '<h3>Chính sách bảo mật thông tin khách hàng</h3><p><strong>LaptopStore</strong> cam kết bảo vệ tuyệt đối thông tin cá nhân của khách hàng trong suốt quá trình đặt hàng, đăng ký trả góp và tra cứu bảo hành.</p><ul><li>Thông tin họ tên, số điện thoại, email và địa chỉ chỉ được sử dụng cho mục đích xác nhận đơn hàng, giao hàng và chăm sóc bảo hành.</li><li>Không chia sẻ, mua bán hoặc tiết lộ dữ liệu khách hàng cho bên thứ ba khi chưa có sự đồng ý.</li><li>Mọi giao dịch trực tuyến đều được mã hóa an toàn.</li></ul>', 'bảo mật thông tin, chính sách riêng tư, LaptopStore', 0, '4', '', 5, 1, 1795017340, 1795024249, 1, 2, 0);
+(5, 'Chính sách bảo mật thông tin', 'chinh-sach-bao-mat-thong-tin', '', '', 0, 'Cam kết bảo mật thông tin khách hàng khi mua sắm và sử dụng dịch vụ tại LaptopStore.', '<h3>Chính sách bảo mật thông tin khách hàng</h3><p><strong>LaptopStore</strong> cam kết bảo vệ tuyệt đối thông tin cá nhân của khách hàng trong suốt quá trình đặt hàng, đăng ký trả góp và tra cứu bảo hành.</p><ul><li>Thông tin họ tên, số điện thoại, email và địa chỉ chỉ được sử dụng cho mục đích xác nhận đơn hàng, giao hàng và chăm sóc bảo hành.</li><li>Không chia sẻ, mua bán hoặc tiết lộ dữ liệu khách hàng cho bên thứ ba khi chưa có sự đồng ý.</li><li>Mọi giao dịch trực tuyến đều được mã hóa an toàn.</li></ul>', 'bảo mật thông tin, chính sách riêng tư, LaptopStore', 0, '4', '', 5, 1, 1795017340, 1795024249, 1, 3, 0);
 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_about_config`
+-- Cấu trúc bảng cho bảng `nv4_vi_about_config`
 --
 
 CREATE TABLE `nv4_vi_about_config` (
@@ -3477,7 +3503,7 @@ CREATE TABLE `nv4_vi_about_config` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_about_config`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_about_config`
 --
 
 INSERT INTO `nv4_vi_about_config` (`config_name`, `config_value`) VALUES
@@ -3493,7 +3519,7 @@ INSERT INTO `nv4_vi_about_config` (`config_name`, `config_value`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_baohanh_history`
+-- Cấu trúc bảng cho bảng `nv4_vi_baohanh_history`
 --
 
 CREATE TABLE `nv4_vi_baohanh_history` (
@@ -3510,7 +3536,7 @@ CREATE TABLE `nv4_vi_baohanh_history` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_baohanh_requests`
+-- Cấu trúc bảng cho bảng `nv4_vi_baohanh_requests`
 --
 
 CREATE TABLE `nv4_vi_baohanh_requests` (
@@ -3531,7 +3557,7 @@ CREATE TABLE `nv4_vi_baohanh_requests` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_baohanh_request_meta`
+-- Cấu trúc bảng cho bảng `nv4_vi_baohanh_request_meta`
 --
 
 CREATE TABLE `nv4_vi_baohanh_request_meta` (
@@ -3546,7 +3572,7 @@ CREATE TABLE `nv4_vi_baohanh_request_meta` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_baohanh_warranties`
+-- Cấu trúc bảng cho bảng `nv4_vi_baohanh_warranties`
 --
 
 CREATE TABLE `nv4_vi_baohanh_warranties` (
@@ -3566,7 +3592,7 @@ CREATE TABLE `nv4_vi_baohanh_warranties` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_blocks_groups`
+-- Cấu trúc bảng cho bảng `nv4_vi_blocks_groups`
 --
 
 CREATE TABLE `nv4_vi_blocks_groups` (
@@ -3588,7 +3614,7 @@ CREATE TABLE `nv4_vi_blocks_groups` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_blocks_groups`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_blocks_groups`
 --
 
 INSERT INTO `nv4_vi_blocks_groups` (`bid`, `theme`, `module`, `file_name`, `title`, `link`, `template`, `position`, `exp_time`, `active`, `act`, `groups_view`, `all_func`, `weight`, `config`) VALUES
@@ -3622,7 +3648,7 @@ INSERT INTO `nv4_vi_blocks_groups` (`bid`, `theme`, `module`, `file_name`, `titl
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_blocks_weight`
+-- Cấu trúc bảng cho bảng `nv4_vi_blocks_weight`
 --
 
 CREATE TABLE `nv4_vi_blocks_weight` (
@@ -3632,7 +3658,7 @@ CREATE TABLE `nv4_vi_blocks_weight` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_blocks_weight`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_blocks_weight`
 --
 
 INSERT INTO `nv4_vi_blocks_weight` (`bid`, `func_id`, `weight`) VALUES
@@ -5371,7 +5397,7 @@ INSERT INTO `nv4_vi_blocks_weight` (`bid`, `func_id`, `weight`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_comment`
+-- Cấu trúc bảng cho bảng `nv4_vi_comment`
 --
 
 CREATE TABLE `nv4_vi_comment` (
@@ -5395,7 +5421,7 @@ CREATE TABLE `nv4_vi_comment` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_contact_department`
+-- Cấu trúc bảng cho bảng `nv4_vi_contact_department`
 --
 
 CREATE TABLE `nv4_vi_contact_department` (
@@ -5417,7 +5443,7 @@ CREATE TABLE `nv4_vi_contact_department` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_contact_department`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_contact_department`
 --
 
 INSERT INTO `nv4_vi_contact_department` (`id`, `full_name`, `alias`, `image`, `phone`, `fax`, `email`, `address`, `note`, `others`, `cats`, `admins`, `act`, `weight`, `is_default`) VALUES
@@ -5427,7 +5453,7 @@ INSERT INTO `nv4_vi_contact_department` (`id`, `full_name`, `alias`, `image`, `p
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_contact_reply`
+-- Cấu trúc bảng cho bảng `nv4_vi_contact_reply`
 --
 
 CREATE TABLE `nv4_vi_contact_reply` (
@@ -5441,7 +5467,7 @@ CREATE TABLE `nv4_vi_contact_reply` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_contact_send`
+-- Cấu trúc bảng cho bảng `nv4_vi_contact_send`
 --
 
 CREATE TABLE `nv4_vi_contact_send` (
@@ -5467,7 +5493,7 @@ CREATE TABLE `nv4_vi_contact_send` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_contact_supporter`
+-- Cấu trúc bảng cho bảng `nv4_vi_contact_supporter`
 --
 
 CREATE TABLE `nv4_vi_contact_supporter` (
@@ -5485,7 +5511,7 @@ CREATE TABLE `nv4_vi_contact_supporter` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_freecontent_blocks`
+-- Cấu trúc bảng cho bảng `nv4_vi_freecontent_blocks`
 --
 
 CREATE TABLE `nv4_vi_freecontent_blocks` (
@@ -5495,7 +5521,7 @@ CREATE TABLE `nv4_vi_freecontent_blocks` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_freecontent_blocks`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_freecontent_blocks`
 --
 
 INSERT INTO `nv4_vi_freecontent_blocks` (`bid`, `title`, `description`) VALUES
@@ -5504,7 +5530,7 @@ INSERT INTO `nv4_vi_freecontent_blocks` (`bid`, `title`, `description`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_freecontent_rows`
+-- Cấu trúc bảng cho bảng `nv4_vi_freecontent_rows`
 --
 
 CREATE TABLE `nv4_vi_freecontent_rows` (
@@ -5521,7 +5547,7 @@ CREATE TABLE `nv4_vi_freecontent_rows` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_freecontent_rows`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_freecontent_rows`
 --
 
 INSERT INTO `nv4_vi_freecontent_rows` (`id`, `bid`, `title`, `description`, `link`, `target`, `image`, `start_time`, `end_time`, `status`) VALUES
@@ -5534,7 +5560,7 @@ INSERT INTO `nv4_vi_freecontent_rows` (`id`, `bid`, `title`, `description`, `lin
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_menu`
+-- Cấu trúc bảng cho bảng `nv4_vi_menu`
 --
 
 CREATE TABLE `nv4_vi_menu` (
@@ -5543,7 +5569,7 @@ CREATE TABLE `nv4_vi_menu` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_menu`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_menu`
 --
 
 INSERT INTO `nv4_vi_menu` (`id`, `title`) VALUES
@@ -5552,7 +5578,7 @@ INSERT INTO `nv4_vi_menu` (`id`, `title`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_menu_rows`
+-- Cấu trúc bảng cho bảng `nv4_vi_menu_rows`
 --
 
 CREATE TABLE `nv4_vi_menu_rows` (
@@ -5578,7 +5604,7 @@ CREATE TABLE `nv4_vi_menu_rows` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_menu_rows`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_menu_rows`
 --
 
 INSERT INTO `nv4_vi_menu_rows` (`id`, `parentid`, `mid`, `title`, `link`, `icon`, `image`, `note`, `weight`, `sort`, `lev`, `subitem`, `groups_view`, `module_name`, `op`, `target`, `css`, `active_type`, `status`) VALUES
@@ -5605,7 +5631,7 @@ INSERT INTO `nv4_vi_menu_rows` (`id`, `parentid`, `mid`, `title`, `link`, `icon`
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_modblocks`
+-- Cấu trúc bảng cho bảng `nv4_vi_modblocks`
 --
 
 CREATE TABLE `nv4_vi_modblocks` (
@@ -5618,7 +5644,7 @@ CREATE TABLE `nv4_vi_modblocks` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_modfuncs`
+-- Cấu trúc bảng cho bảng `nv4_vi_modfuncs`
 --
 
 CREATE TABLE `nv4_vi_modfuncs` (
@@ -5635,7 +5661,7 @@ CREATE TABLE `nv4_vi_modfuncs` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_modfuncs`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_modfuncs`
 --
 
 INSERT INTO `nv4_vi_modfuncs` (`func_id`, `func_name`, `alias`, `func_custom_name`, `func_site_title`, `in_module`, `show_func`, `in_submenu`, `subweight`, `setting`) VALUES
@@ -5740,7 +5766,7 @@ INSERT INTO `nv4_vi_modfuncs` (`func_id`, `func_name`, `alias`, `func_custom_nam
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_modthemes`
+-- Cấu trúc bảng cho bảng `nv4_vi_modthemes`
 --
 
 CREATE TABLE `nv4_vi_modthemes` (
@@ -5750,7 +5776,7 @@ CREATE TABLE `nv4_vi_modthemes` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_modthemes`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_modthemes`
 --
 
 INSERT INTO `nv4_vi_modthemes` (`func_id`, `layout`, `theme`) VALUES
@@ -5906,7 +5932,7 @@ INSERT INTO `nv4_vi_modthemes` (`func_id`, `layout`, `theme`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_modules`
+-- Cấu trúc bảng cho bảng `nv4_vi_modules`
 --
 
 CREATE TABLE `nv4_vi_modules` (
@@ -5934,7 +5960,7 @@ CREATE TABLE `nv4_vi_modules` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_modules`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_modules`
 --
 
 INSERT INTO `nv4_vi_modules` (`title`, `module_file`, `module_data`, `module_upload`, `module_theme`, `custom_title`, `site_title`, `admin_title`, `set_time`, `main_file`, `admin_file`, `theme`, `mobile`, `description`, `keywords`, `groups_view`, `weight`, `act`, `admins`, `rss`, `sitemap`) VALUES
@@ -5962,7 +5988,7 @@ INSERT INTO `nv4_vi_modules` (`title`, `module_file`, `module_data`, `module_upl
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_1`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_1`
 --
 
 CREATE TABLE `nv4_vi_news_1` (
@@ -5997,7 +6023,7 @@ CREATE TABLE `nv4_vi_news_1` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_news_1`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_news_1`
 --
 
 INSERT INTO `nv4_vi_news_1` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, `author`, `sourceid`, `addtime`, `edittime`, `status`, `weight`, `publtime`, `exptime`, `archive`, `title`, `alias`, `hometext`, `homeimgfile`, `homeimgalt`, `homeimgthumb`, `inhome`, `allowed_comm`, `allowed_rating`, `external_link`, `hitstotal`, `hitscm`, `total_rating`, `click_rating`) VALUES
@@ -6012,7 +6038,7 @@ INSERT INTO `nv4_vi_news_1` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_2`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_2`
 --
 
 CREATE TABLE `nv4_vi_news_2` (
@@ -6047,7 +6073,7 @@ CREATE TABLE `nv4_vi_news_2` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_news_2`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_news_2`
 --
 
 INSERT INTO `nv4_vi_news_2` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, `author`, `sourceid`, `addtime`, `edittime`, `status`, `weight`, `publtime`, `exptime`, `archive`, `title`, `alias`, `hometext`, `homeimgfile`, `homeimgalt`, `homeimgthumb`, `inhome`, `allowed_comm`, `allowed_rating`, `external_link`, `hitstotal`, `hitscm`, `total_rating`, `click_rating`) VALUES
@@ -6058,7 +6084,7 @@ INSERT INTO `nv4_vi_news_2` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_3`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_3`
 --
 
 CREATE TABLE `nv4_vi_news_3` (
@@ -6093,7 +6119,7 @@ CREATE TABLE `nv4_vi_news_3` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_news_3`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_news_3`
 --
 
 INSERT INTO `nv4_vi_news_3` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, `author`, `sourceid`, `addtime`, `edittime`, `status`, `weight`, `publtime`, `exptime`, `archive`, `title`, `alias`, `hometext`, `homeimgfile`, `homeimgalt`, `homeimgthumb`, `inhome`, `allowed_comm`, `allowed_rating`, `external_link`, `hitstotal`, `hitscm`, `total_rating`, `click_rating`) VALUES
@@ -6102,7 +6128,7 @@ INSERT INTO `nv4_vi_news_3` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_4`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_4`
 --
 
 CREATE TABLE `nv4_vi_news_4` (
@@ -6137,7 +6163,7 @@ CREATE TABLE `nv4_vi_news_4` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_news_4`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_news_4`
 --
 
 INSERT INTO `nv4_vi_news_4` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, `author`, `sourceid`, `addtime`, `edittime`, `status`, `weight`, `publtime`, `exptime`, `archive`, `title`, `alias`, `hometext`, `homeimgfile`, `homeimgalt`, `homeimgthumb`, `inhome`, `allowed_comm`, `allowed_rating`, `external_link`, `hitstotal`, `hitscm`, `total_rating`, `click_rating`) VALUES
@@ -6151,7 +6177,7 @@ INSERT INTO `nv4_vi_news_4` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_5`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_5`
 --
 
 CREATE TABLE `nv4_vi_news_5` (
@@ -6186,7 +6212,7 @@ CREATE TABLE `nv4_vi_news_5` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_news_5`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_news_5`
 --
 
 INSERT INTO `nv4_vi_news_5` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, `author`, `sourceid`, `addtime`, `edittime`, `status`, `weight`, `publtime`, `exptime`, `archive`, `title`, `alias`, `hometext`, `homeimgfile`, `homeimgalt`, `homeimgthumb`, `inhome`, `allowed_comm`, `allowed_rating`, `external_link`, `hitstotal`, `hitscm`, `total_rating`, `click_rating`) VALUES
@@ -6195,7 +6221,7 @@ INSERT INTO `nv4_vi_news_5` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_6`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_6`
 --
 
 CREATE TABLE `nv4_vi_news_6` (
@@ -6230,7 +6256,7 @@ CREATE TABLE `nv4_vi_news_6` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_news_6`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_news_6`
 --
 
 INSERT INTO `nv4_vi_news_6` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, `author`, `sourceid`, `addtime`, `edittime`, `status`, `weight`, `publtime`, `exptime`, `archive`, `title`, `alias`, `hometext`, `homeimgfile`, `homeimgalt`, `homeimgthumb`, `inhome`, `allowed_comm`, `allowed_rating`, `external_link`, `hitstotal`, `hitscm`, `total_rating`, `click_rating`) VALUES
@@ -6239,7 +6265,7 @@ INSERT INTO `nv4_vi_news_6` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_7`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_7`
 --
 
 CREATE TABLE `nv4_vi_news_7` (
@@ -6274,7 +6300,7 @@ CREATE TABLE `nv4_vi_news_7` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_news_7`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_news_7`
 --
 
 INSERT INTO `nv4_vi_news_7` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, `author`, `sourceid`, `addtime`, `edittime`, `status`, `weight`, `publtime`, `exptime`, `archive`, `title`, `alias`, `hometext`, `homeimgfile`, `homeimgalt`, `homeimgthumb`, `inhome`, `allowed_comm`, `allowed_rating`, `external_link`, `hitstotal`, `hitscm`, `total_rating`, `click_rating`) VALUES
@@ -6284,7 +6310,7 @@ INSERT INTO `nv4_vi_news_7` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_admins`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_admins`
 --
 
 CREATE TABLE `nv4_vi_news_admins` (
@@ -6301,7 +6327,7 @@ CREATE TABLE `nv4_vi_news_admins` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_author`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_author`
 --
 
 CREATE TABLE `nv4_vi_news_author` (
@@ -6320,7 +6346,7 @@ CREATE TABLE `nv4_vi_news_author` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_authorlist`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_authorlist`
 --
 
 CREATE TABLE `nv4_vi_news_authorlist` (
@@ -6333,7 +6359,7 @@ CREATE TABLE `nv4_vi_news_authorlist` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_block`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_block`
 --
 
 CREATE TABLE `nv4_vi_news_block` (
@@ -6343,7 +6369,7 @@ CREATE TABLE `nv4_vi_news_block` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_news_block`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_news_block`
 --
 
 INSERT INTO `nv4_vi_news_block` (`bid`, `id`, `weight`) VALUES
@@ -6360,7 +6386,7 @@ INSERT INTO `nv4_vi_news_block` (`bid`, `id`, `weight`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_block_cat`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_block_cat`
 --
 
 CREATE TABLE `nv4_vi_news_block_cat` (
@@ -6378,7 +6404,7 @@ CREATE TABLE `nv4_vi_news_block_cat` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_news_block_cat`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_news_block_cat`
 --
 
 INSERT INTO `nv4_vi_news_block_cat` (`bid`, `adddefault`, `numbers`, `title`, `alias`, `image`, `description`, `weight`, `keywords`, `add_time`, `edit_time`) VALUES
@@ -6388,7 +6414,7 @@ INSERT INTO `nv4_vi_news_block_cat` (`bid`, `adddefault`, `numbers`, `title`, `a
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_cat`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_cat`
 --
 
 CREATE TABLE `nv4_vi_news_cat` (
@@ -6421,7 +6447,7 @@ CREATE TABLE `nv4_vi_news_cat` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_news_cat`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_news_cat`
 --
 
 INSERT INTO `nv4_vi_news_cat` (`catid`, `parentid`, `title`, `titlesite`, `alias`, `description`, `descriptionhtml`, `image`, `viewdescription`, `weight`, `sort`, `lev`, `viewcat`, `numsubcat`, `subcatid`, `numlinks`, `newday`, `featured`, `ad_block_cat`, `layout_func`, `keywords`, `admins`, `add_time`, `edit_time`, `groups_view`, `status`) VALUES
@@ -6436,7 +6462,7 @@ INSERT INTO `nv4_vi_news_cat` (`catid`, `parentid`, `title`, `titlesite`, `alias
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_config_post`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_config_post`
 --
 
 CREATE TABLE `nv4_vi_news_config_post` (
@@ -6450,7 +6476,7 @@ CREATE TABLE `nv4_vi_news_config_post` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_detail`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_detail`
 --
 
 CREATE TABLE `nv4_vi_news_detail` (
@@ -6472,7 +6498,7 @@ CREATE TABLE `nv4_vi_news_detail` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_news_detail`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_news_detail`
 --
 
 INSERT INTO `nv4_vi_news_detail` (`id`, `titlesite`, `description`, `bodyhtml`, `voicedata`, `keywords`, `sourcetext`, `files`, `reject_reason`, `imgposition`, `layout_func`, `copyright`, `allowed_send`, `allowed_print`, `allowed_save`) VALUES
@@ -6495,7 +6521,7 @@ INSERT INTO `nv4_vi_news_detail` (`id`, `titlesite`, `description`, `bodyhtml`, 
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_logs`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_logs`
 --
 
 CREATE TABLE `nv4_vi_news_logs` (
@@ -6511,7 +6537,7 @@ CREATE TABLE `nv4_vi_news_logs` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_rows`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_rows`
 --
 
 CREATE TABLE `nv4_vi_news_rows` (
@@ -6546,7 +6572,7 @@ CREATE TABLE `nv4_vi_news_rows` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_news_rows`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_news_rows`
 --
 
 INSERT INTO `nv4_vi_news_rows` (`id`, `catid`, `listcatid`, `topicid`, `admin_id`, `author`, `sourceid`, `addtime`, `edittime`, `status`, `weight`, `publtime`, `exptime`, `archive`, `title`, `alias`, `hometext`, `homeimgfile`, `homeimgalt`, `homeimgthumb`, `inhome`, `allowed_comm`, `allowed_rating`, `external_link`, `hitstotal`, `hitscm`, `total_rating`, `click_rating`) VALUES
@@ -6569,7 +6595,7 @@ INSERT INTO `nv4_vi_news_rows` (`id`, `catid`, `listcatid`, `topicid`, `admin_id
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_row_histories`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_row_histories`
 --
 
 CREATE TABLE `nv4_vi_news_row_histories` (
@@ -6615,7 +6641,7 @@ CREATE TABLE `nv4_vi_news_row_histories` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_sources`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_sources`
 --
 
 CREATE TABLE `nv4_vi_news_sources` (
@@ -6629,7 +6655,7 @@ CREATE TABLE `nv4_vi_news_sources` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_news_sources`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_news_sources`
 --
 
 INSERT INTO `nv4_vi_news_sources` (`sourceid`, `title`, `link`, `logo`, `weight`, `add_time`, `edit_time`) VALUES
@@ -6641,7 +6667,7 @@ INSERT INTO `nv4_vi_news_sources` (`sourceid`, `title`, `link`, `logo`, `weight`
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_tags`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_tags`
 --
 
 CREATE TABLE `nv4_vi_news_tags` (
@@ -6655,7 +6681,7 @@ CREATE TABLE `nv4_vi_news_tags` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_news_tags`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_news_tags`
 --
 
 INSERT INTO `nv4_vi_news_tags` (`tid`, `numnews`, `title`, `alias`, `image`, `description`, `keywords`) VALUES
@@ -6705,7 +6731,7 @@ INSERT INTO `nv4_vi_news_tags` (`tid`, `numnews`, `title`, `alias`, `image`, `de
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_tags_id`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_tags_id`
 --
 
 CREATE TABLE `nv4_vi_news_tags_id` (
@@ -6715,7 +6741,7 @@ CREATE TABLE `nv4_vi_news_tags_id` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_news_tags_id`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_news_tags_id`
 --
 
 INSERT INTO `nv4_vi_news_tags_id` (`id`, `tid`, `keyword`) VALUES
@@ -6794,7 +6820,7 @@ INSERT INTO `nv4_vi_news_tags_id` (`id`, `tid`, `keyword`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_tmp`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_tmp`
 --
 
 CREATE TABLE `nv4_vi_news_tmp` (
@@ -6808,7 +6834,7 @@ CREATE TABLE `nv4_vi_news_tmp` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_topics`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_topics`
 --
 
 CREATE TABLE `nv4_vi_news_topics` (
@@ -6824,7 +6850,7 @@ CREATE TABLE `nv4_vi_news_topics` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_news_topics`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_news_topics`
 --
 
 INSERT INTO `nv4_vi_news_topics` (`topicid`, `title`, `alias`, `image`, `description`, `weight`, `keywords`, `add_time`, `edit_time`) VALUES
@@ -6833,7 +6859,7 @@ INSERT INTO `nv4_vi_news_topics` (`topicid`, `title`, `alias`, `image`, `descrip
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_news_voices`
+-- Cấu trúc bảng cho bảng `nv4_vi_news_voices`
 --
 
 CREATE TABLE `nv4_vi_news_voices` (
@@ -6850,7 +6876,7 @@ CREATE TABLE `nv4_vi_news_voices` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_page`
+-- Cấu trúc bảng cho bảng `nv4_vi_page`
 --
 
 CREATE TABLE `nv4_vi_page` (
@@ -6878,7 +6904,7 @@ CREATE TABLE `nv4_vi_page` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_page_config`
+-- Cấu trúc bảng cho bảng `nv4_vi_page_config`
 --
 
 CREATE TABLE `nv4_vi_page_config` (
@@ -6887,7 +6913,7 @@ CREATE TABLE `nv4_vi_page_config` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_page_config`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_page_config`
 --
 
 INSERT INTO `nv4_vi_page_config` (`config_name`, `config_value`) VALUES
@@ -6903,7 +6929,7 @@ INSERT INTO `nv4_vi_page_config` (`config_name`, `config_value`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_referer_stats`
+-- Cấu trúc bảng cho bảng `nv4_vi_referer_stats`
 --
 
 CREATE TABLE `nv4_vi_referer_stats` (
@@ -6927,7 +6953,7 @@ CREATE TABLE `nv4_vi_referer_stats` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_searchkeys`
+-- Cấu trúc bảng cho bảng `nv4_vi_searchkeys`
 --
 
 CREATE TABLE `nv4_vi_searchkeys` (
@@ -6940,7 +6966,7 @@ CREATE TABLE `nv4_vi_searchkeys` (
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_siteterms`
+-- Cấu trúc bảng cho bảng `nv4_vi_siteterms`
 --
 
 CREATE TABLE `nv4_vi_siteterms` (
@@ -6966,7 +6992,7 @@ CREATE TABLE `nv4_vi_siteterms` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_siteterms`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_siteterms`
 --
 
 INSERT INTO `nv4_vi_siteterms` (`id`, `title`, `alias`, `image`, `imagealt`, `imageposition`, `description`, `bodytext`, `keywords`, `socialbutton`, `activecomm`, `layout_func`, `weight`, `admin_id`, `add_time`, `edit_time`, `status`, `hitstotal`, `hot_post`) VALUES
@@ -6976,7 +7002,7 @@ INSERT INTO `nv4_vi_siteterms` (`id`, `title`, `alias`, `image`, `imagealt`, `im
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_siteterms_config`
+-- Cấu trúc bảng cho bảng `nv4_vi_siteterms_config`
 --
 
 CREATE TABLE `nv4_vi_siteterms_config` (
@@ -6985,7 +7011,7 @@ CREATE TABLE `nv4_vi_siteterms_config` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_siteterms_config`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_siteterms_config`
 --
 
 INSERT INTO `nv4_vi_siteterms_config` (`config_name`, `config_value`) VALUES
@@ -7001,7 +7027,7 @@ INSERT INTO `nv4_vi_siteterms_config` (`config_name`, `config_value`) VALUES
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_tragop_orders`
+-- Cấu trúc bảng cho bảng `nv4_vi_tragop_orders`
 --
 
 CREATE TABLE `nv4_vi_tragop_orders` (
@@ -7018,7 +7044,7 @@ CREATE TABLE `nv4_vi_tragop_orders` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_tragop_orders`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_tragop_orders`
 --
 
 INSERT INTO `nv4_vi_tragop_orders` (`id`, `customer_name`, `customer_phone`, `laptop_name`, `laptop_price`, `prepay_percent`, `months`, `monthly_payment`, `created_at`, `status`) VALUES
@@ -7036,7 +7062,7 @@ INSERT INTO `nv4_vi_tragop_orders` (`id`, `customer_name`, `customer_phone`, `la
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_tuvan_log`
+-- Cấu trúc bảng cho bảng `nv4_vi_tuvan_log`
 --
 
 CREATE TABLE `nv4_vi_tuvan_log` (
@@ -7049,7 +7075,7 @@ CREATE TABLE `nv4_vi_tuvan_log` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_tuvan_log`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_tuvan_log`
 --
 
 INSERT INTO `nv4_vi_tuvan_log` (`id`, `userid`, `query`, `parsed`, `top_ids`, `addtime`) VALUES
@@ -7079,7 +7105,7 @@ INSERT INTO `nv4_vi_tuvan_log` (`id`, `userid`, `query`, `parsed`, `top_ids`, `a
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_voting`
+-- Cấu trúc bảng cho bảng `nv4_vi_voting`
 --
 
 CREATE TABLE `nv4_vi_voting` (
@@ -7097,7 +7123,7 @@ CREATE TABLE `nv4_vi_voting` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_voting`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_voting`
 --
 
 INSERT INTO `nv4_vi_voting` (`vid`, `question`, `link`, `acceptcm`, `active_captcha`, `admin_id`, `groups_view`, `publ_time`, `exp_time`, `act`, `vote_one`) VALUES
@@ -7107,7 +7133,7 @@ INSERT INTO `nv4_vi_voting` (`vid`, `question`, `link`, `acceptcm`, `active_capt
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_voting_rows`
+-- Cấu trúc bảng cho bảng `nv4_vi_voting_rows`
 --
 
 CREATE TABLE `nv4_vi_voting_rows` (
@@ -7119,7 +7145,7 @@ CREATE TABLE `nv4_vi_voting_rows` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Dumping data for table `nv4_vi_voting_rows`
+-- Đang đổ dữ liệu cho bảng `nv4_vi_voting_rows`
 --
 
 INSERT INTO `nv4_vi_voting_rows` (`id`, `vid`, `title`, `url`, `hitstotal`) VALUES
@@ -7136,7 +7162,7 @@ INSERT INTO `nv4_vi_voting_rows` (`id`, `vid`, `title`, `url`, `hitstotal`) VALU
 -- --------------------------------------------------------
 
 --
--- Table structure for table `nv4_vi_voting_voted`
+-- Cấu trúc bảng cho bảng `nv4_vi_voting_voted`
 --
 
 CREATE TABLE `nv4_vi_voting_voted` (
@@ -7145,17 +7171,17 @@ CREATE TABLE `nv4_vi_voting_voted` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 --
--- Indexes for dumped tables
+-- Chỉ mục cho các bảng đã đổ
 --
 
 --
--- Indexes for table `nv4_authors`
+-- Chỉ mục cho bảng `nv4_authors`
 --
 ALTER TABLE `nv4_authors`
   ADD PRIMARY KEY (`admin_id`);
 
 --
--- Indexes for table `nv4_authors_api_credential`
+-- Chỉ mục cho bảng `nv4_authors_api_credential`
 --
 ALTER TABLE `nv4_authors_api_credential`
   ADD UNIQUE KEY `credential_ident` (`credential_ident`),
@@ -7163,27 +7189,27 @@ ALTER TABLE `nv4_authors_api_credential`
   ADD KEY `admin_id` (`admin_id`);
 
 --
--- Indexes for table `nv4_authors_api_role`
+-- Chỉ mục cho bảng `nv4_authors_api_role`
 --
 ALTER TABLE `nv4_authors_api_role`
   ADD PRIMARY KEY (`role_id`);
 
 --
--- Indexes for table `nv4_authors_config`
+-- Chỉ mục cho bảng `nv4_authors_config`
 --
 ALTER TABLE `nv4_authors_config`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `keyname` (`keyname`);
 
 --
--- Indexes for table `nv4_authors_module`
+-- Chỉ mục cho bảng `nv4_authors_module`
 --
 ALTER TABLE `nv4_authors_module`
   ADD PRIMARY KEY (`mid`),
   ADD UNIQUE KEY `module` (`module`);
 
 --
--- Indexes for table `nv4_authors_oauth`
+-- Chỉ mục cho bảng `nv4_authors_oauth`
 --
 ALTER TABLE `nv4_authors_oauth`
   ADD PRIMARY KEY (`id`),
@@ -7191,7 +7217,7 @@ ALTER TABLE `nv4_authors_oauth`
   ADD KEY `oauth_email` (`oauth_email`);
 
 --
--- Indexes for table `nv4_banners_click`
+-- Chỉ mục cho bảng `nv4_banners_click`
 --
 ALTER TABLE `nv4_banners_click`
   ADD PRIMARY KEY (`id`),
@@ -7203,14 +7229,14 @@ ALTER TABLE `nv4_banners_click`
   ADD KEY `click_os_key` (`click_os_key`);
 
 --
--- Indexes for table `nv4_banners_plans`
+-- Chỉ mục cho bảng `nv4_banners_plans`
 --
 ALTER TABLE `nv4_banners_plans`
   ADD PRIMARY KEY (`id`),
   ADD KEY `title` (`title`);
 
 --
--- Indexes for table `nv4_banners_rows`
+-- Chỉ mục cho bảng `nv4_banners_rows`
 --
 ALTER TABLE `nv4_banners_rows`
   ADD PRIMARY KEY (`id`),
@@ -7218,66 +7244,66 @@ ALTER TABLE `nv4_banners_rows`
   ADD KEY `clid` (`clid`);
 
 --
--- Indexes for table `nv4_config`
+-- Chỉ mục cho bảng `nv4_config`
 --
 ALTER TABLE `nv4_config`
   ADD UNIQUE KEY `lang` (`lang`,`module`,`config_name`);
 
 --
--- Indexes for table `nv4_cookies`
+-- Chỉ mục cho bảng `nv4_cookies`
 --
 ALTER TABLE `nv4_cookies`
   ADD UNIQUE KEY `cookiename` (`name`,`domain`,`path`),
   ADD KEY `name` (`name`);
 
 --
--- Indexes for table `nv4_counter`
+-- Chỉ mục cho bảng `nv4_counter`
 --
 ALTER TABLE `nv4_counter`
   ADD UNIQUE KEY `c_type` (`c_type`,`c_val`);
 
 --
--- Indexes for table `nv4_cronjobs`
+-- Chỉ mục cho bảng `nv4_cronjobs`
 --
 ALTER TABLE `nv4_cronjobs`
   ADD PRIMARY KEY (`id`),
   ADD KEY `is_sys` (`is_sys`);
 
 --
--- Indexes for table `nv4_extension_files`
+-- Chỉ mục cho bảng `nv4_extension_files`
 --
 ALTER TABLE `nv4_extension_files`
   ADD PRIMARY KEY (`idfile`);
 
 --
--- Indexes for table `nv4_ips`
+-- Chỉ mục cho bảng `nv4_ips`
 --
 ALTER TABLE `nv4_ips`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `ip` (`ip`,`type`);
 
 --
--- Indexes for table `nv4_language`
+-- Chỉ mục cho bảng `nv4_language`
 --
 ALTER TABLE `nv4_language`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `filelang` (`idfile`,`lang_key`,`langtype`);
 
 --
--- Indexes for table `nv4_language_file`
+-- Chỉ mục cho bảng `nv4_language_file`
 --
 ALTER TABLE `nv4_language_file`
   ADD PRIMARY KEY (`idfile`),
   ADD UNIQUE KEY `module` (`module`,`admin_file`);
 
 --
--- Indexes for table `nv4_logs`
+-- Chỉ mục cho bảng `nv4_logs`
 --
 ALTER TABLE `nv4_logs`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `nv4_notification`
+-- Chỉ mục cho bảng `nv4_notification`
 --
 ALTER TABLE `nv4_notification`
   ADD PRIMARY KEY (`id`),
@@ -7286,21 +7312,21 @@ ALTER TABLE `nv4_notification`
   ADD KEY `logic_mode` (`logic_mode`);
 
 --
--- Indexes for table `nv4_plugin`
+-- Chỉ mục cho bảng `nv4_plugin`
 --
 ALTER TABLE `nv4_plugin`
   ADD PRIMARY KEY (`pid`),
   ADD UNIQUE KEY `plugin_file` (`plugin_file`);
 
 --
--- Indexes for table `nv4_sessions`
+-- Chỉ mục cho bảng `nv4_sessions`
 --
 ALTER TABLE `nv4_sessions`
   ADD UNIQUE KEY `session_id` (`session_id`),
   ADD KEY `onl_time` (`onl_time`);
 
 --
--- Indexes for table `nv4_setup_extensions`
+-- Chỉ mục cho bảng `nv4_setup_extensions`
 --
 ALTER TABLE `nv4_setup_extensions`
   ADD UNIQUE KEY `title` (`type`,`title`),
@@ -7308,50 +7334,50 @@ ALTER TABLE `nv4_setup_extensions`
   ADD KEY `type` (`type`);
 
 --
--- Indexes for table `nv4_setup_language`
+-- Chỉ mục cho bảng `nv4_setup_language`
 --
 ALTER TABLE `nv4_setup_language`
   ADD PRIMARY KEY (`lang`);
 
 --
--- Indexes for table `nv4_shops_block`
+-- Chỉ mục cho bảng `nv4_shops_block`
 --
 ALTER TABLE `nv4_shops_block`
   ADD UNIQUE KEY `bid` (`bid`,`id`);
 
 --
--- Indexes for table `nv4_shops_block_cat`
+-- Chỉ mục cho bảng `nv4_shops_block_cat`
 --
 ALTER TABLE `nv4_shops_block_cat`
   ADD PRIMARY KEY (`bid`),
   ADD UNIQUE KEY `vi_alias` (`vi_alias`);
 
 --
--- Indexes for table `nv4_shops_carrier`
+-- Chỉ mục cho bảng `nv4_shops_carrier`
 --
 ALTER TABLE `nv4_shops_carrier`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `nv4_shops_carrier_config`
+-- Chỉ mục cho bảng `nv4_shops_carrier_config`
 --
 ALTER TABLE `nv4_shops_carrier_config`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `nv4_shops_carrier_config_items`
+-- Chỉ mục cho bảng `nv4_shops_carrier_config_items`
 --
 ALTER TABLE `nv4_shops_carrier_config_items`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `nv4_shops_carrier_config_location`
+-- Chỉ mục cho bảng `nv4_shops_carrier_config_location`
 --
 ALTER TABLE `nv4_shops_carrier_config_location`
   ADD UNIQUE KEY `cid` (`cid`,`lid`);
 
 --
--- Indexes for table `nv4_shops_catalogs`
+-- Chỉ mục cho bảng `nv4_shops_catalogs`
 --
 ALTER TABLE `nv4_shops_catalogs`
   ADD PRIMARY KEY (`catid`),
@@ -7359,58 +7385,58 @@ ALTER TABLE `nv4_shops_catalogs`
   ADD KEY `parentid` (`parentid`);
 
 --
--- Indexes for table `nv4_shops_coupons`
+-- Chỉ mục cho bảng `nv4_shops_coupons`
 --
 ALTER TABLE `nv4_shops_coupons`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `nv4_shops_coupons_history`
+-- Chỉ mục cho bảng `nv4_shops_coupons_history`
 --
 ALTER TABLE `nv4_shops_coupons_history`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `nv4_shops_coupons_product`
+-- Chỉ mục cho bảng `nv4_shops_coupons_product`
 --
 ALTER TABLE `nv4_shops_coupons_product`
   ADD UNIQUE KEY `cid` (`cid`,`pid`);
 
 --
--- Indexes for table `nv4_shops_discounts`
+-- Chỉ mục cho bảng `nv4_shops_discounts`
 --
 ALTER TABLE `nv4_shops_discounts`
   ADD PRIMARY KEY (`did`),
   ADD KEY `begin_time` (`begin_time`,`end_time`);
 
 --
--- Indexes for table `nv4_shops_field`
+-- Chỉ mục cho bảng `nv4_shops_field`
 --
 ALTER TABLE `nv4_shops_field`
   ADD PRIMARY KEY (`fid`),
   ADD UNIQUE KEY `field` (`field`);
 
 --
--- Indexes for table `nv4_shops_field_value_vi`
+-- Chỉ mục cho bảng `nv4_shops_field_value_vi`
 --
 ALTER TABLE `nv4_shops_field_value_vi`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `rows_id` (`rows_id`,`field_id`);
 
 --
--- Indexes for table `nv4_shops_files`
+-- Chỉ mục cho bảng `nv4_shops_files`
 --
 ALTER TABLE `nv4_shops_files`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `nv4_shops_files_rows`
+-- Chỉ mục cho bảng `nv4_shops_files_rows`
 --
 ALTER TABLE `nv4_shops_files_rows`
   ADD UNIQUE KEY `id_files` (`id_files`,`id_rows`);
 
 --
--- Indexes for table `nv4_shops_group`
+-- Chỉ mục cho bảng `nv4_shops_group`
 --
 ALTER TABLE `nv4_shops_group`
   ADD PRIMARY KEY (`groupid`),
@@ -7418,13 +7444,13 @@ ALTER TABLE `nv4_shops_group`
   ADD KEY `parentid` (`parentid`);
 
 --
--- Indexes for table `nv4_shops_group_cateid`
+-- Chỉ mục cho bảng `nv4_shops_group_cateid`
 --
 ALTER TABLE `nv4_shops_group_cateid`
   ADD UNIQUE KEY `groupid` (`groupid`,`cateid`);
 
 --
--- Indexes for table `nv4_shops_group_items`
+-- Chỉ mục cho bảng `nv4_shops_group_items`
 --
 ALTER TABLE `nv4_shops_group_items`
   ADD PRIMARY KEY (`pro_id`,`group_id`),
@@ -7432,27 +7458,27 @@ ALTER TABLE `nv4_shops_group_items`
   ADD KEY `group_id` (`group_id`);
 
 --
--- Indexes for table `nv4_shops_group_quantity`
+-- Chỉ mục cho bảng `nv4_shops_group_quantity`
 --
 ALTER TABLE `nv4_shops_group_quantity`
   ADD UNIQUE KEY `pro_id` (`pro_id`,`listgroup`);
 
 --
--- Indexes for table `nv4_shops_location`
+-- Chỉ mục cho bảng `nv4_shops_location`
 --
 ALTER TABLE `nv4_shops_location`
   ADD PRIMARY KEY (`id`),
   ADD KEY `parentid` (`parentid`);
 
 --
--- Indexes for table `nv4_shops_money_vi`
+-- Chỉ mục cho bảng `nv4_shops_money_vi`
 --
 ALTER TABLE `nv4_shops_money_vi`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `code` (`code`);
 
 --
--- Indexes for table `nv4_shops_orders`
+-- Chỉ mục cho bảng `nv4_shops_orders`
 --
 ALTER TABLE `nv4_shops_orders`
   ADD PRIMARY KEY (`order_id`),
@@ -7462,45 +7488,45 @@ ALTER TABLE `nv4_shops_orders`
   ADD KEY `shop_id` (`shop_id`);
 
 --
--- Indexes for table `nv4_shops_orders_id`
+-- Chỉ mục cho bảng `nv4_shops_orders_id`
 --
 ALTER TABLE `nv4_shops_orders_id`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `orderid` (`order_id`,`id`);
 
 --
--- Indexes for table `nv4_shops_orders_id_group`
+-- Chỉ mục cho bảng `nv4_shops_orders_id_group`
 --
 ALTER TABLE `nv4_shops_orders_id_group`
   ADD UNIQUE KEY `orderid` (`order_i`,`group_id`);
 
 --
--- Indexes for table `nv4_shops_orders_shipping`
+-- Chỉ mục cho bảng `nv4_shops_orders_shipping`
 --
 ALTER TABLE `nv4_shops_orders_shipping`
   ADD PRIMARY KEY (`id`),
   ADD KEY `add_time` (`add_time`);
 
 --
--- Indexes for table `nv4_shops_point`
+-- Chỉ mục cho bảng `nv4_shops_point`
 --
 ALTER TABLE `nv4_shops_point`
   ADD PRIMARY KEY (`userid`);
 
 --
--- Indexes for table `nv4_shops_point_history`
+-- Chỉ mục cho bảng `nv4_shops_point_history`
 --
 ALTER TABLE `nv4_shops_point_history`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `nv4_shops_review`
+-- Chỉ mục cho bảng `nv4_shops_review`
 --
 ALTER TABLE `nv4_shops_review`
   ADD PRIMARY KEY (`review_id`);
 
 --
--- Indexes for table `nv4_shops_rows`
+-- Chỉ mục cho bảng `nv4_shops_rows`
 --
 ALTER TABLE `nv4_shops_rows`
   ADD PRIMARY KEY (`id`),
@@ -7511,46 +7537,46 @@ ALTER TABLE `nv4_shops_rows`
   ADD KEY `exptime` (`exptime`);
 
 --
--- Indexes for table `nv4_shops_shops`
+-- Chỉ mục cho bảng `nv4_shops_shops`
 --
 ALTER TABLE `nv4_shops_shops`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `nv4_shops_shops_carrier`
+-- Chỉ mục cho bảng `nv4_shops_shops_carrier`
 --
 ALTER TABLE `nv4_shops_shops_carrier`
   ADD UNIQUE KEY `shops_id` (`shops_id`,`carrier_id`);
 
 --
--- Indexes for table `nv4_shops_tabs`
+-- Chỉ mục cho bảng `nv4_shops_tabs`
 --
 ALTER TABLE `nv4_shops_tabs`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `nv4_shops_tags_id_vi`
+-- Chỉ mục cho bảng `nv4_shops_tags_id_vi`
 --
 ALTER TABLE `nv4_shops_tags_id_vi`
   ADD UNIQUE KEY `sid` (`id`,`tid`),
   ADD KEY `tid` (`tid`);
 
 --
--- Indexes for table `nv4_shops_tags_vi`
+-- Chỉ mục cho bảng `nv4_shops_tags_vi`
 --
 ALTER TABLE `nv4_shops_tags_vi`
   ADD PRIMARY KEY (`tid`),
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Indexes for table `nv4_shops_template`
+-- Chỉ mục cho bảng `nv4_shops_template`
 --
 ALTER TABLE `nv4_shops_template`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Indexes for table `nv4_shops_transaction`
+-- Chỉ mục cho bảng `nv4_shops_transaction`
 --
 ALTER TABLE `nv4_shops_transaction`
   ADD PRIMARY KEY (`transaction_id`),
@@ -7558,59 +7584,59 @@ ALTER TABLE `nv4_shops_transaction`
   ADD KEY `payment_id` (`payment_id`);
 
 --
--- Indexes for table `nv4_shops_units`
+-- Chỉ mục cho bảng `nv4_shops_units`
 --
 ALTER TABLE `nv4_shops_units`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `nv4_shops_warehouse`
+-- Chỉ mục cho bảng `nv4_shops_warehouse`
 --
 ALTER TABLE `nv4_shops_warehouse`
   ADD PRIMARY KEY (`wid`);
 
 --
--- Indexes for table `nv4_shops_warehouse_logs`
+-- Chỉ mục cho bảng `nv4_shops_warehouse_logs`
 --
 ALTER TABLE `nv4_shops_warehouse_logs`
   ADD PRIMARY KEY (`logid`),
   ADD KEY `wid` (`wid`);
 
 --
--- Indexes for table `nv4_shops_warehouse_logs_group`
+-- Chỉ mục cho bảng `nv4_shops_warehouse_logs_group`
 --
 ALTER TABLE `nv4_shops_warehouse_logs_group`
   ADD PRIMARY KEY (`id`),
   ADD KEY `logid` (`logid`);
 
 --
--- Indexes for table `nv4_shops_weight_vi`
+-- Chỉ mục cho bảng `nv4_shops_weight_vi`
 --
 ALTER TABLE `nv4_shops_weight_vi`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `code` (`code`);
 
 --
--- Indexes for table `nv4_shops_wishlist`
+-- Chỉ mục cho bảng `nv4_shops_wishlist`
 --
 ALTER TABLE `nv4_shops_wishlist`
   ADD PRIMARY KEY (`wid`);
 
 --
--- Indexes for table `nv4_tuvan_specs`
+-- Chỉ mục cho bảng `nv4_tuvan_specs`
 --
 ALTER TABLE `nv4_tuvan_specs`
   ADD PRIMARY KEY (`product_id`);
 
 --
--- Indexes for table `nv4_upload_dir`
+-- Chỉ mục cho bảng `nv4_upload_dir`
 --
 ALTER TABLE `nv4_upload_dir`
   ADD PRIMARY KEY (`did`),
   ADD UNIQUE KEY `name` (`dirname`);
 
 --
--- Indexes for table `nv4_upload_file`
+-- Chỉ mục cho bảng `nv4_upload_file`
 --
 ALTER TABLE `nv4_upload_file`
   ADD UNIQUE KEY `did` (`did`,`title`),
@@ -7618,7 +7644,7 @@ ALTER TABLE `nv4_upload_file`
   ADD KEY `type` (`type`);
 
 --
--- Indexes for table `nv4_users`
+-- Chỉ mục cho bảng `nv4_users`
 --
 ALTER TABLE `nv4_users`
   ADD PRIMARY KEY (`userid`),
@@ -7628,32 +7654,32 @@ ALTER TABLE `nv4_users`
   ADD KEY `idsite` (`idsite`);
 
 --
--- Indexes for table `nv4_users_backupcodes`
+-- Chỉ mục cho bảng `nv4_users_backupcodes`
 --
 ALTER TABLE `nv4_users_backupcodes`
   ADD UNIQUE KEY `userid` (`userid`,`code`);
 
 --
--- Indexes for table `nv4_users_config`
+-- Chỉ mục cho bảng `nv4_users_config`
 --
 ALTER TABLE `nv4_users_config`
   ADD PRIMARY KEY (`config`);
 
 --
--- Indexes for table `nv4_users_edit`
+-- Chỉ mục cho bảng `nv4_users_edit`
 --
 ALTER TABLE `nv4_users_edit`
   ADD PRIMARY KEY (`userid`);
 
 --
--- Indexes for table `nv4_users_field`
+-- Chỉ mục cho bảng `nv4_users_field`
 --
 ALTER TABLE `nv4_users_field`
   ADD PRIMARY KEY (`fid`),
   ADD UNIQUE KEY `field` (`field`);
 
 --
--- Indexes for table `nv4_users_groups`
+-- Chỉ mục cho bảng `nv4_users_groups`
 --
 ALTER TABLE `nv4_users_groups`
   ADD PRIMARY KEY (`group_id`),
@@ -7661,25 +7687,25 @@ ALTER TABLE `nv4_users_groups`
   ADD KEY `exp_time` (`exp_time`);
 
 --
--- Indexes for table `nv4_users_groups_detail`
+-- Chỉ mục cho bảng `nv4_users_groups_detail`
 --
 ALTER TABLE `nv4_users_groups_detail`
   ADD UNIQUE KEY `group_id_lang` (`lang`,`group_id`);
 
 --
--- Indexes for table `nv4_users_groups_users`
+-- Chỉ mục cho bảng `nv4_users_groups_users`
 --
 ALTER TABLE `nv4_users_groups_users`
   ADD PRIMARY KEY (`group_id`,`userid`);
 
 --
--- Indexes for table `nv4_users_info`
+-- Chỉ mục cho bảng `nv4_users_info`
 --
 ALTER TABLE `nv4_users_info`
   ADD PRIMARY KEY (`userid`);
 
 --
--- Indexes for table `nv4_users_openid`
+-- Chỉ mục cho bảng `nv4_users_openid`
 --
 ALTER TABLE `nv4_users_openid`
   ADD UNIQUE KEY `opid` (`openid`,`opid`),
@@ -7687,14 +7713,14 @@ ALTER TABLE `nv4_users_openid`
   ADD KEY `email` (`email`);
 
 --
--- Indexes for table `nv4_users_question`
+-- Chỉ mục cho bảng `nv4_users_question`
 --
 ALTER TABLE `nv4_users_question`
   ADD PRIMARY KEY (`qid`),
   ADD UNIQUE KEY `title` (`title`,`lang`);
 
 --
--- Indexes for table `nv4_users_reg`
+-- Chỉ mục cho bảng `nv4_users_reg`
 --
 ALTER TABLE `nv4_users_reg`
   ADD PRIMARY KEY (`userid`),
@@ -7703,27 +7729,27 @@ ALTER TABLE `nv4_users_reg`
   ADD UNIQUE KEY `email` (`email`);
 
 --
--- Indexes for table `nv4_vi_about`
+-- Chỉ mục cho bảng `nv4_vi_about`
 --
 ALTER TABLE `nv4_vi_about`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Indexes for table `nv4_vi_about_config`
+-- Chỉ mục cho bảng `nv4_vi_about_config`
 --
 ALTER TABLE `nv4_vi_about_config`
   ADD UNIQUE KEY `config_name` (`config_name`);
 
 --
--- Indexes for table `nv4_vi_baohanh_history`
+-- Chỉ mục cho bảng `nv4_vi_baohanh_history`
 --
 ALTER TABLE `nv4_vi_baohanh_history`
   ADD PRIMARY KEY (`id`),
   ADD KEY `warranty_id` (`warranty_id`,`service_date`);
 
 --
--- Indexes for table `nv4_vi_baohanh_requests`
+-- Chỉ mục cho bảng `nv4_vi_baohanh_requests`
 --
 ALTER TABLE `nv4_vi_baohanh_requests`
   ADD PRIMARY KEY (`id`),
@@ -7731,20 +7757,20 @@ ALTER TABLE `nv4_vi_baohanh_requests`
   ADD KEY `status_created` (`status`,`created_at`);
 
 --
--- Indexes for table `nv4_vi_baohanh_request_meta`
+-- Chỉ mục cho bảng `nv4_vi_baohanh_request_meta`
 --
 ALTER TABLE `nv4_vi_baohanh_request_meta`
   ADD PRIMARY KEY (`request_id`);
 
 --
--- Indexes for table `nv4_vi_baohanh_warranties`
+-- Chỉ mục cho bảng `nv4_vi_baohanh_warranties`
 --
 ALTER TABLE `nv4_vi_baohanh_warranties`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `machine_code` (`machine_code`);
 
 --
--- Indexes for table `nv4_vi_blocks_groups`
+-- Chỉ mục cho bảng `nv4_vi_blocks_groups`
 --
 ALTER TABLE `nv4_vi_blocks_groups`
   ADD PRIMARY KEY (`bid`),
@@ -7754,13 +7780,13 @@ ALTER TABLE `nv4_vi_blocks_groups`
   ADD KEY `exp_time` (`exp_time`);
 
 --
--- Indexes for table `nv4_vi_blocks_weight`
+-- Chỉ mục cho bảng `nv4_vi_blocks_weight`
 --
 ALTER TABLE `nv4_vi_blocks_weight`
   ADD UNIQUE KEY `bid` (`bid`,`func_id`);
 
 --
--- Indexes for table `nv4_vi_comment`
+-- Chỉ mục cho bảng `nv4_vi_comment`
 --
 ALTER TABLE `nv4_vi_comment`
   ADD PRIMARY KEY (`cid`),
@@ -7768,7 +7794,7 @@ ALTER TABLE `nv4_vi_comment`
   ADD KEY `post_time` (`post_time`);
 
 --
--- Indexes for table `nv4_vi_contact_department`
+-- Chỉ mục cho bảng `nv4_vi_contact_department`
 --
 ALTER TABLE `nv4_vi_contact_department`
   ADD PRIMARY KEY (`id`),
@@ -7776,53 +7802,53 @@ ALTER TABLE `nv4_vi_contact_department`
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Indexes for table `nv4_vi_contact_reply`
+-- Chỉ mục cho bảng `nv4_vi_contact_reply`
 --
 ALTER TABLE `nv4_vi_contact_reply`
   ADD PRIMARY KEY (`rid`),
   ADD KEY `id` (`id`);
 
 --
--- Indexes for table `nv4_vi_contact_send`
+-- Chỉ mục cho bảng `nv4_vi_contact_send`
 --
 ALTER TABLE `nv4_vi_contact_send`
   ADD PRIMARY KEY (`id`),
   ADD KEY `sender_name` (`sender_name`);
 
 --
--- Indexes for table `nv4_vi_contact_supporter`
+-- Chỉ mục cho bảng `nv4_vi_contact_supporter`
 --
 ALTER TABLE `nv4_vi_contact_supporter`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `nv4_vi_freecontent_blocks`
+-- Chỉ mục cho bảng `nv4_vi_freecontent_blocks`
 --
 ALTER TABLE `nv4_vi_freecontent_blocks`
   ADD PRIMARY KEY (`bid`);
 
 --
--- Indexes for table `nv4_vi_freecontent_rows`
+-- Chỉ mục cho bảng `nv4_vi_freecontent_rows`
 --
 ALTER TABLE `nv4_vi_freecontent_rows`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `nv4_vi_menu`
+-- Chỉ mục cho bảng `nv4_vi_menu`
 --
 ALTER TABLE `nv4_vi_menu`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `title` (`title`);
 
 --
--- Indexes for table `nv4_vi_menu_rows`
+-- Chỉ mục cho bảng `nv4_vi_menu_rows`
 --
 ALTER TABLE `nv4_vi_menu_rows`
   ADD PRIMARY KEY (`id`),
   ADD KEY `parentid` (`parentid`,`mid`);
 
 --
--- Indexes for table `nv4_vi_modblocks`
+-- Chỉ mục cho bảng `nv4_vi_modblocks`
 --
 ALTER TABLE `nv4_vi_modblocks`
   ADD UNIQUE KEY `modblock` (`module_name`,`tag`),
@@ -7830,7 +7856,7 @@ ALTER TABLE `nv4_vi_modblocks`
   ADD KEY `tag` (`tag`);
 
 --
--- Indexes for table `nv4_vi_modfuncs`
+-- Chỉ mục cho bảng `nv4_vi_modfuncs`
 --
 ALTER TABLE `nv4_vi_modfuncs`
   ADD PRIMARY KEY (`func_id`),
@@ -7838,19 +7864,19 @@ ALTER TABLE `nv4_vi_modfuncs`
   ADD UNIQUE KEY `alias` (`alias`,`in_module`);
 
 --
--- Indexes for table `nv4_vi_modthemes`
+-- Chỉ mục cho bảng `nv4_vi_modthemes`
 --
 ALTER TABLE `nv4_vi_modthemes`
   ADD UNIQUE KEY `func_id` (`func_id`,`layout`,`theme`);
 
 --
--- Indexes for table `nv4_vi_modules`
+-- Chỉ mục cho bảng `nv4_vi_modules`
 --
 ALTER TABLE `nv4_vi_modules`
   ADD PRIMARY KEY (`title`);
 
 --
--- Indexes for table `nv4_vi_news_1`
+-- Chỉ mục cho bảng `nv4_vi_news_1`
 --
 ALTER TABLE `nv4_vi_news_1`
   ADD PRIMARY KEY (`id`),
@@ -7866,7 +7892,7 @@ ALTER TABLE `nv4_vi_news_1`
   ADD KEY `status` (`status`);
 
 --
--- Indexes for table `nv4_vi_news_2`
+-- Chỉ mục cho bảng `nv4_vi_news_2`
 --
 ALTER TABLE `nv4_vi_news_2`
   ADD PRIMARY KEY (`id`),
@@ -7882,7 +7908,7 @@ ALTER TABLE `nv4_vi_news_2`
   ADD KEY `status` (`status`);
 
 --
--- Indexes for table `nv4_vi_news_3`
+-- Chỉ mục cho bảng `nv4_vi_news_3`
 --
 ALTER TABLE `nv4_vi_news_3`
   ADD PRIMARY KEY (`id`),
@@ -7898,7 +7924,7 @@ ALTER TABLE `nv4_vi_news_3`
   ADD KEY `status` (`status`);
 
 --
--- Indexes for table `nv4_vi_news_4`
+-- Chỉ mục cho bảng `nv4_vi_news_4`
 --
 ALTER TABLE `nv4_vi_news_4`
   ADD PRIMARY KEY (`id`),
@@ -7914,7 +7940,7 @@ ALTER TABLE `nv4_vi_news_4`
   ADD KEY `status` (`status`);
 
 --
--- Indexes for table `nv4_vi_news_5`
+-- Chỉ mục cho bảng `nv4_vi_news_5`
 --
 ALTER TABLE `nv4_vi_news_5`
   ADD PRIMARY KEY (`id`),
@@ -7930,7 +7956,7 @@ ALTER TABLE `nv4_vi_news_5`
   ADD KEY `status` (`status`);
 
 --
--- Indexes for table `nv4_vi_news_6`
+-- Chỉ mục cho bảng `nv4_vi_news_6`
 --
 ALTER TABLE `nv4_vi_news_6`
   ADD PRIMARY KEY (`id`),
@@ -7946,7 +7972,7 @@ ALTER TABLE `nv4_vi_news_6`
   ADD KEY `status` (`status`);
 
 --
--- Indexes for table `nv4_vi_news_7`
+-- Chỉ mục cho bảng `nv4_vi_news_7`
 --
 ALTER TABLE `nv4_vi_news_7`
   ADD PRIMARY KEY (`id`),
@@ -7962,13 +7988,13 @@ ALTER TABLE `nv4_vi_news_7`
   ADD KEY `status` (`status`);
 
 --
--- Indexes for table `nv4_vi_news_admins`
+-- Chỉ mục cho bảng `nv4_vi_news_admins`
 --
 ALTER TABLE `nv4_vi_news_admins`
   ADD UNIQUE KEY `userid` (`userid`,`catid`);
 
 --
--- Indexes for table `nv4_vi_news_author`
+-- Chỉ mục cho bảng `nv4_vi_news_author`
 --
 ALTER TABLE `nv4_vi_news_author`
   ADD PRIMARY KEY (`id`),
@@ -7976,7 +8002,7 @@ ALTER TABLE `nv4_vi_news_author`
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Indexes for table `nv4_vi_news_authorlist`
+-- Chỉ mục cho bảng `nv4_vi_news_authorlist`
 --
 ALTER TABLE `nv4_vi_news_authorlist`
   ADD UNIQUE KEY `id_aid` (`id`,`aid`),
@@ -7984,13 +8010,13 @@ ALTER TABLE `nv4_vi_news_authorlist`
   ADD KEY `alias` (`alias`);
 
 --
--- Indexes for table `nv4_vi_news_block`
+-- Chỉ mục cho bảng `nv4_vi_news_block`
 --
 ALTER TABLE `nv4_vi_news_block`
   ADD UNIQUE KEY `bid` (`bid`,`id`);
 
 --
--- Indexes for table `nv4_vi_news_block_cat`
+-- Chỉ mục cho bảng `nv4_vi_news_block_cat`
 --
 ALTER TABLE `nv4_vi_news_block_cat`
   ADD PRIMARY KEY (`bid`),
@@ -7998,7 +8024,7 @@ ALTER TABLE `nv4_vi_news_block_cat`
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Indexes for table `nv4_vi_news_cat`
+-- Chỉ mục cho bảng `nv4_vi_news_cat`
 --
 ALTER TABLE `nv4_vi_news_cat`
   ADD PRIMARY KEY (`catid`),
@@ -8007,19 +8033,19 @@ ALTER TABLE `nv4_vi_news_cat`
   ADD KEY `status` (`status`);
 
 --
--- Indexes for table `nv4_vi_news_config_post`
+-- Chỉ mục cho bảng `nv4_vi_news_config_post`
 --
 ALTER TABLE `nv4_vi_news_config_post`
   ADD PRIMARY KEY (`group_id`);
 
 --
--- Indexes for table `nv4_vi_news_detail`
+-- Chỉ mục cho bảng `nv4_vi_news_detail`
 --
 ALTER TABLE `nv4_vi_news_detail`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `nv4_vi_news_logs`
+-- Chỉ mục cho bảng `nv4_vi_news_logs`
 --
 ALTER TABLE `nv4_vi_news_logs`
   ADD PRIMARY KEY (`id`),
@@ -8029,7 +8055,7 @@ ALTER TABLE `nv4_vi_news_logs`
   ADD KEY `userid` (`userid`);
 
 --
--- Indexes for table `nv4_vi_news_rows`
+-- Chỉ mục cho bảng `nv4_vi_news_rows`
 --
 ALTER TABLE `nv4_vi_news_rows`
   ADD PRIMARY KEY (`id`),
@@ -8045,7 +8071,7 @@ ALTER TABLE `nv4_vi_news_rows`
   ADD KEY `status` (`status`);
 
 --
--- Indexes for table `nv4_vi_news_row_histories`
+-- Chỉ mục cho bảng `nv4_vi_news_row_histories`
 --
 ALTER TABLE `nv4_vi_news_row_histories`
   ADD PRIMARY KEY (`id`),
@@ -8054,34 +8080,34 @@ ALTER TABLE `nv4_vi_news_row_histories`
   ADD KEY `admin_id` (`admin_id`);
 
 --
--- Indexes for table `nv4_vi_news_sources`
+-- Chỉ mục cho bảng `nv4_vi_news_sources`
 --
 ALTER TABLE `nv4_vi_news_sources`
   ADD PRIMARY KEY (`sourceid`),
   ADD UNIQUE KEY `title` (`title`);
 
 --
--- Indexes for table `nv4_vi_news_tags`
+-- Chỉ mục cho bảng `nv4_vi_news_tags`
 --
 ALTER TABLE `nv4_vi_news_tags`
   ADD PRIMARY KEY (`tid`),
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Indexes for table `nv4_vi_news_tags_id`
+-- Chỉ mục cho bảng `nv4_vi_news_tags_id`
 --
 ALTER TABLE `nv4_vi_news_tags_id`
   ADD UNIQUE KEY `id_tid` (`id`,`tid`),
   ADD KEY `tid` (`tid`);
 
 --
--- Indexes for table `nv4_vi_news_tmp`
+-- Chỉ mục cho bảng `nv4_vi_news_tmp`
 --
 ALTER TABLE `nv4_vi_news_tmp`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `nv4_vi_news_topics`
+-- Chỉ mục cho bảng `nv4_vi_news_topics`
 --
 ALTER TABLE `nv4_vi_news_topics`
   ADD PRIMARY KEY (`topicid`),
@@ -8089,7 +8115,7 @@ ALTER TABLE `nv4_vi_news_topics`
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Indexes for table `nv4_vi_news_voices`
+-- Chỉ mục cho bảng `nv4_vi_news_voices`
 --
 ALTER TABLE `nv4_vi_news_voices`
   ADD PRIMARY KEY (`id`),
@@ -8098,27 +8124,27 @@ ALTER TABLE `nv4_vi_news_voices`
   ADD KEY `status` (`status`);
 
 --
--- Indexes for table `nv4_vi_page`
+-- Chỉ mục cho bảng `nv4_vi_page`
 --
 ALTER TABLE `nv4_vi_page`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Indexes for table `nv4_vi_page_config`
+-- Chỉ mục cho bảng `nv4_vi_page_config`
 --
 ALTER TABLE `nv4_vi_page_config`
   ADD UNIQUE KEY `config_name` (`config_name`);
 
 --
--- Indexes for table `nv4_vi_referer_stats`
+-- Chỉ mục cho bảng `nv4_vi_referer_stats`
 --
 ALTER TABLE `nv4_vi_referer_stats`
   ADD UNIQUE KEY `host` (`host`),
   ADD KEY `total` (`total`);
 
 --
--- Indexes for table `nv4_vi_searchkeys`
+-- Chỉ mục cho bảng `nv4_vi_searchkeys`
 --
 ALTER TABLE `nv4_vi_searchkeys`
   ADD KEY `id` (`id`),
@@ -8126,591 +8152,591 @@ ALTER TABLE `nv4_vi_searchkeys`
   ADD KEY `search_engine` (`search_engine`);
 
 --
--- Indexes for table `nv4_vi_siteterms`
+-- Chỉ mục cho bảng `nv4_vi_siteterms`
 --
 ALTER TABLE `nv4_vi_siteterms`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `alias` (`alias`);
 
 --
--- Indexes for table `nv4_vi_siteterms_config`
+-- Chỉ mục cho bảng `nv4_vi_siteterms_config`
 --
 ALTER TABLE `nv4_vi_siteterms_config`
   ADD UNIQUE KEY `config_name` (`config_name`);
 
 --
--- Indexes for table `nv4_vi_tragop_orders`
+-- Chỉ mục cho bảng `nv4_vi_tragop_orders`
 --
 ALTER TABLE `nv4_vi_tragop_orders`
   ADD PRIMARY KEY (`id`);
 
 --
--- Indexes for table `nv4_vi_tuvan_log`
+-- Chỉ mục cho bảng `nv4_vi_tuvan_log`
 --
 ALTER TABLE `nv4_vi_tuvan_log`
   ADD PRIMARY KEY (`id`),
   ADD KEY `addtime` (`addtime`);
 
 --
--- Indexes for table `nv4_vi_voting`
+-- Chỉ mục cho bảng `nv4_vi_voting`
 --
 ALTER TABLE `nv4_vi_voting`
   ADD PRIMARY KEY (`vid`),
   ADD UNIQUE KEY `question` (`question`);
 
 --
--- Indexes for table `nv4_vi_voting_rows`
+-- Chỉ mục cho bảng `nv4_vi_voting_rows`
 --
 ALTER TABLE `nv4_vi_voting_rows`
   ADD PRIMARY KEY (`id`),
   ADD UNIQUE KEY `vid` (`vid`,`title`);
 
 --
--- Indexes for table `nv4_vi_voting_voted`
+-- Chỉ mục cho bảng `nv4_vi_voting_voted`
 --
 ALTER TABLE `nv4_vi_voting_voted`
   ADD UNIQUE KEY `vid` (`vid`);
 
 --
--- AUTO_INCREMENT for dumped tables
+-- AUTO_INCREMENT cho các bảng đã đổ
 --
 
 --
--- AUTO_INCREMENT for table `nv4_authors_api_role`
+-- AUTO_INCREMENT cho bảng `nv4_authors_api_role`
 --
 ALTER TABLE `nv4_authors_api_role`
   MODIFY `role_id` smallint(4) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_authors_config`
+-- AUTO_INCREMENT cho bảng `nv4_authors_config`
 --
 ALTER TABLE `nv4_authors_config`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_authors_module`
+-- AUTO_INCREMENT cho bảng `nv4_authors_module`
 --
 ALTER TABLE `nv4_authors_module`
   MODIFY `mid` mediumint(8) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=13;
 
 --
--- AUTO_INCREMENT for table `nv4_authors_oauth`
+-- AUTO_INCREMENT cho bảng `nv4_authors_oauth`
 --
 ALTER TABLE `nv4_authors_oauth`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_banners_click`
+-- AUTO_INCREMENT cho bảng `nv4_banners_click`
 --
 ALTER TABLE `nv4_banners_click`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
--- AUTO_INCREMENT for table `nv4_banners_plans`
+-- AUTO_INCREMENT cho bảng `nv4_banners_plans`
 --
 ALTER TABLE `nv4_banners_plans`
   MODIFY `id` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
--- AUTO_INCREMENT for table `nv4_banners_rows`
+-- AUTO_INCREMENT cho bảng `nv4_banners_rows`
 --
 ALTER TABLE `nv4_banners_rows`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT for table `nv4_cronjobs`
+-- AUTO_INCREMENT cho bảng `nv4_cronjobs`
 --
 ALTER TABLE `nv4_cronjobs`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
 
 --
--- AUTO_INCREMENT for table `nv4_extension_files`
+-- AUTO_INCREMENT cho bảng `nv4_extension_files`
 --
 ALTER TABLE `nv4_extension_files`
   MODIFY `idfile` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=285;
 
 --
--- AUTO_INCREMENT for table `nv4_ips`
+-- AUTO_INCREMENT cho bảng `nv4_ips`
 --
 ALTER TABLE `nv4_ips`
   MODIFY `id` mediumint(8) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
--- AUTO_INCREMENT for table `nv4_language`
+-- AUTO_INCREMENT cho bảng `nv4_language`
 --
 ALTER TABLE `nv4_language`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_language_file`
+-- AUTO_INCREMENT cho bảng `nv4_language_file`
 --
 ALTER TABLE `nv4_language_file`
   MODIFY `idfile` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_logs`
+-- AUTO_INCREMENT cho bảng `nv4_logs`
 --
 ALTER TABLE `nv4_logs`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=195;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=200;
 
 --
--- AUTO_INCREMENT for table `nv4_notification`
+-- AUTO_INCREMENT cho bảng `nv4_notification`
 --
 ALTER TABLE `nv4_notification`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
 
 --
--- AUTO_INCREMENT for table `nv4_plugin`
+-- AUTO_INCREMENT cho bảng `nv4_plugin`
 --
 ALTER TABLE `nv4_plugin`
   MODIFY `pid` tinyint(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_block_cat`
+-- AUTO_INCREMENT cho bảng `nv4_shops_block_cat`
 --
 ALTER TABLE `nv4_shops_block_cat`
   MODIFY `bid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_carrier`
+-- AUTO_INCREMENT cho bảng `nv4_shops_carrier`
 --
 ALTER TABLE `nv4_shops_carrier`
   MODIFY `id` tinyint(3) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_carrier_config`
+-- AUTO_INCREMENT cho bảng `nv4_shops_carrier_config`
 --
 ALTER TABLE `nv4_shops_carrier_config`
   MODIFY `id` tinyint(3) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_carrier_config_items`
+-- AUTO_INCREMENT cho bảng `nv4_shops_carrier_config_items`
 --
 ALTER TABLE `nv4_shops_carrier_config_items`
   MODIFY `id` smallint(4) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_catalogs`
+-- AUTO_INCREMENT cho bảng `nv4_shops_catalogs`
 --
 ALTER TABLE `nv4_shops_catalogs`
   MODIFY `catid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=23;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_coupons`
+-- AUTO_INCREMENT cho bảng `nv4_shops_coupons`
 --
 ALTER TABLE `nv4_shops_coupons`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_coupons_history`
+-- AUTO_INCREMENT cho bảng `nv4_shops_coupons_history`
 --
 ALTER TABLE `nv4_shops_coupons_history`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_discounts`
+-- AUTO_INCREMENT cho bảng `nv4_shops_discounts`
 --
 ALTER TABLE `nv4_shops_discounts`
   MODIFY `did` smallint(6) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_field`
+-- AUTO_INCREMENT cho bảng `nv4_shops_field`
 --
 ALTER TABLE `nv4_shops_field`
   MODIFY `fid` mediumint(8) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_field_value_vi`
+-- AUTO_INCREMENT cho bảng `nv4_shops_field_value_vi`
 --
 ALTER TABLE `nv4_shops_field_value_vi`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_files`
+-- AUTO_INCREMENT cho bảng `nv4_shops_files`
 --
 ALTER TABLE `nv4_shops_files`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_group`
+-- AUTO_INCREMENT cho bảng `nv4_shops_group`
 --
 ALTER TABLE `nv4_shops_group`
   MODIFY `groupid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=58;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_location`
+-- AUTO_INCREMENT cho bảng `nv4_shops_location`
 --
 ALTER TABLE `nv4_shops_location`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_orders`
+-- AUTO_INCREMENT cho bảng `nv4_shops_orders`
 --
 ALTER TABLE `nv4_shops_orders`
   MODIFY `order_id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_orders_id`
+-- AUTO_INCREMENT cho bảng `nv4_shops_orders_id`
 --
 ALTER TABLE `nv4_shops_orders_id`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_orders_shipping`
+-- AUTO_INCREMENT cho bảng `nv4_shops_orders_shipping`
 --
 ALTER TABLE `nv4_shops_orders_shipping`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_point_history`
+-- AUTO_INCREMENT cho bảng `nv4_shops_point_history`
 --
 ALTER TABLE `nv4_shops_point_history`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_review`
+-- AUTO_INCREMENT cho bảng `nv4_shops_review`
 --
 ALTER TABLE `nv4_shops_review`
   MODIFY `review_id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_rows`
+-- AUTO_INCREMENT cho bảng `nv4_shops_rows`
 --
 ALTER TABLE `nv4_shops_rows`
-  MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=30;
+  MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=50;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_shops`
+-- AUTO_INCREMENT cho bảng `nv4_shops_shops`
 --
 ALTER TABLE `nv4_shops_shops`
   MODIFY `id` tinyint(3) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_tabs`
+-- AUTO_INCREMENT cho bảng `nv4_shops_tabs`
 --
 ALTER TABLE `nv4_shops_tabs`
   MODIFY `id` int(3) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_tags_vi`
+-- AUTO_INCREMENT cho bảng `nv4_shops_tags_vi`
 --
 ALTER TABLE `nv4_shops_tags_vi`
   MODIFY `tid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_template`
+-- AUTO_INCREMENT cho bảng `nv4_shops_template`
 --
 ALTER TABLE `nv4_shops_template`
   MODIFY `id` mediumint(8) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_transaction`
+-- AUTO_INCREMENT cho bảng `nv4_shops_transaction`
 --
 ALTER TABLE `nv4_shops_transaction`
   MODIFY `transaction_id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_units`
+-- AUTO_INCREMENT cho bảng `nv4_shops_units`
 --
 ALTER TABLE `nv4_shops_units`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_warehouse`
+-- AUTO_INCREMENT cho bảng `nv4_shops_warehouse`
 --
 ALTER TABLE `nv4_shops_warehouse`
   MODIFY `wid` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=12;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_warehouse_logs`
+-- AUTO_INCREMENT cho bảng `nv4_shops_warehouse_logs`
 --
 ALTER TABLE `nv4_shops_warehouse_logs`
   MODIFY `logid` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=12;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_warehouse_logs_group`
+-- AUTO_INCREMENT cho bảng `nv4_shops_warehouse_logs_group`
 --
 ALTER TABLE `nv4_shops_warehouse_logs_group`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_weight_vi`
+-- AUTO_INCREMENT cho bảng `nv4_shops_weight_vi`
 --
 ALTER TABLE `nv4_shops_weight_vi`
   MODIFY `id` tinyint(2) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT for table `nv4_shops_wishlist`
+-- AUTO_INCREMENT cho bảng `nv4_shops_wishlist`
 --
 ALTER TABLE `nv4_shops_wishlist`
   MODIFY `wid` smallint(6) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_upload_dir`
+-- AUTO_INCREMENT cho bảng `nv4_upload_dir`
 --
 ALTER TABLE `nv4_upload_dir`
   MODIFY `did` mediumint(8) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=22;
 
 --
--- AUTO_INCREMENT for table `nv4_users`
+-- AUTO_INCREMENT cho bảng `nv4_users`
 --
 ALTER TABLE `nv4_users`
   MODIFY `userid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT for table `nv4_users_backupcodes`
+-- AUTO_INCREMENT cho bảng `nv4_users_backupcodes`
 --
 ALTER TABLE `nv4_users_backupcodes`
   MODIFY `userid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_users_field`
+-- AUTO_INCREMENT cho bảng `nv4_users_field`
 --
 ALTER TABLE `nv4_users_field`
   MODIFY `fid` mediumint(8) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
 
 --
--- AUTO_INCREMENT for table `nv4_users_groups`
+-- AUTO_INCREMENT cho bảng `nv4_users_groups`
 --
 ALTER TABLE `nv4_users_groups`
   MODIFY `group_id` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=13;
 
 --
--- AUTO_INCREMENT for table `nv4_users_question`
+-- AUTO_INCREMENT cho bảng `nv4_users_question`
 --
 ALTER TABLE `nv4_users_question`
   MODIFY `qid` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
 
 --
--- AUTO_INCREMENT for table `nv4_users_reg`
+-- AUTO_INCREMENT cho bảng `nv4_users_reg`
 --
 ALTER TABLE `nv4_users_reg`
   MODIFY `userid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_about`
+-- AUTO_INCREMENT cho bảng `nv4_vi_about`
 --
 ALTER TABLE `nv4_vi_about`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_baohanh_history`
+-- AUTO_INCREMENT cho bảng `nv4_vi_baohanh_history`
 --
 ALTER TABLE `nv4_vi_baohanh_history`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_baohanh_requests`
+-- AUTO_INCREMENT cho bảng `nv4_vi_baohanh_requests`
 --
 ALTER TABLE `nv4_vi_baohanh_requests`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_baohanh_warranties`
+-- AUTO_INCREMENT cho bảng `nv4_vi_baohanh_warranties`
 --
 ALTER TABLE `nv4_vi_baohanh_warranties`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_blocks_groups`
+-- AUTO_INCREMENT cho bảng `nv4_vi_blocks_groups`
 --
 ALTER TABLE `nv4_vi_blocks_groups`
   MODIFY `bid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=37;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_comment`
+-- AUTO_INCREMENT cho bảng `nv4_vi_comment`
 --
 ALTER TABLE `nv4_vi_comment`
   MODIFY `cid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_contact_department`
+-- AUTO_INCREMENT cho bảng `nv4_vi_contact_department`
 --
 ALTER TABLE `nv4_vi_contact_department`
   MODIFY `id` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_contact_reply`
+-- AUTO_INCREMENT cho bảng `nv4_vi_contact_reply`
 --
 ALTER TABLE `nv4_vi_contact_reply`
   MODIFY `rid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_contact_send`
+-- AUTO_INCREMENT cho bảng `nv4_vi_contact_send`
 --
 ALTER TABLE `nv4_vi_contact_send`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_contact_supporter`
+-- AUTO_INCREMENT cho bảng `nv4_vi_contact_supporter`
 --
 ALTER TABLE `nv4_vi_contact_supporter`
   MODIFY `id` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_freecontent_blocks`
+-- AUTO_INCREMENT cho bảng `nv4_vi_freecontent_blocks`
 --
 ALTER TABLE `nv4_vi_freecontent_blocks`
   MODIFY `bid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_freecontent_rows`
+-- AUTO_INCREMENT cho bảng `nv4_vi_freecontent_rows`
 --
 ALTER TABLE `nv4_vi_freecontent_rows`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_menu`
+-- AUTO_INCREMENT cho bảng `nv4_vi_menu`
 --
 ALTER TABLE `nv4_vi_menu`
   MODIFY `id` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_menu_rows`
+-- AUTO_INCREMENT cho bảng `nv4_vi_menu_rows`
 --
 ALTER TABLE `nv4_vi_menu_rows`
   MODIFY `id` mediumint(5) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=402;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_modfuncs`
+-- AUTO_INCREMENT cho bảng `nv4_vi_modfuncs`
 --
 ALTER TABLE `nv4_vi_modfuncs`
   MODIFY `func_id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=98;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_news_1`
+-- AUTO_INCREMENT cho bảng `nv4_vi_news_1`
 --
 ALTER TABLE `nv4_vi_news_1`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=13;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_news_2`
+-- AUTO_INCREMENT cho bảng `nv4_vi_news_2`
 --
 ALTER TABLE `nv4_vi_news_2`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_news_3`
+-- AUTO_INCREMENT cho bảng `nv4_vi_news_3`
 --
 ALTER TABLE `nv4_vi_news_3`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=13;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_news_4`
+-- AUTO_INCREMENT cho bảng `nv4_vi_news_4`
 --
 ALTER TABLE `nv4_vi_news_4`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_news_5`
+-- AUTO_INCREMENT cho bảng `nv4_vi_news_5`
 --
 ALTER TABLE `nv4_vi_news_5`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_news_6`
+-- AUTO_INCREMENT cho bảng `nv4_vi_news_6`
 --
 ALTER TABLE `nv4_vi_news_6`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_news_7`
+-- AUTO_INCREMENT cho bảng `nv4_vi_news_7`
 --
 ALTER TABLE `nv4_vi_news_7`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_news_author`
+-- AUTO_INCREMENT cho bảng `nv4_vi_news_author`
 --
 ALTER TABLE `nv4_vi_news_author`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_news_block_cat`
+-- AUTO_INCREMENT cho bảng `nv4_vi_news_block_cat`
 --
 ALTER TABLE `nv4_vi_news_block_cat`
   MODIFY `bid` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_news_cat`
+-- AUTO_INCREMENT cho bảng `nv4_vi_news_cat`
 --
 ALTER TABLE `nv4_vi_news_cat`
   MODIFY `catid` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_news_logs`
+-- AUTO_INCREMENT cho bảng `nv4_vi_news_logs`
 --
 ALTER TABLE `nv4_vi_news_logs`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_news_rows`
+-- AUTO_INCREMENT cho bảng `nv4_vi_news_rows`
 --
 ALTER TABLE `nv4_vi_news_rows`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_news_row_histories`
+-- AUTO_INCREMENT cho bảng `nv4_vi_news_row_histories`
 --
 ALTER TABLE `nv4_vi_news_row_histories`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_news_sources`
+-- AUTO_INCREMENT cho bảng `nv4_vi_news_sources`
 --
 ALTER TABLE `nv4_vi_news_sources`
   MODIFY `sourceid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_news_tags`
+-- AUTO_INCREMENT cho bảng `nv4_vi_news_tags`
 --
 ALTER TABLE `nv4_vi_news_tags`
   MODIFY `tid` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=43;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_news_topics`
+-- AUTO_INCREMENT cho bảng `nv4_vi_news_topics`
 --
 ALTER TABLE `nv4_vi_news_topics`
   MODIFY `topicid` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_news_voices`
+-- AUTO_INCREMENT cho bảng `nv4_vi_news_voices`
 --
 ALTER TABLE `nv4_vi_news_voices`
   MODIFY `id` smallint(4) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_page`
+-- AUTO_INCREMENT cho bảng `nv4_vi_page`
 --
 ALTER TABLE `nv4_vi_page`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_siteterms`
+-- AUTO_INCREMENT cho bảng `nv4_vi_siteterms`
 --
 ALTER TABLE `nv4_vi_siteterms`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_tragop_orders`
+-- AUTO_INCREMENT cho bảng `nv4_vi_tragop_orders`
 --
 ALTER TABLE `nv4_vi_tragop_orders`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_tuvan_log`
+-- AUTO_INCREMENT cho bảng `nv4_vi_tuvan_log`
 --
 ALTER TABLE `nv4_vi_tuvan_log`
   MODIFY `id` int(11) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=23;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_voting`
+-- AUTO_INCREMENT cho bảng `nv4_vi_voting`
 --
 ALTER TABLE `nv4_vi_voting`
   MODIFY `vid` smallint(5) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
--- AUTO_INCREMENT for table `nv4_vi_voting_rows`
+-- AUTO_INCREMENT cho bảng `nv4_vi_voting_rows`
 --
 ALTER TABLE `nv4_vi_voting_rows`
   MODIFY `id` mediumint(8) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=14;
