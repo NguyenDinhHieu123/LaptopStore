@@ -89,23 +89,30 @@ function tuvan_product_url($p)
 }
 
 /**
- * Duong dan anh dai dien san pham, hoac chuoi rong neu khong co anh
+ * Duong dan anh dai dien san pham, hoac chuoi rong neu khong co anh.
+ * Lam giong Shops: homeimgfile la ten file, homeimgthumb la CO (khong phai duong dan):
+ *   0 = khong co anh, 1 = anh thu nho (thu muc files), 2 = anh goc (thu muc uploads), 3 = homeimgfile la dia chi URL.
  */
 function tuvan_product_image($p)
 {
-    $img = !empty($p['homeimgthumb']) ? $p['homeimgthumb'] : $p['homeimgfile'];
-    if (empty($img) or $img === '0') {
+    $file = trim((string) ($p['homeimgfile'] ?? ''));
+    $flag = (int) ($p['homeimgthumb'] ?? 0);
+    if ($file === '' or $file === '0' or $flag === 0) {
         return '';
     }
-    if (preg_match('#^https?://#', $img)) {
-        return $img;
+    if ($flag === 3 or preg_match('#^https?://#', $file)) {
+        return $file;
     }
-    $candidates = [
-        NV_UPLOADS_DIR . '/' . TUVAN_SHOPS_MODULE . '/' . $img,
-        NV_UPLOADS_DIR . '/' . $img,
-        NV_ASSETS_DIR . '/' . TUVAN_SHOPS_MODULE . '/' . $img
-    ];
-    foreach ($candidates as $path) {
+
+    // Thu muc luu anh cua module Shops (thuong trung ten module)
+    $upload = TUVAN_SHOPS_MODULE;
+    if (!empty($GLOBALS['site_mods'][TUVAN_SHOPS_MODULE]['module_upload'])) {
+        $upload = $GLOBALS['site_mods'][TUVAN_SHOPS_MODULE]['module_upload'];
+    }
+
+    $dirs = ($flag === 1) ? [NV_FILES_DIR, NV_UPLOADS_DIR] : [NV_UPLOADS_DIR, NV_FILES_DIR];
+    foreach ($dirs as $dir) {
+        $path = $dir . '/' . $upload . '/' . $file;
         if (is_file(NV_ROOTDIR . '/' . $path)) {
             return NV_BASE_SITEURL . $path;
         }
